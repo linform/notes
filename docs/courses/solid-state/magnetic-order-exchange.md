@@ -194,6 +194,8 @@ $$
 
 叉积倾向于使相邻自旋**相互垂直**并锁死唯一旋转**手性（chirality）**：$\mathbf D \perp \mathbf R_{ij}$（界面 DMI）产生摆线型自旋螺旋（cycloidal spiral）与 Néel 型斯格明子；$\mathbf D \parallel \mathbf R_{ij}$（体 DMI）产生螺旋型自旋结构（helical spiral）与 Bloch 型斯格明子。
 
+![典型磁有序自旋构型与超交换、双交换及 DMI 相互作用机理示意](../../assets/solid-state/magnetic-orders-exchange.png)
+
 ### 4. 传导电子媒介：RKKY 相互作用与 Kondo 效应
 
 - **RKKY 相互作用（Ruderman–Kittel–Kasuya–Yosida）**：稀土金属 $4f$ 壳层半径极小、无直接重叠，局域磁矩 $\mathbf m_n$ 通过 $s\text{-}f$（或 $s\text{-}d$）交换极化周围传导电子海，产生随距离衰减且**周期性振荡**的自旋密度波；另一局域磁矩感受该振荡极化，从而在铁磁与反铁磁耦合间周期交替。大距离极限（$2k_FR \gg 1$）下：
