@@ -112,7 +112,7 @@ $$
 
 ### 亚铁磁性（Ferrimagnetism）
 
-A、B 两子格反平行耦合，但**磁矩大小或原子数目不等**（例如尖晶石铁氧体 $\mathrm{Fe_3O_4}$ 中 A 位为 $\mathrm{Fe^{3+}}(5\mu_B)$，B 位含等量 $\mathrm{Fe^{3+}}(5\mu_B)$ 与 $\mathrm{Fe^{2+}}(4\mu_B)$，两 $\mathrm{Fe^{3+}}$ 抵消后每分子净剩 $4\mu_B$；又如石榴石 $\mathrm{YIG/Gd_3Fe_5O_{12}}$、稀土–过渡金属合金 $\mathrm{Co_{1-x}Tb_x, GdFeCo}$）。
+A、B 两子格反平行耦合，但**磁矩大小或原子数目不等**（例如尖晶石铁氧体 $\mathrm{Fe_3O_4}$ 中 A 位为 $\mathrm{Fe^{3+}}(5\mu_B)$，B 位含等量 $\mathrm{Fe^{3+}}(5\mu_B)$ 与 $\mathrm{Fe^{2+}}(4\mu_B)$，两 $\mathrm{Fe^{3+}}$ 抵消后每分子净剩 $4\mu_B$；又如石榴石铁氧体 **YIG** $\mathrm{Y_3Fe_5O_{12}}$ 与具补偿点的 **GdIG** $\mathrm{Gd_3Fe_5O_{12}}$、稀土–过渡金属合金 $\mathrm{Co_{1-x}Tb_x, GdFeCo}$）。
 
 - **高温 $1/\chi$ 双曲线特征**：亚铁磁体分子场理论给出 $1/\chi$ 对 $T$ 不再是直线，而是下凹的双曲线：
 
@@ -120,7 +120,7 @@ $$
 \frac{1}{\chi} = \frac{T}{C} + \frac{1}{\chi_0} - \frac{\sigma}{T - \Theta}.
 $$
 
-- **磁补偿点（$T_M$）与角动量补偿点（$T_A$）**：由于两子格磁化强度随温度衰减速率不同，在特定温度 $T_M$ 处净磁矩 $M_A(T_M) - M_B(T_M) = 0$（磁化率发散、矫顽场剧增，跨越 $T_M$ 时反常霍尔回线反号）；因两子格朗德因子 $g_A \ne g_B$，净角动量抵消点 $T_A$ 与 $T_M$ 略有分离。接近补偿点的亚铁磁体兼具反铁磁的太赫兹超快动力学与铁磁的易探测性，是高速低功耗 MRAM 的前沿材料。
+- **磁补偿点（$T_M$）与角动量补偿点（$T_A$）**：由于两子格磁化强度随温度衰减速率不同，在特定温度 $T_M$（如 GdIG 的 $T_M \approx 290\ \mathrm{K}$）处净磁化强度 $M_s = \lvert M_A(T_M) - M_B(T_M)\rvert = 0$；此时外场塞曼力矩 $\mu_0 M_s H$ 趋于零而子格间反铁磁交换耦合仍存在，故**矫顽场 $H_c$ 发散**，且跨越 $T_M$ 时反常霍尔回线反号。又因两子格朗德因子 $g_A \ne g_B$，净角动量抵消点 $T_A$ 与 $T_M$ 略有分离。接近补偿点的亚铁磁体兼具反铁磁的太赫兹超快动力学与铁磁的易探测性，是高速低功耗 MRAM 的前沿材料。
 
 ### 非共线磁序、自旋玻璃与超顺磁极限
 
@@ -193,10 +193,12 @@ $$
 - **RKKY 相互作用（Ruderman–Kittel–Kasuya–Yosida）**：稀土金属 $4f$ 壳层半径极小、无直接重叠，局域磁矩 $\mathbf m_n$ 通过 $s\text{-}f$（或 $s\text{-}d$）交换极化周围传导电子海，产生随距离衰减且**周期性振荡**的自旋密度波；另一局域磁矩感受该振荡极化，从而在铁磁与反铁磁耦合间周期交替。大距离极限（$2k_FR \gg 1$）下：
 
 $$
-\boxed{J_{\mathrm{RKKY}}(R) \propto \frac{\cos(2k_F R)}{(2k_F R)^D}\quad\text{（三维 }D=3\text{ 时 }J(R) = \frac{2A^2 m_e k_F}{(2\pi)^3\hbar^2}\frac{\cos(2k_F R)}{R^3}\text{）}},
+\boxed{J_{\mathrm{RKKY}}(R) \propto \frac{\cos(2k_F R)}{(2k_F R)^D}\quad\text{（三维 }D=3\text{ 时 }J(R) = \frac{2A_{sf}^2 m_e k_F}{(2\pi)^3\hbar^2}\frac{\cos(2k_F R)}{R^3}\text{）}},
 $$
 
-振荡周期为 $\Lambda = \pi/k_F$（仅几个原子层）。该理论完美解释了重稀土螺旋磁结构、$\mathrm{NiCo/Ru/NiCo}$ 与 $\mathrm{Fe/Cr}$ 多层膜的**层间耦合振荡**（Parkin 1991）以及 SP-STM 观测到的单原子尺度耦合振荡。
+其中 $A_{sf}$（量纲 $\mathrm{J\cdot m^3}$，区别于 7.7.1 节的直接交换积分）为局域磁矩与传导电子的接触 $s\text{-}f$ 交换耦合常数，振荡周期为 $\Lambda = \pi/k_F$（仅几个原子层）。该理论完美解释了重稀土螺旋磁结构、$\mathrm{NiCo/Ru/NiCo}$ 与 $\mathrm{Fe/Cr}$ 多层膜的**层间耦合振荡**（Parkin 1991）以及 SP-STM 观测到的单原子尺度耦合振荡。
+
+- **稀磁半导体（DMS, Diluted Magnetic Semiconductors）**：将少量磁性过渡金属离子（如 $\mathrm{Mn^{2+}}$）掺入非磁半导体（典型如 $\mathrm{Ga_{1-x}Mn_xAs}$，H. Ohno 等），利用半导体中的空穴载流子传递类似 RKKY/Zener 的长程铁磁交换作用。因其载流子浓度可通过**外加栅极电压（电场）**调控，从而能够电学调控居里温度 $T_C$ 与铁磁开关，是半导体自旋电子学的重要体系（S22 第 58–59 页）。
 
 - **近藤效应（Kondo Effect，1964）**：向非磁金属（如 Cu）中掺入极微量磁性杂质（如 $0.06\%\text{–}0.3\%\ \mathrm{Fe}$）时，低温下电阻率非但不再单调下降，反而在某一极小值温度以下**随降温对数上升**：
 
@@ -216,7 +218,7 @@ $$
 
 **Stoner 巡游电子模型**指出，金属中的 $3d$ 与 $4s$ 电子杂化形成能带；在分子场/交换作用下，自旋向上（多数带）与自旋向下（少数带）发生相对能量劈裂 $\Delta$，两自旋子带填充至同一费米能级 $E_F$，净磁矩 $|\mu| = \mu_B(N_e^{\mathrm{maj}} - N_e^{\mathrm{min}})$ 取决于费米面切割 $3d$ 态密度的连续面积差，自然给出非整数磁矩（并由自旋分辨光电子能谱直接证实）。
 
-**何时才会发生自发能带劈裂？** 从泡利顺磁顺手引入分子场 $H = H_a + w m$（SI 制记交换参数 $U \equiv \mu_0\mu_B^2 w$，其中 $\mathcal D(E_F)$ 为包含双自旋的单位体积总顺磁态密度；若按单自旋态密度 $\tilde{\mathcal D}(E_F) = \frac{1}{2}\mathcal D(E_F)$ 定义斯托纳参数 $I = 2U$，二者乘积 $I\tilde{\mathcal D}(E_F) = U\mathcal D(E_F)$ 完全等价）：
+**何时才会发生自发能带劈裂？** 在泡利顺磁的基础上引入分子场 $H = H_a + w m$（SI 制记交换参数 $U \equiv \mu_0\mu_B^2 w$，其中 $\mathcal D(E_F)$ 为包含双自旋的单位体积总顺磁态密度；若按单自旋态密度 $\tilde{\mathcal D}(E_F) = \frac{1}{2}\mathcal D(E_F)$ 定义斯托纳参数 $I = 2U$，二者乘积 $I\tilde{\mathcal D}(E_F) = U\mathcal D(E_F)$ 完全等价）：
 
 1. **磁化率发散判据**：$m = \mu_0\mu_B^2\mathcal D(E_F)(H_a + wm) \implies \chi = \frac{\chi_P}{1 - U\mathcal D(E_F)}$。当 $U\mathcal D(E_F) \to 1$ 时磁化率发散（**Stoner 增强**，如 Pd、Pt 接近 1 而呈强顺磁）；当 $U\mathcal D(E_F) \ge 1$ 时顺磁态失稳，极微弱扰动即可触发自发磁化。
 2. **能量极小推导**：从顺磁态把费米面下宽 $\Delta E$ 内的 $\delta n = \frac{1}{2}\mathcal D(E_F)\Delta E$ 个少数自旋翻转并填充到费米面上宽 $\Delta E$ 的多数自旋空态：
@@ -265,7 +267,7 @@ Weiss 分子场以极简平均场思想统一了铁磁、反铁磁与亚铁磁�
 
 <!-- quiz:q51,q52,q53,q54 -->
 
-[复习速查与磁序对比](review.md#self-test) · [全部闭卷自测](review.md#self-test)
+[核心概念联系与易错点](review.md#_2) · [全部闭卷自测](review.md#self-test)
 
 ## 下一步
 

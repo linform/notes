@@ -39,15 +39,7 @@ $$
 
 自旋电子学中的磁阻家族涵盖多种迥异的微观机制：
 
-```mermaid
-flowchart LR
-    MR["磁阻效应家族 (MR)"] --> OMR["普通磁阻 OMR<br/>洛伦兹力偏转"]
-    MR --> AMR["各向异性磁阻 AMR<br/>铁磁体 SOC 散射"]
-    MR --> GMR["巨磁阻 GMR<br/>金属多层膜自旋相关散射"]
-    MR --> TMR["隧道磁阻 TMR<br/>磁隧道结自旋相关隧穿"]
-    MR --> CMR["庞磁阻 CMR<br/>锰氧化物双交换与相变"]
-    MR --> SMR["自旋霍尔磁阻 SMR / 非局域 MR<br/>纯自旋流边界吸收"]
-```
+![磁阻效应家族（OMR–SMR）物理机制与量级总览](../../assets/solid-state/mr-family-overview.png)
 
 ### 普通磁阻（OMR, Ordinary Magnetoresistance）
 
@@ -169,7 +161,7 @@ $$
 \mathbf j_c = \theta_{\mathrm{SH}}\,\frac{2e}{\hbar}\,(\mathbf j_s \times \hat{\boldsymbol\sigma})},
 $$
 
-其中 $\hat{\boldsymbol\sigma}$ 为自旋极化方向单位矢量，无量纲系数 $\theta_{\mathrm{SH}} = \sigma_{\mathrm{SH}}/\sigma$ 称为**自旋霍尔角**，度量电荷流与自旋流之间的转换效率（对重金属 Pt、$\beta$-Ta、$\beta$-W，$|\theta_{\mathrm{SH}}|$ 可达 $0.05\text{–}0.4$）。
+其中 $\hat{\boldsymbol\sigma}$ 为自旋极化方向单位矢量，无量纲系数 $\theta_{\mathrm{SH}} = \sigma_{\mathrm{SH}}/\sigma$ 称为**自旋霍尔角**，度量电荷流与自旋流之间的转换效率（对重金属 Pt、$\beta$-Ta、$\beta$-W，$|\theta_{\mathrm{SH}}|$ 可达 $0.05\text{–}0.4$）。上式按**角动量流密度**单位（$\mathrm{J\cdot m^{-2}}$）书写 $\mathbf j_s$，故出现转换因子 $\frac{\hbar}{2e}$；若改用“等效电荷流密度”单位（$\mathrm{A\cdot m^{-2}}$）定义 $\mathbf j_s$，则可省去 $\frac{\hbar}{2e}$ 因子（如课件 S18 第 46、68 页写法；叉乘次序与 $\theta_{\mathrm{SH}}$ 正负号约定相互配套，实验上常取 Pt 的 $\theta_{\mathrm{SH}}>0$ 为正基准）。
 
 ### 微观物理机制（与反常霍尔效应同源）
 

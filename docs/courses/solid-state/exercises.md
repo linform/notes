@@ -850,9 +850,15 @@ $$
 
 检查单位：带宽用焦耳、电场用 $\mathrm{V/m}$ 时，右侧为米。增大带宽会增大振荡位移，但周期 $T_B=2\pi\hbar/(e|E|a)$ 与带宽无关；实际是否可见还受散射和带间跃迁限制。
 
+<span id="ch5-7-homework"></span>
+
+## 第五至七章课件作业与习题（S15–S25）
+
+以下 **例 11–20** 汇总第五章（金属电子论）、第六章（电子与自旋输运）及第七章（固体磁性）全部课件作业与课后习题，解答与数值经独立推导验算。
+
 <span id="ex-11"></span>
 
-## 例 11　液体 $^3\mathrm{He}$ 的费米能量与费米温度
+## 例 11　液体 ³He 的费米能量与费米温度
 
 来源：S15，第 62 页「作业（需要上交）」第 1 题。
 
@@ -920,7 +926,7 @@ $$
 
 <span id="ex-13"></span>
 
-## 例 13　Drude 模型弛豫时间 $\tau$ 的泊松统计证明
+## 例 13　Drude 模型弛豫时间 τ 的泊松统计证明
 
 来源：S16，第 60 页「习题：弛豫时间 $\tau$」。
 
@@ -1042,7 +1048,7 @@ $$
 
 <span id="ex-18"></span>
 
-## 例 18　按洪德法则计算 $\mathrm{Cr^{3+}, Fe^{2+}, Nd^{3+}, Tb^{3+}}$ 离子磁矩
+## 例 18　按洪德法则计算 Cr³⁺、Fe²⁺、Nd³⁺、Tb³⁺ 离子磁矩
 
 来源：S20，第 39 页「习题 1.1」。
 
@@ -1078,7 +1084,7 @@ $$
 
 <span id="ex-19"></span>
 
-## 例 19　推导朗德 $g$ 因子与原子有效磁矩公式（选做）
+## 例 19　推导朗德 g 因子与原子有效磁矩公式（选做）
 
 来源：S20，第 39 页「习题 1.2（选做）」。
 
@@ -1112,7 +1118,13 @@ $$
 = \frac{3}{2} + \frac{S(S+1)-L(L+1)}{2J(J+1)}}.
 $$
 
-由此有效磁矩的大小为 $\mu_J = \sqrt{\langle\hat{\boldsymbol\mu}_{\mathrm{eff}}^2\rangle} = \frac{g_J\mu_B}{\hbar}\sqrt{J(J+1)\hbar^2} = \boxed{g_J\sqrt{J(J+1)}\,\mu_B}$。极限检验：纯轨道（$S=0, J=L$）给出 $g_J = 1$；纯自旋（$L=0, J=S$）给出 $g_J = 2$。
+由此原子有效磁矩的大小为
+
+$$
+\boxed{\mu_J = \sqrt{\langle\hat{\boldsymbol\mu}_{\mathrm{eff}}^2\rangle} = \frac{g_J\mu_B}{\hbar}\sqrt{J(J+1)\hbar^2} = g_J\sqrt{J(J+1)}\,\mu_B}.
+$$
+
+极限检验：纯轨道（$S=0, J=L$）给出 $g_J = 1$；纯自旋（$L=0, J=S$）给出 $g_J = 2$。
 
 <span id="ex-20"></span>
 
@@ -1153,6 +1165,6 @@ $$
 | $-5.4\times 10^{-6}\ \mathrm{cm^3\cdot mol^{-1}}$ | CGS 摩尔磁化率 $\chi_{\mathrm{mol}}^{\mathrm{CGS}}$ | 原始可靠实验基准（换算为 SI 摩尔磁化率须乘 $4\pi\times 10^{-6}$，得 $-6.8\times 10^{-11}\ \mathrm{m^3\cdot mol^{-1}}$） |
 | $-9.7\times 10^{-6}$ | SI 体积磁化率 $\chi_v^{\mathrm{SI}}$ | 无量纲，严格等于 $4\pi\chi_v^{\mathrm{CGS}}$ |
 | $-1.08\times 10^{-6}\;(\text{标 SI})$ | SI 质量磁化率 $\chi_m^{\mathrm{SI}}$ 的数值混用 | 数值对应 $-1.08\times 10^{-6}\ \mathrm{cm^3\cdot g^{-1}} = -1.08\times 10^{-9}\ \mathrm{m^3\cdot kg^{-1}}$（标准 SI 单位少写了 $10^{-3}$） |
-| $1.0\times 10^{-5}$ | SI 体积磁化率绝对值 $|\chi_v^{\mathrm{SI}}|$ | 粗略量级估算，漏写了抗磁性的负号 |
+| $1.0\times 10^{-5}$ | SI 体积磁化率绝对值 $\lvert\chi_v^{\mathrm{SI}}\rvert$ | 粗略量级估算，漏写了抗磁性的负号 |
 
 <!-- /course:body -->

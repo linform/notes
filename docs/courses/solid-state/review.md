@@ -388,8 +388,8 @@ tags:
 <!-- question:q38 -->
 <span id="q38"></span>
 
-??? question "为什么极低温下金属的 Wiedemann–Franz 定律在中低温区会偏离？"
-    低温小角度非弹性声子散射会显著降低热流（缩短 $\tau_\kappa$），但对改变电子动量方向效率低（$\tau_\sigma$ 仍大），导致 $\tau_\kappa < \tau_\sigma$，实验洛伦兹数低于 $\frac{\pi^2}{3}(k_B/e)^2$。
+??? question "为什么中低温区金属的 Wiedemann–Franz 定律会偏离？"
+    在中低温区，小角度非弹性声子散射会显著降低热流（缩短 $\tau_\kappa$），但对改变电子动量方向效率低（$\tau_\sigma$ 仍大），导致 $\tau_\kappa < \tau_\sigma$，实验洛伦兹数低于 $\frac{\pi^2}{3}(k_B/e)^2$；在更低的极低温区（弹性杂质散射主导），定律重新恢复成立。
 
 <!-- /question -->
 
@@ -501,7 +501,7 @@ tags:
 <span id="q52"></span>
 
 ??? question "反铁磁体在 $T > T_N$ 和 $T < T_N$ 时的磁化率各有何特征？"
-    高于 $T_N$ 服从负截距居里–外斯定律 $\chi=C/(T+\theta)$；低于 $T_N$ 时，平行自旋轴的 $\chi_\parallel$ 随 $T\to 0$ 趋于零，垂直自旋轴的 $\chi_\perp=-1/w_2$ 基本为常数。
+    高于 $T_N$ 服从负截距居里–外斯定律 $\chi=C/(T+\theta)$；低于 $T_N$ 时，平行自旋轴的 $\chi_\parallel$ 随 $T\to 0$ 趋于零，垂直自旋轴的 $\chi_\perp=1/\lvert w_2\rvert$（即 $-1/w_2$，因反铁磁子格间分子场系数 $w_2<0$）基本为常数。
 
 <!-- /question -->
 
@@ -517,7 +517,7 @@ tags:
 <span id="q54"></span>
 
 ??? question "写出 Stoner 铁磁判据，并说明为何二维真实薄膜不受 Mermin–Wagner 定理禁止而具铁磁性？"
-    Stoner 判据为 $U\mathcal D(E_F)\ge 1$（高交换能且窄带高费米面态密度，如 Fe、Co、Ni）；Mermin–Wagner 定理仅禁止各向同性短程二维海森堡模型，真实薄膜总存在磁各向异性打开磁振子能隙，使 $T_C\sim J/\ln(J/K)>0$。
+    Stoner 判据为 $U\mathcal D(E_F)\ge 1$（按单自旋态密度写作 $I\tilde{\mathcal D}(E_F)\ge 1$，要求高交换能且窄带高费米面态密度，如 Fe、Co、Ni）；Mermin–Wagner 定理仅禁止各向同性短程二维海森堡模型，真实薄膜总存在磁各向异性打开磁振子能隙，使 $T_C\sim J/\ln(J/K)>0$。
 
 <!-- /question -->
 
@@ -553,6 +553,6 @@ tags:
 
 <!-- /question -->
 
-对于蜂窝格子，判断平移是否成立要比较整套原子排列，不能只比较一根最近邻连线。对于声子问题，先数自由度、再判断极限，最后检验公式，通常能快速发现漏因子或错误符号。
+对于蜂窝格子，判断平移是否成立要比较整套原子排列，不能只比较一根最近邻连线；对于声子问题，先数自由度、再判断极限，最后检验公式，通常能快速发现漏因子或错误符号；对于输运与磁学问题，务必先核对 SI/CGS 单位制、张量求逆与自旋/轨道贡献，再检查高低温极限与对称性。
 
 <!-- /course:body -->

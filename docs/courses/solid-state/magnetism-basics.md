@@ -80,7 +80,7 @@ $$
 !!! warning "单位制易错陷阱：$\mu_B$ 的两种定义"
     标准 SI 制（Kennelly/安培环流约定）中，**玻尔磁子** $\mu_B = \frac{e\hbar}{2m_e} \approx 9.274\times 10^{-24}\ \mathrm{A\cdot m^2\,(J/T)}$，磁矩能量为 $U = -\boldsymbol\mu\cdot\mathbf B = -\mu_0\boldsymbol\mu\cdot\mathbf H$。部分传统中文磁学教材及课件 S19 第 50 页、S21 第 5 页采用 Sommerfeld 磁偶极矩约定 $M_B = \mu_0\mu_B \approx 1.1654\times 10^{-29}\ \mathrm{Wb\cdot m}$，此时能量写作 $-\mathbf j_m\cdot\mathbf H$（公式中不显含 $\mu_0$）。阅读和代入公式时务必先确认磁矩单位是 $\mathrm{A\cdot m^2}$ 还是 $\mathrm{Wb\cdot m}$！
 
-## 7.2 原子磁矩、洪德法则与朗德 $g$ 因子
+## 7.2 原子磁矩、洪德法则与朗德 g 因子
 
 来源：S20，第 6–38 页。
 
@@ -112,7 +112,7 @@ $$
    - 壳层电子数**超过半满**时，$J = L + S$；
    - 恰好半满时 $L = 0$，故 $J = S$。
 
-### 朗德 $g$ 因子（Landé $g$-factor）推导
+### 朗德 g 因子（Landé g-factor）推导
 
 因 $g_s = 2 \ne g_l = 1$，总磁矩 $\boldsymbol\mu = -\mu_B(\mathbf L + 2\mathbf S)/\hbar = -\mu_B(\mathbf J + \mathbf S)/\hbar$ **不与总角动量 $\mathbf J$ 共线**，而是绕 $\mathbf J$ 快速进动。静态实验观测到的是总磁矩沿 $\mathbf J$ 方向的投影（有效磁矩 $\boldsymbol\mu_{\mathrm{eff}} = -g_J \mu_B \mathbf J/\hbar$）。对等式两边点乘 $\mathbf J$ 并利用 $\mathbf L = \mathbf J - \mathbf S \implies \mathbf J\cdot\mathbf S = \frac{1}{2}(J^2 + S^2 - L^2)$，将算符平方替换为量子力学本征值 $J(J+1)\hbar^2$ 等：
 
@@ -127,7 +127,7 @@ $$
 \mu_{\mathrm{eff}} = g_J\sqrt{J(J+1)}\,\mu_B,\qquad \mu_{\mathrm{sat}} = g_J J\,\mu_B.
 $$
 
-### 轨道角动量淬灭（Orbital Quenching）：$3d$ 与 $4f$ 对比
+### 轨道角动量淬灭（Orbital Quenching）：3d 与 4f 对比
 
 将洪德法则计算值与顺磁盐实验值对照，出现显著分野（S20 第 32–35 页）：
 
@@ -156,7 +156,7 @@ $$
 无论原轨道是左旋还是右旋，进动方向完全一致，对所有轨道电子产生同向的附加角动量 $\Delta L = m_e\omega_L\overline{\rho^2}$（$\rho^2 = x^2 + y^2$ 为垂直磁场平面的均方半径）与反向附加磁矩 $\Delta\mu = -\frac{e}{2m_e}\Delta L = -\frac{\mu_0 e^2}{4m_e}\overline{\rho^2}H$。对球对称电荷分布，$\overline{x^2} = \overline{y^2} = \overline{z^2} = \frac{1}{3}\overline{r^2} \implies \overline{\rho^2} = \frac{2}{3}\overline{r^2}$。若单位体积有 $N$ 个原子、每原子有 $Z$ 个电子，得到**朗之万抗磁磁化率**：
 
 $$
-\boxed{\chi_{\mathrm{dia}} = \frac{N\Delta\mu}{H} = -\frac{N Z \mu_0 e^2}{6m_e}\overline{r^2}}.
+\boxed{\chi_{\mathrm{dia}} = \frac{NZ\Delta\mu}{H} = -\frac{N Z \mu_0 e^2}{6m_e}\overline{r^2}}.
 $$
 
 其典型量级为 $-10^{-6}\text{–}-10^{-5}$，**与温度和磁场基本无关**；在有机分子（如苯环、石墨）中电子云非球对称，抗磁磁化率呈现明显各向异性。超导体则是宏观量子效应导致的完全抗磁性（Meissner 效应，$\chi = -1$）。

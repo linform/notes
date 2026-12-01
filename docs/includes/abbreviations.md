@@ -7,7 +7,7 @@
 *[XRD]: X 射线衍射（X-Ray Diffraction）
 *[LEED]: 低能电子衍射（Low-Energy Electron Diffraction）
 *[STM]: 扫描隧道显微镜（Scanning Tunneling Microscopy）
-*[AFM]: 原子力显微镜（Atomic Force Microscopy）
+*[AFM]: 原子力显微镜（Atomic Force Microscopy）；在磁学章节中也指反铁磁（Antiferromagnet / Antiferromagnetic）
 *[TMD]: 过渡金属二硫族化合物（Transition Metal Dichalcogenide）
 *[LA]: 纵向声学支（Longitudinal Acoustic）
 *[TA]: 横向声学支（Transverse Acoustic）
@@ -49,7 +49,6 @@
 *[FMR]: 铁磁共振（Ferromagnetic Resonance）
 *[LLG]: Landau–Lifshitz–Gilbert 磁化动力学方程
 *[FM]: 铁磁（Ferromagnetic / Ferromagnet）
-*[AFM]: 反铁磁（Antiferromagnetic / Antiferromagnet）
 *[DMI]: Dzyaloshinskii–Moriya 反对称交换相互作用
 *[RKKY]: Ruderman–Kittel–Kasuya–Yosida 间接交换相互作用
 *[PMA]: 垂直磁各向异性（Perpendicular Magnetic Anisotropy）
