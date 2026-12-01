@@ -579,7 +579,7 @@ $$
 
 $U_0,U_1$ 已知。（1）找出中心方程中所有非零非对角元的位置与数值；（2）用近自由电子近似解释为何开隙，给出开隙的波矢坐标、相互耦合的 Bloch 分支标签和分裂大小。
 
-**符号与近似**：令 $g=2\pi/a$、$E_R=\hbar^2g^2/(2m_e)$。以整数对 $\mathbf m=(m_x,m_y)$ 标记 $\mathbf G_{\mathbf m}=g(m_x,m_y)$，零级 Bloch 基底为 $e^{i(\mathbf k+\mathbf G_{\mathbf m})\cdot\mathbf r}$。这些是课件中心方程的分支序号；二维中不能脱离 $\mathbf k$，将它们固定改称最终由低到高排列的第几条能带。以下分裂是弱势的一阶结果，多重简并另行处理。
+**符号与近似**：令 $g=2\pi/a$、$E_R=\hbar^2g^2/(2m_e)$（课件 S10–S11 与官方答案 A1 第 21–22 页取无量纲约定 $\frac{\hbar^2}{2m_e}=1$，故对角项直接记作 $|\mathbf k+\mathbf G_n|^2$，对应此处 $E_R=g^2$）。以整数对 $\mathbf m=(m_x,m_y)$ 标记 $\mathbf G_{\mathbf m}=g(m_x,m_y)$，零级 Bloch 基底为 $e^{i(\mathbf k+\mathbf G_{\mathbf m})\cdot\mathbf r}$。这些是课件中心方程的分支序号；二维中不能脱离 $\mathbf k$，将它们固定改称最终由低到高排列的第几条能带。以下分裂是弱势的一阶结果，多重简并另行处理。
 
 **解析（1）：全部傅里叶分量与矩阵元。**
 

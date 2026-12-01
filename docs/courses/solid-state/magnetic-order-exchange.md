@@ -35,49 +35,52 @@ tags:
 
 ### Weiss 分子场假说与自洽图解
 
-1907 年 Pierre Weiss 提出平均场思想：每个原子磁矩除受外磁场 $H$ 作用外，还感受到周围磁矩产生的等效**分子场（molecular field）** $H_m = wM$（$w > 0$ 为无量纲分子场系数，记有效总场 $H_{\mathrm{tot}} = H + wM$）。将其直接代入量子布里渊顺磁公式：
+> 单位约定：**【索末菲 SI / 高斯 CGS 同构记法】**（对齐 S21 第 43–54 页：用磁极化强度 $I$、玻尔磁子 $M_B = \mu_0\mu_B$ 与分子场 $H_m = wI$，不显含 $\mu_0$；在高斯 CGS 制下直接以 $M_{\mathrm{CGS}},\,\mu_B^{\mathrm{CGS}}$ 代换即可；换回标准 SI 磁化强度 $M$ 与 $\mu_B = e\hbar/(2m_e)$ 时，将 $M_B\to\mu_0\mu_B$、$C\to\frac{N\mu_0\mu_{\mathrm{eff}}^2}{3k_B}$）。
+
+1907 年 Pierre Weiss 提出平均场思想：每个原子磁矩除受外磁场 $H$ 作用外，还感受到周围磁矩产生的等效**分子场（molecular field）** $H_m = wI$（$w > 0$ 为分子场系数，记有效总场 $H_{\mathrm{tot}} = H + wI$）。将其直接代入 7.3 节量子布里渊顺磁公式（经典极限以原子磁矩 $M$ 与 $L(\alpha)$ 代换）：
 
 $$
-M = M_0\,B_J(\alpha),\qquad
-\alpha = \frac{\mu_0 g_J J \mu_B(H + wM)}{k_BT},\qquad M_0 = N g_J J\mu_B.
+I = I_0\,B_J(\alpha),\qquad
+\alpha = \frac{g_J J M_B (H + wI)}{k_BT},\qquad I_0 = N g_J J M_B.
 $$
 
-当外场 $H = 0$ 时，由上述二式联立消去 $M$，得到自洽联立方程：
+当外场 $H = 0$ 时，由上述二式联立消去 $I$，得到自洽联立方程：
 
 $$
-\frac{M}{M_0} = B_J(\alpha),\qquad \frac{M}{M_0} = \frac{k_BT}{\mu_0 g_J J \mu_B w M_0}\,\alpha.
+\frac{I}{I_0} = B_J(\alpha),\qquad \frac{I}{I_0} = \frac{k_BT}{g_J J M_B w I_0}\,\alpha.
 $$
 
 ![Weiss 分子场自洽图解与各类磁序逆磁化率温变](../../assets/solid-state/weiss-curie-curves.png)
 
-在 $(M/M_0)\text{–}\alpha$ 图上，曲线 $B_J(\alpha)$ 在原点斜率为 $\frac{J+1}{3J}$，直线斜率正比于温度 $T$：
+在 $(I/I_0)\text{–}\alpha$ 图上，曲线 $B_J(\alpha)$ 在原点斜率为 $\frac{J+1}{3J}$，直线斜率正比于温度 $T$：
 
-- **$T > T_C$**：直线在原点斜率大于曲线斜率，仅有零解 $M=0$（顺磁态）；
-- **$T < T_C$**：直线与曲线存在非零交点，给出有限**自发磁化强度** $M_s(T) > 0$；
+- **$T > T_C$**：直线在原点斜率大于曲线斜率，仅有零解 $I=0$（顺磁态）；
+- **$T < T_C$**：直线与曲线存在非零交点，给出有限**自发磁化强度** $I_s(T) > 0$；
 - **$T = T_C$**：直线与曲线在原点相切，斜率相等直接确定**居里温度**：
 
 $$
-\boxed{T_C = \frac{N\mu_0 g_J^2 J(J+1)\mu_B^2 w}{3k_B} = C w,\qquad
-C = \frac{N\mu_0\mu_{\mathrm{eff}}^2}{3k_B}}.
+\boxed{T_C = \frac{N g_J^2 J(J+1) M_B^2 w}{3k_B} = \frac{N M_{\mathrm{eff}}^2 w}{3k_B} = C w,\qquad
+C = \frac{N M_{\mathrm{eff}}^2}{3k_B}}.
 $$
 
-实测 Fe、Co、Ni 的 $M_s(T)/M_s(0)$ 曲线与 $J = 1/2$ 的布里渊曲线最为接近，再次印证 $3d$ 铁磁体磁矩主要来自自旋。对 BCC Fe 估算分子场量级可达 $\mu_0 H_m \sim 10^3\ \mathrm{T}$（约 $10^7\ \mathrm{Oe}$）——比经典磁偶极场大 3–4 个量级。1922 年 Dorfman 用高速 $\beta$ 射线穿透 $20\ \mu\mathrm{m}$ 镍箔未观测到强洛伦兹偏转，证实**分子场并非真实磁场，而是静电库仑交换作用的等效内建场**。
+（经典朗之万情形对应 $T_C = \frac{NM^2 w}{3k_B}$。）实测 Fe、Co、Ni 的 $I_s(T)/I_s(0)$ 曲线与 $J = 1/2$ 的布里渊曲线最为接近，再次印证 $3d$ 铁磁体磁矩主要来自自旋。对 BCC Fe（$N = 8.54\times 10^{28}\ \mathrm{m^{-3}}$，$M = 2.2\,M_B$）估算分子场量级可达 $H_m = wNM \sim 2.2\times 10^7\ \mathrm{Oe}$（约 $2.2\times 10^3\ \mathrm{T}$）——比经典磁偶极场大 3–4 个量级。1922 年 Dorfman 用高速 $\beta$ 射线穿透 $20\ \mu\mathrm{m}$ 镍箔未观测到强洛伦兹偏转，证实**分子场并非真实磁场，而是静电库仑交换作用的等效内建场**。
 
 ### 居里–外斯定律、Arrott 图与低温偏离
 
-1. **高温顺磁磁化率（$T > T_C$，小场 $\alpha \ll 1$）**：展开 $B_J(\alpha) \approx \frac{J+1}{3J}\alpha$ 得 $M = \frac{C}{T}(H + wM)$，解出**居里–外斯定律（Curie–Weiss Law）**：
+1. **高温顺磁磁化率（$T > T_C$，小场 $\alpha \ll 1$）**：展开 $B_J(\alpha) \approx \frac{J+1}{3J}\alpha$ 得 $I = \frac{C}{T}(H + wI)$，解出**居里–外斯定律（Curie–Weiss Law）**：
 
 $$
-\boxed{\chi = \frac{M}{H} = \frac{C}{T - \Theta_f},\qquad \Theta_f = Cw = T_C\;\text{（平均场近似下）}}.
+\boxed{\chi = \frac{I}{H} = \frac{C}{T - \Theta_f},\qquad \Theta_f = Cw = T_C\;\text{（平均场近似下）}}.
 $$
 
-2. **临界区与 Arrott 图**：在 $T \to T_C$ 附近，实际磁体因**短程自旋涨落**导致顺磁外推温度 $\Theta_p$ 略高于真实铁磁居里点 $T_C$（$1/\chi$ 曲线在 $T_C$ 附近略微上弯）。将 $L(\alpha)$ 展开至 $\alpha^3$ 项（$M = A\alpha - B\alpha^3$），在平均场框架下整理得到线性关系：
+2. **临界区与 Arrott 图**：在 $T \to T_C$ 附近，实际磁体因**短程自旋涨落**导致顺磁外推温度 $\Theta_p$ 略高于真实铁磁居里点 $T_C$（$1/\chi$ 曲线在 $T_C$ 附近略微上弯）。将 $L(\alpha)$ 展开至 $\alpha^3$ 项（$I = A\alpha - B\alpha^3$，其中 $A = NM/3,\; B = NM/45$），在平均场框架下整理得到线性关系（S21 第 51–52 页）：
 
 $$
-\boxed{M^2 = c_1(T_C - T) + c_2\,\frac{H}{M}}\qquad\text{（推广临界指数版：}M^{1/\beta} \text{ 对 }(H/M)^{1/\gamma}\text{）}.
+\boxed{I^2 = \frac{k_B^3 T^2}{B M^3 w^3}(\Theta_f - T) + \frac{A}{B}\frac{k_B^2 T^2}{M^2 w^3}\,\frac{H}{I}}
+\qquad\text{（推广临界指数版：}M^{1/\beta} \text{ 对 }(H/M)^{1/\gamma}\text{）}.
 $$
 
-将不同温度的等温磁化数据画成 **$M^2$ 对 $H/M$（Arrott plot）**：$T < T_C$ 截距为正（$M_s^2 > 0$），$T > T_C$ 截距为负，**恰好穿过原点的那条等温线对应的温度即为严格确定的居里温度 $T_C$**。在 $T \to T_C^-$ 临界行为上，平均场预言临界指数 $\beta = 1/2$（$M_s \propto (T_C - T)^{1/2}$），而实际三维海森堡铁磁体受涨落修正为 $\beta \approx 1/3$（约 $0.365$）。
+将不同温度的等温磁化数据画成 **$I^2$ 对 $H/I$（或 $M^2$ 对 $H/M$，Arrott plot）**：$T < T_C$ 截距为正（$I_s^2 > 0$），$T > T_C$ 截距为负，**恰好穿过原点的那条等温线对应的温度即为严格确定的居里温度 $T_C$**。在 $T \to T_C^-$ 临界行为上，平均场预言临界指数 $\beta = 1/2$（$I_s = \sqrt{\frac{k_B^3}{BM^3 w^3}}\,T(\Theta_f - T)^{1/2}$），而实际三维海森堡铁磁体受涨落修正为 $\beta \approx 1/3$（约 $0.365$）。
 
 3. **低温磁化强度与自旋波（Bloch $T^{3/2}$ 律）**：分子场理论在 $T \to 0$ 时预言经典线性下降 $1 - T/(3T_C)$ 或量子指数衰减 $1 - \frac{1}{J}e^{-3T_C/[T(J+1)]}$，与实验显著不符。因为低温下主导热激发的不是孤立单自旋翻转，而是长波集体的**自旋波（磁振子，magnon）**，其色散 $\hbar\omega_q = D q^2$ 类似声子但呈二次关系，三维玻色积分给出著名的 **Bloch $T^{3/2}$ 定律**：
 
@@ -99,7 +102,7 @@ $$
 \mathbf H_{mA} = w_1\mathbf M_A + w_2\mathbf M_B,\qquad \mathbf H_{mB} = w_2\mathbf M_A + w_1\mathbf M_B.
 $$
 
-- **奈尔温度（Néel temperature）**：零场下 $\mathbf H_{mA} = (w_1 - w_2)\mathbf M_A$，由自洽条件得 $T_N = \frac{C}{2}(w_1 - w_2)$（$C$ 为总居里常数）。
+- **奈尔温度（Néel temperature）**：零场下 $\mathbf H_{mA} = (w_1 - w_2)\mathbf M_A$，由自洽条件得 $T_N = \frac{C}{2}(w_1 - w_2)$（沿用课件 S22 第 6 页高斯 CGS / 索末菲同构记法，$C = \frac{Nm^2}{3k_B}$ 为总居里常数）。
 - **高温顺磁区（$T > T_N$）**：$\mathbf M = \mathbf M_A + \mathbf M_B$ 满足居里–外斯定律，但渐近居里温度 $\theta_a$ 为**负值**：
 
 $$
@@ -107,7 +110,7 @@ $$
 $$
 
 - **低温各向异性磁化率（$T < T_N$）**：
-  - 外场**平行**于反铁磁自旋轴（$\chi_\parallel$）：低温下反平行磁序锁定磁矩，随 $T\to 0$ 时 $\chi_\parallel \to 0$；升温热扰动助推响应，$\chi_\parallel$ 单调增至 $T_N$ 处极大值；
+  - 外场**平行**于反铁磁自旋轴（$\chi_\parallel$）：$\chi_\parallel = \frac{3CL'(\alpha)}{T - 3CL'(\alpha)(w_1+w_2)}$，低温下反平行磁序锁定磁矩，随 $T\to 0$ 时 $\chi_\parallel \to 0$；升温热扰动助推响应，$\chi_\parallel$ 单调增至 $T_N$ 处极大值；
   - 外场**垂直**于自旋轴（$\chi_\perp$）：外场仅令两子格向磁场方向对称微倾小角，平衡力矩给出**与温度无关的常数** $\boxed{\chi_\perp = -\frac{1}{w_2} = \chi(T_N)}$。多晶粉体平均满足 $\chi_{\mathrm{poly}}(0) = \frac{2}{3}\chi(T_N)$。
 
 ### 亚铁磁性（Ferrimagnetism）
@@ -142,7 +145,9 @@ $$
 
 ### 1. 直接交换与 Heisenberg 模型（氢分子推导）
 
-考虑含两个电子（1、2）和两个原子核（$a, b$，间距 $R$）的氢分子体系。总哈密顿量分解为两孤立原子 $\hat H_a(1) + \hat H_b(2)$ 与原子间微扰 $W(1,2) = \frac{e^2}{4\pi\varepsilon_0}\left(\frac{1}{R} + \frac{1}{r_{12}} - \frac{1}{r_{a2}} - \frac{1}{r_{b1}}\right)$。
+> 单位约定：**【高斯 CGS 静电单位】**（对齐 S22 第 32–35 页，库仑项不写 $\frac{1}{4\pi\varepsilon_0}$；换回 SI 制时在所有 $e^2$ 前补乘 $\frac{1}{4\pi\varepsilon_0}$）。
+
+考虑含两个电子（1、2）和两个原子核（$a, b$，间距 $R$）的氢分子体系。总哈密顿量分解为两孤立原子 $\hat H_a(1) + \hat H_b(2)$（其中 $\hat H_a(1) = -\frac{\hbar^2}{2m_e}\nabla_1^2 - \frac{e^2}{r_{a1}}$）与原子间微扰 $W(1,2) = \frac{e^2}{R} + \frac{e^2}{r_{12}} - \frac{e^2}{r_{a2}} - \frac{e^2}{r_{b1}}$。
 
 全同费米子总波函数必须反对称，故空间部分与自旋部分必然反搭配：
 
@@ -152,11 +157,11 @@ $$
 其中重叠积分 $\Delta = \int \psi_a^*(1)\psi_b(1)\,d\tau_1$。一级微扰给出两态能量：
 
 $$
-E_{\mathrm{I}} = 2E_0 + \frac{e^2}{4\pi\varepsilon_0 R} + \frac{K + A}{1+\Delta^2},\qquad
-E_{\mathrm{II}} = 2E_0 + \frac{e^2}{4\pi\varepsilon_0 R} + \frac{K - A}{1-\Delta^2},
+E_{\mathrm{I}} = 2E_0 + \frac{e^2}{R} + \frac{K + A}{1+\Delta^2},\qquad
+E_{\mathrm{II}} = 2E_0 + \frac{e^2}{R} + \frac{K - A}{1-\Delta^2},
 $$
 
-其中经典库仑积分 $K = \iint |\psi_a(1)|^2 V_{ab} |\psi_b(2)|^2 d\tau_1 d\tau_2$，**交换积分** $A = \iint \psi_a^*(1)\psi_b^*(2) V_{ab} \psi_a(2)\psi_b(1)\,d\tau_1 d\tau_2$（无经典对应，式中 $V_{ab} = \frac{e^2}{4\pi\varepsilon_0}(\frac{1}{r_{12}} - \frac{1}{r_{b1}} - \frac{1}{r_{a2}})$）。
+其中经典库仑积分 $K = \iint |\psi_a(1)|^2 V_{ab} |\psi_b(2)|^2 d\tau_1 d\tau_2$，**交换积分** $A = \iint \psi_a^*(1)\psi_b^*(2) V_{ab} \psi_a(2)\psi_b(1)\,d\tau_1 d\tau_2$（无经典对应，式中 $V_{ab} = e^2(\frac{1}{r_{12}} - \frac{1}{r_{b1}} - \frac{1}{r_{a2}})$）。
 
 忽略高阶重叠（$\Delta \ll 1$），利用 $\mathbf s_1\cdot\mathbf s_2 = \frac{1}{2}[S(S+1) - \frac{3}{2}]$（单重态取 $-3/4$，三重态取 $+1/4$），将两态能量统一写成 **Heisenberg 交换哈密顿量**：
 
@@ -165,10 +170,11 @@ $$
 $$
 
 - **$A > 0$（铁磁耦合）**：三重态（平行自旋）能量更低。正的电子–电子排斥项 $1/r_{12}$ 占优需要电子云尽量远离核（较大角动量 $3d$ 轨道且适当原子间距，即 **Bethe–Slater 曲线**：Fe、Co、Ni 位于 $A>0$ 峰区，而 Mn、Cr 及 $\mathrm{H_2}$ 分子为 $A<0$ 反铁磁耦合）。
-- **与 Weiss 分子场的严格对应**：对配位数为 $Z$ 的近邻铁磁体作平均场近似 $\mathbf S_j \to \langle\mathbf S\rangle$，结合 $\mathbf M = -N g\mu_B \langle\mathbf S\rangle$，立得分子场系数与交换积分的微观联系：
+- **与 Weiss 分子场的严格对应**：对配位数为 $Z$ 的近邻铁磁体作平均场近似 $\mathbf S_j \to \langle\mathbf S\rangle$，立得分子场系数与交换积分的微观联系（居里温度表达式与单位制无关）：
 
 $$
-\boxed{w = \frac{2 Z A}{N\mu_0 (g\mu_B)^2},\qquad T_C = \frac{2 Z A S(S+1)}{3k_B}}.
+\boxed{w = \frac{2 Z A}{N (g M_B)^2}\;\text{（高斯 CGS 写 }\frac{2ZA}{N(g\mu_B)^2}\text{，标准 SI 写 }\frac{2ZA}{N\mu_0(g\mu_B)^2}\text{）},\qquad
+T_C = \frac{2 Z A S(S+1)}{3k_B}}.
 $$
 
 ### 2. 间接交换：超交换与双交换
@@ -214,17 +220,19 @@ $$
 
 ### Stoner 能带磁性模型与 Stoner 判据
 
+> 单位约定：**【高斯 CGS 制】**（对齐 S23 第 19–22 页，无显式 $\mu_0$；换回标准 SI 制时取 $U \equiv \mu_0\mu_B^2 w$，无量纲判据 $U\mathcal D(E_F)\ge 1$ 形式完全不变）。
+
 孤立原子局域模型（洪德法则）预言原子磁矩应为整数个玻尔磁子（或简分数），却无法解释铁磁过渡金属的**非整数实验磁矩**：$\mathrm{Fe}: 2.216\,\mu_B$、$\mathrm{Co}: 1.715\,\mu_B$、$\mathrm{Ni}: 0.616\,\mu_B$。
 
 **Stoner 巡游电子模型**指出，金属中的 $3d$ 与 $4s$ 电子杂化形成能带；在分子场/交换作用下，自旋向上（多数带）与自旋向下（少数带）发生相对能量劈裂 $\Delta$，两自旋子带填充至同一费米能级 $E_F$，净磁矩 $|\mu| = \mu_B(N_e^{\mathrm{maj}} - N_e^{\mathrm{min}})$ 取决于费米面切割 $3d$ 态密度的连续面积差，自然给出非整数磁矩（并由自旋分辨光电子能谱直接证实）。
 
-**何时才会发生自发能带劈裂？** 在泡利顺磁的基础上引入分子场 $H = H_a + w m$（SI 制记交换参数 $U \equiv \mu_0\mu_B^2 w$，其中 $\mathcal D(E_F)$ 为包含双自旋的单位体积总顺磁态密度；若按单自旋态密度 $\tilde{\mathcal D}(E_F) = \frac{1}{2}\mathcal D(E_F)$ 定义斯托纳参数 $I = 2U$，二者乘积 $I\tilde{\mathcal D}(E_F) = U\mathcal D(E_F)$ 完全等价）：
+**何时才会发生自发能带劈裂？** 在高斯 CGS 制泡利顺磁（$m = \mu_B^2\mathcal D(E_F)H$）的基础上引入分子场 $H = H_a + w m$（记交换参数 $U \equiv \mu_B^2 w$，其中 $\mathcal D(E_F)$ 为包含双自旋的单位体积总顺磁态密度；若按单自旋态密度 $\tilde{\mathcal D}(E_F) = \frac{1}{2}\mathcal D(E_F)$ 定义斯托纳参数 $I = 2U$，二者乘积 $I\tilde{\mathcal D}(E_F) = U\mathcal D(E_F)$ 完全等价）：
 
-1. **磁化率发散判据**：$m = \mu_0\mu_B^2\mathcal D(E_F)(H_a + wm) \implies \chi = \frac{\chi_P}{1 - U\mathcal D(E_F)}$。当 $U\mathcal D(E_F) \to 1$ 时磁化率发散（**Stoner 增强**，如 Pd、Pt 接近 1 而呈强顺磁）；当 $U\mathcal D(E_F) \ge 1$ 时顺磁态失稳，极微弱扰动即可触发自发磁化。
+1. **磁化率发散判据**：$m = \mu_B^2\mathcal D(E_F)(H_a + wm) \implies \chi = \frac{\mu_B^2\mathcal D(E_F)}{1 - U\mathcal D(E_F)} = \frac{U\mathcal D(E_F)}{1 - U\mathcal D(E_F)}\frac{1}{w}$。当 $U\mathcal D(E_F) \to 1$ 时磁化率发散（**Stoner 增强**，如 Pd、Pt 接近 1 而呈强顺磁）；当 $U\mathcal D(E_F) \ge 1$ 时顺磁态失稳，极微弱扰动即可触发自发磁化。
 2. **能量极小推导**：从顺磁态把费米面下宽 $\Delta E$ 内的 $\delta n = \frac{1}{2}\mathcal D(E_F)\Delta E$ 个少数自旋翻转并填充到费米面上宽 $\Delta E$ 的多数自旋空态：
    - 动能代价：$\Delta E_K = \delta n \cdot \Delta E = \frac{1}{2}\mathcal D(E_F)(\Delta E)^2$；
    - 净磁化强度：$m = 2\mu_B\delta n = \mu_B\mathcal D(E_F)\Delta E$；
-   - 分子场自能降低：$\Delta E_m = -\frac{1}{2}\mu_0 w m^2 = -\frac{1}{2}U\big[\mathcal D(E_F)\Delta E\big]^2$。
+   - 分子场自能降低：$\Delta E_m = -\frac{1}{2} w m^2 = -\frac{1}{2}U\big[\mathcal D(E_F)\Delta E\big]^2$。
 
 总能量变化 $\Delta E_{\mathrm{tot}} = \frac{1}{2}\mathcal D(E_F)\big[1 - U\mathcal D(E_F)\big](\Delta E)^2 < 0$，立即给出**斯托纳判据（Stoner Criterion）**：
 

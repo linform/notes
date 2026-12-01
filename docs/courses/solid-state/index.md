@@ -343,8 +343,8 @@ tags:
 | $E_F,\mu,T_F$ | 金属零温费米能、有限温度化学势（输运中亦表迁移率，磁学中 $\mu_0/\mu_r$ 表磁导率） |
 | $W,\chi$ | 第 5 章中 $W=\chi-E_F$ 为功函数、$\chi$ 为势阱深度；第 7 章中 $\chi=M/H$ 为磁化率 |
 | $\tau,\sigma,\rho,L,\kappa$ | 弛豫时间、电导率、电阻率、洛伦兹数、热导率 |
-| $\mathbf B,\mathbf H,\mathbf M,\mathbf J$ | SI 制磁感应强度（$\mathrm T$）、磁场强度（$\mathrm{A/m}$）、磁化强度（$\mathrm{A/m}$）、磁极化强度（$\mathbf J=\mu_0\mathbf M$，输运中 $\mathbf J$ 为电流密度） |
-| $\mu_B,g_J,L(\alpha),B_J(\alpha)$ | 玻尔磁子 $e\hbar/(2m_e)$、朗德因子、朗之万函数、布里渊函数 |
+| $\mathbf B,\mathbf H,\mathbf M,\mathbf J\,(I)$ | 磁感应强度、磁场强度、磁化强度、磁极化强度（SI：$\mathbf B=\mu_0(\mathbf H+\mathbf M)=\mu_0\mathbf H+\mathbf J$；高斯 CGS：$\mathbf B=\mathbf H+4\pi\mathbf M$；第 7 章各节按课件原单位制显式标注） |
+| $\mu_B,M_B,g_J,L(\alpha),B_J(\alpha)$ | 玻尔磁子（SI $\mu_B=\frac{e\hbar}{2m_e}$，CGS $\frac{e\hbar}{2m_e c}$，索末菲 SI $M_B=\mu_0\mu_B$）、朗德因子、朗之万函数、布里渊函数 |
 | $T_C,T_N,w,J_{ij}$ | 居里温度、奈尔温度、Weiss 分子场系数、Heisenberg 交换积分（课件有时记 $A$） |
 | $K_1,K_u,A,\delta,\gamma,H_c$ | 磁各向异性常数、交换劲度常数、畴壁宽度、单位面积畴壁能、矫顽力 |
 | $\theta_{\mathrm{SH}},L_{sf},\mathbf D_{ij}$ | 自旋霍尔角、自旋扩散长度、DMI 矢量 |

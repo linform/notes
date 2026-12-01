@@ -485,7 +485,7 @@ tags:
 <span id="q50"></span>
 
 ??? question "自由电子气的泡利顺磁与朗道抗磁磁化率有何关系？为何几乎与温度无关？"
-    $\chi_P=\mu_0\mu_B^2\mathcal D(E_F)$，$\chi_L=-\frac{1}{3}\chi_P$，净贡献为 $+\frac{2}{3}\chi_P$；因简并费米气体仅费米面附近电子能翻转自旋响应磁场，响应比例固定由 $\mathcal D(E_F)$ 决定而不随 $1/T$ 变化。
+    SI 制下 $\chi_P=\mu_0\mu_B^2\mathcal D(E_F)$（高斯 CGS 制去 $\mu_0$，即 $\mu_B^2\mathcal D(E_F)$），$\chi_L=-\frac{1}{3}\chi_P$，净贡献为 $+\frac{2}{3}\chi_P$；因简并费米气体仅费米面附近电子能翻转自旋响应磁场，响应比例固定由 $\mathcal D(E_F)$ 决定而不随 $1/T$ 变化。
 
 <!-- /question -->
 
@@ -517,7 +517,7 @@ tags:
 <span id="q54"></span>
 
 ??? question "写出 Stoner 铁磁判据，并说明为何二维真实薄膜不受 Mermin–Wagner 定理禁止而具铁磁性？"
-    Stoner 判据为 $U\mathcal D(E_F)\ge 1$（按单自旋态密度写作 $I\tilde{\mathcal D}(E_F)\ge 1$，要求高交换能且窄带高费米面态密度，如 Fe、Co、Ni）；Mermin–Wagner 定理仅禁止各向同性短程二维海森堡模型，真实薄膜总存在磁各向异性打开磁振子能隙，使 $T_C\sim J/\ln(J/K)>0$。
+    Stoner 判据为 $U\mathcal D(E_F)\ge 1$（高斯 CGS 制 $U=\mu_B^2 w$，SI 制 $U=\mu_0\mu_B^2 w$；按单自旋态密度写作 $I\tilde{\mathcal D}(E_F)\ge 1$，要求高交换能且窄带高费米面态密度，如 Fe、Co、Ni）；Mermin–Wagner 定理仅禁止各向同性短程二维海森堡模型，真实薄膜总存在磁各向异性打开磁振子能隙，使 $T_C\sim J/\ln(J/K)>0$。
 
 <!-- /question -->
 
@@ -525,7 +525,7 @@ tags:
 <span id="q55"></span>
 
 ??? question "形状各向异性与表面各向异性如何竞争决定超薄膜磁矩的面内或垂直取向？"
-    薄膜退磁能 $\frac{1}{2}\mu_0 M_s^2\cos^2\theta$ 倾向将磁矩压在面内，而界面/表面各向异性按 $2K_s/d$ 随膜厚减小迅速增强；当膜厚 $d$ 低于临界厚度时垂直表面项胜出，形成垂直磁各向异性（PMA）。
+    薄膜退磁能（SI 制 $\frac{1}{2}\mu_0 M_s^2\cos^2\theta$，高斯 CGS 制 $2\pi M_s^2\cos^2\theta$）倾向将磁矩压在面内，而界面/表面各向异性按 $2K_s/d$ 随膜厚减小迅速增强；当膜厚 $d$ 低于临界厚度时垂直表面项胜出，形成垂直磁各向异性（PMA）。
 
 <!-- /question -->
 

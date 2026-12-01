@@ -35,11 +35,13 @@ Heisenberg 交换作用 $-2J\,\mathbf S_i\cdot\mathbf S_j$ 只取决于相邻自
 
 ### 六类磁各向异性总览
 
-| 类型 | 典型能量密度形式（SI 制） | 物理起源与关键特征 |
+> 单位换算提醒：能量密度换算为 $1\ \mathrm{J\cdot m^{-3}} = 10\ \mathrm{erg\cdot cm^{-3}}$。以下能量密度与测量公式均严格按对应课件页的原单位制标注。
+
+| 类型 | 典型能量密度形式（按课件原单位制） | 物理起源与关键特征 |
 | --- | --- | --- |
-| **1. 磁晶各向异性** | 单轴：$F_K = K_0 + K_1\sin^2\theta + K_2\sin^4\theta$<br>立方：$F_K = K_0 + K_1(\alpha_1^2\alpha_2^2 + \alpha_2^2\alpha_3^2 + \alpha_3^2\alpha_1^2) + K_2\alpha_1^2\alpha_2^2\alpha_3^2$ | 源于**自旋轨道耦合（SOC）**与晶体场耦合。BCC Fe：$K_1 > 0$（易轴 $\langle 100\rangle$）；FCC Ni：$K_1 < 0$（易轴 $\langle 111\rangle$）；HCP Co 强单轴易轴 $[0001]$。温度趋于 $T_C$ 时快速趋零 |
-| **2. 形状各向异性** | $F_d = \frac{1}{2}\mu_0(N_x M_x^2 + N_y M_y^2 + N_z M_z^2)$，$N_x+N_y+N_z=1$ | 源于长程偶极退磁场 $\mathbf H_d = -\mathbf N\mathbf M$。球体 $N_x=N_y=N_z=1/3$（无形状各向异性）；无限大薄膜 $N_\perp=1, N_\parallel=0$，退磁能 $\frac{1}{2}\mu_0 M_s^2\cos^2\theta$（$\theta$ 为 $\mathbf M$ 与法线夹角）倾向将磁矩压在**面内** |
-| **3. 表面/界面各向异性** | $K_{\mathrm{eff}} = K_V + \frac{2K_s}{d}$（$d$ 为膜厚） | 表面/界面原子对称性破缺。当 $K_s$ 足够大且膜厚 $d$ 减薄至临界厚度 $d_c$ 以下时，可战胜退磁能 $\frac{1}{2}\mu_0 M_s^2$，产生**垂直磁各向异性（PMA）** |
+| **1. 磁晶各向异性** | 单轴：$F_K = K_0 + K_1\sin^2\theta + K_2\sin^4\theta$<br>立方：$F_K = K_0 + K_1(\alpha_1^2\alpha_2^2 + \alpha_2^2\alpha_3^2 + \alpha_3^2\alpha_1^2) + K_2\alpha_1^2\alpha_2^2\alpha_3^2$ | 源于**自旋轨道耦合（SOC）**与晶体场耦合。BCC Fe：$K_1 \approx 4.2\times 10^5\ \mathrm{erg/cm^3}\,(4.2\times 10^4\ \mathrm{J/m^3}) > 0$（易轴 $\langle 100\rangle$）；FCC Ni：$K_1 \approx -3\times 10^4\ \mathrm{erg/cm^3} < 0$（易轴 $\langle 111\rangle$）；HCP Co $K_1 \approx 4.1\times 10^6\ \mathrm{erg/cm^3}$ 强单轴易轴 $[0001]$。温度趋于 $T_C$ 时快速趋零 |
+| **2. 形状各向异性** | **【SI，S23 P.57–58】**$F_d = \frac{1}{2}\mu_0(N_x M_x^2 + N_y M_y^2 + N_z M_z^2)$，$N_x+N_y+N_z=1$<br>（**【高斯 CGS】**$N_x+N_y+N_z=4\pi$，薄膜退磁能为 $2\pi M_s^2\cos^2\theta$） | 源于长程偶极退磁场 $\mathbf H_d = -\mathbf N\mathbf M$。球体各向同性（SI $1/3$，CGS $4\pi/3$）；无限大薄膜退磁能 $\frac{1}{2}\mu_0 M_s^2\cos^2\theta$（CGS 写 $2\pi M_s^2\cos^2\theta$，$\theta$ 为 $\mathbf M$ 与法线夹角）倾向将磁矩压在**面内** |
+| **3. 表面/界面各向异性** | $K_{\mathrm{eff}} = K_V + \frac{2K_s}{d}$（$d$ 为膜厚） | 表面/界面原子对称性破缺。当 $K_s$ 足够大且膜厚 $d$ 减薄至临界厚度 $d_c$ 以下时，可战胜形状退磁能，产生**垂直磁各向异性（PMA）** |
 | **4. 诱导各向异性** | 单轴项 $-K_u\cos^2\theta$ | 磁场退火、冷轧、斜入射生长诱导定向缺陷、原子对有序或织构，对工程软磁材料至关重要 |
 | **5. 交换各向异性（交换偏置）** | $E_a = -K_d\cos\theta$（**单向**而非双轴！） | FM/AFM 界面在磁场下冷却越过 $T_N$ 形成界面交换耦合（Meiklejohn & Bean 1956），表现为**磁滞回线沿磁场轴平移（偏置场 $H_{\mathrm{EB}}$）且矫顽力增大**，是自旋阀/MTJ 钉扎层的基础 |
 | **6. 磁弹各向异性（逆磁致伸缩）** | $E_{me} = -\frac{3}{2}\lambda_s\sigma\cos^2\theta$（亦写作 $-\frac{1}{2}\lambda_s\sigma(3\cos^2\theta - 1)$） | 磁化引发晶格应变（磁致伸缩 $\lambda_s = \Delta l/l$），反之单轴机械应力 $\sigma$ 诱导磁各向异性（Fe 的 $\lambda_{100}>0, \lambda_{111}<0$；Ni 均为负） |
@@ -64,12 +66,14 @@ $$
 
 ### 四类磁各向异性实验测量方法
 
-| 方法 | 核心公式（以单轴各向异性为例，SI 制） | 适用条件与优缺点 |
+> 单位约定：**【高斯 CGS 制为主】**（严格对齐 S23 第 42–48 页；SI 制换算在对应条目括号内注明）。
+
+| 方法 | 核心公式（按课件 S23 P.42–48 原单位制） | 适用条件与优缺点 |
 | --- | --- | --- |
-| **1. 难轴饱和磁场法** | 沿难轴加场，$\frac{\partial U}{\partial\theta}=0 \implies H = \frac{2K_1}{\mu_0 M_s}\left(\frac{M}{M_s}\right) + \frac{4K_2}{\mu_0 M_s}\left(\frac{M}{M_s}\right)^3$；饱和场 $H_s = \frac{2K_1+4K_2}{\mu_0 M_s}$（$K_2=0$ 时难轴曲线严格线性，斜率直读 $H_K = \frac{2K_1}{\mu_0 M_s}$） | 严格要求**单畴一致转动**；若存在分畴则失效 |
-| **2. 磁化功法（面积法）** | $W = \mu_0\int_0^{M_s} H\,dM$；各向异性能等于难轴与易轴磁化曲线和纵轴围成面积之差 | 须从**退磁态**出发测初始磁化曲线，且忽略磁畴间耗散 |
-| **3. 转矩法** | $L(\theta) = -\frac{\partial F_K}{\partial\theta} = \mu_0 M_s H\sin(\phi - \theta)$；立方 $(001)$ 面 $L_{001} = -\frac{K_1}{2}\sin 4\theta$，$(110)$ 面同时含 $K_1, K_2$ 高次谐波 | 精度高、可直接傅里叶拟合分离 $K_1, K_2$（可用转矩磁强计，或结合 SQUID/VSM/MOKE/AMR 测磁矩偏角） |
-| **4. 铁磁共振（FMR）** | 球形/各向同性有效场 $\omega = \gamma\mu_0 H_{\mathrm{eff}}$；薄膜 Kittel 公式：面内 $\omega = \gamma\mu_0\sqrt{H(H+M_s)}$、垂直 $\omega = \gamma\mu_0(H-M_s)$（再叠加各向异性场 $H_K$） | 转角测共振场 $H_{\mathrm{res}}(\phi)$，易轴处 $H_K$ 同向叠加故所需外加共振场**最小**；灵敏度极高，极适合超薄膜 |
+| **1. 难轴饱和磁场法** | **【高斯 CGS】**$U = K_0 + K_1\sin^2\theta + K_2\sin^4\theta - \mathbf M\cdot\mathbf H$，$\frac{\partial U}{\partial\theta}=0 \implies H = \frac{2K_1}{M_s}\left(\frac{M}{M_s}\right) + \frac{4K_2}{M_s}\left(\frac{M}{M_s}\right)^3$；饱和场 $H_s = \frac{2K_1+4K_2}{M_s}$，$K_2=0$ 时 $H_K = \frac{2K_1}{M_s}$（SI 制分母补 $\mu_0$） | 严格要求**单畴一致转动**；若存在分畴则失效 |
+| **2. 磁化功法（面积法）** | **【高斯 CGS】**$W = \int_0^{M_s} H\,dM\;(\mathrm{erg/cm^3})$（SI 制乘 $\mu_0$，单位 $\mathrm{J/m^3}$）；各向异性能等于难轴与易轴磁化曲线和纵轴围成面积之差 | 须从**退磁态**出发测初始磁化曲线，且忽略磁畴间耗散 |
+| **3. 转矩法** | $L(\theta) = -\frac{\partial F_K}{\partial\theta} = M_s H\sin(\phi - \theta)$（**【高斯 CGS】**P.47；**【SI】**乘 $\mu_0$，P.46）；立方 $(001)$ 面 $L_{001} = -\frac{K_1}{2}\sin 4\theta$，$(110)$ 面 $L_{110} = -K_1\frac{2\sin 2\theta+3\sin 4\theta}{8} + K_2\frac{\sin 2\theta - 4\sin 4\theta - 3\sin 6\theta}{64}$ | 精度高、可直接傅里叶拟合分离 $K_1, K_2$（可用转矩磁强计，或结合 SQUID/VSM/MOKE/AMR 测磁矩偏角） |
+| **4. 铁磁共振（FMR）** | **【高斯 CGS】**$\frac{1}{\gamma}\frac{\partial\mathbf M}{\partial t} = -(\mathbf M\times\mathbf H_{\mathrm{eff}}) + \frac{G}{\gamma^2 M_s^2}(\mathbf M\times\frac{\partial\mathbf M}{\partial t})$；共振条件 $\hbar\omega = g\mu_B H_{\mathrm{eff}}$（薄膜 Kittel：面内 $\omega=\gamma\sqrt{H(H+4\pi M_s)}$、垂直 $\omega=\gamma(H-4\pi M_s)$；SI 制替换 $H_{\mathrm{eff}}\to\mu_0 H_{\mathrm{eff}}$、$4\pi M_s\to M_s$） | 转角测共振场 $H_{\mathrm{res}}(\phi)$，易轴处 $H_K$ 同向叠加故所需外加共振场**最小**；灵敏度极高，极适合超薄膜 |
 
 ## 7.10 磁畴起源、典型构型与畴壁计算
 
@@ -85,11 +89,19 @@ $$
 \boxed{E_{\mathrm{tot}} = E_{\mathrm{ex}}\;(\text{交换能}) + E_d\;(\text{退磁/偶极能}) + E_K\;(\text{磁各向异性能}) + E_Z\;(\text{塞曼能})}.
 $$
 
+其中偶极相互作用能按课件 S24 第 5 页**【高斯 CGS 制】**写作（SI 制前置 $\frac{\mu_0}{4\pi}$）：
+
+$$
+E_{\mathrm{dipole}} = \frac{1}{2}\sum_{i\ne j}\frac{1}{r_{ij}^3}\left[\mathbf m_i\cdot\mathbf m_j - 3\frac{(\mathbf r_{ij}\cdot\mathbf m_i)(\mathbf r_{ij}\cdot\mathbf m_j)}{r_{ij}^2}\right].
+$$
+
 - **形成磁畴的驱动力**：若整块磁体保持单畴，表面产生大量自由磁荷与巨大外部杂散场（退磁能极高）；分裂为多个反平行磁畴或形成**闭合畴（closure domains）**、**磁涡旋（magnetic vortex）**可极大降低退磁能。
 - **限制无限细分的阻力**：相邻磁畴之间的过渡区称为**畴壁（Domain Wall）**，畴壁内自旋偏离平行（增加交换能）且偏离易轴（增加各向异性能），因此磁畴尺寸停留在“退磁能减小量 = 畴壁能增加量”的平衡点。
-- **典型构型与退磁能排序**：垂直各向异性体系中，细化表面磁荷分布可依次降低退磁能（**片状畴 > 棋盘畴 > 圆柱畴 > 波纹畴**），厚单晶表面还常出现分形细化的**树枝状磁畴**；外加垂直磁场可稳定孤立的**磁泡畴（bubble domain）**。面内体系常见四度闭合畴、图案化微盘中的涡旋态与薄膜横结畴壁（cross-tie wall）。此外，在超薄膜中随膜厚或温度变化，当垂直表面各向异性与形状退磁能相互抵消时，会发生**自旋重取向相变（SRT, Spin Reorientation Transition）**，垂直单畴与面内态之间常出现规则的**条纹畴（stripe domain）**过渡区（S24 第 8、18、22 页）。
+- **典型构型与退磁能排序**：垂直各向异性体系中，细化表面磁荷分布可依次降低退磁能（**片状畴 > 棋盘畴 > 圆柱畴 > 波纹畴**），厚单晶表面还常出现分形细化的**树枝状磁畴**；外加垂直磁场可稳定孤立的**磁泡畴（bubble domain）**。面内体系常见四度闭合畴、图案化微盘中的涡旋态与薄膜横结畴壁（cross-tie wall）。此外，在超薄膜中随膜厚或温度变化，有效各向异性能按课件 S24 第 18 页**【高斯 CGS 制】**写作 $E = -K_{\mathrm{eff}}\cos^2\theta = -(K_{\mathrm{cry}} - 2\pi M^2 d)\cos^2\theta$（SI 制对应 $-\frac{1}{2}\mu_0 M^2 d$）；当垂直项与形状退磁项抵消时发生**自旋重取向相变（SRT, Spin Reorientation Transition）**，垂直单畴与面内态之间常出现规则的**条纹畴（stripe domain）**过渡区（S24 第 8、18、22 页）。
 
 ### Bloch 畴壁宽度与畴壁能推导
+
+> 单位约定：**【标准 SI 制】**（对齐 S24 第 30–37 页：$A$ 单位 $\mathrm{J\cdot m^{-1}}$，$K_u$ 单位 $\mathrm{J\cdot m^{-3}}$，$\gamma$ 单位 $\mathrm{J\cdot m^{-2}}$，$1\ \mathrm{mJ\cdot m^{-2}} = 1\ \mathrm{erg\cdot cm^{-2}}$）。
 
 在 $180^\circ$ 畴壁中，按磁矩旋转平面与畴壁面的几何关系分为两类：
 
@@ -202,7 +214,7 @@ $$
 
 ### 反磁化机制：一致转动、成核与畴壁钉扎
 
-1. **Stoner–Wohlfarth 单畴一致转动模型**：设单畴粒子易轴与磁场夹角为 $\theta_0$，磁化强度 $\mathbf M_s$ 与磁场夹角为 $\theta$，单位体积自由能为：
+1. **Stoner–Wohlfarth 单畴一致转动模型（【标准 SI 制】，对齐 S25 第 18 页）**：设单畴粒子易轴与磁场夹角为 $\theta_0$，磁化强度 $\mathbf M_s$ 与磁场夹角为 $\theta$，单位体积自由能为：
 
 $$
 E(\theta) = -K_u\cos^2(\theta - \theta_0) - \mu_0 H M_s\cos\theta.

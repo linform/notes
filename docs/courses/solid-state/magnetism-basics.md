@@ -77,8 +77,8 @@ $$
 | 体积磁化率 | $\chi$ | 无量纲 | 无量纲（常写 $\mathrm{emu/(cm^3\cdot Oe)}$） | $\chi_{\mathrm{SI}} = 4\pi\,\chi_{\mathrm{CGS}}$ |
 | 相对磁导率 | $\mu_r$ | 无量纲 | 无量纲 | $\mu_{r,\mathrm{SI}} = \mu_{\mathrm{CGS}}$ |
 
-!!! warning "单位制易错陷阱：$\mu_B$ 的两种定义"
-    标准 SI 制（Kennelly/安培环流约定）中，**玻尔磁子** $\mu_B = \frac{e\hbar}{2m_e} \approx 9.274\times 10^{-24}\ \mathrm{A\cdot m^2\,(J/T)}$，磁矩能量为 $U = -\boldsymbol\mu\cdot\mathbf B = -\mu_0\boldsymbol\mu\cdot\mathbf H$。部分传统中文磁学教材及课件 S19 第 50 页、S21 第 5 页采用 Sommerfeld 磁偶极矩约定 $M_B = \mu_0\mu_B \approx 1.1654\times 10^{-29}\ \mathrm{Wb\cdot m}$，此时能量写作 $-\mathbf j_m\cdot\mathbf H$（公式中不显含 $\mu_0$）。阅读和代入公式时务必先确认磁矩单位是 $\mathrm{A\cdot m^2}$ 还是 $\mathrm{Wb\cdot m}$！
+!!! warning "本章单位制总览（严格对齐课件原单位制）"
+    第 7 章课件（S19–S25）在不同小节中先后使用了三套磁学单位约定：**标准 SI 制**（显式带 $\mu_0$，玻尔磁子 $\mu_B = \frac{e\hbar}{2m_e} \approx 9.274\times 10^{-24}\ \mathrm{A\cdot m^2\,(J/T)}$）、**高斯 CGS 制**（$\mu_0=1$，磁场用 $\mathrm{Oe/Gs}$，能量密度用 $\mathrm{erg/cm^3}$，带光速 $c$ 或 $4\pi$ 因子）以及传统中文磁学教材常用的**索末菲 SI 约定**（定义磁偶极矩玻尔磁子 $M_B = \mu_0\mu_B \approx 1.1654\times 10^{-29}\ \mathrm{Wb\cdot m}$、磁极化强度 $I = \mu_0 M$，其公式结构与高斯 CGS 制同构、不显含 $\mu_0$）。为便于对照课件复习与考试，**本章正文严格按各节对应课件的原单位制书写**，并在每节开头以 `【SI 制】`、`【高斯 CGS 制】`、`【索末菲 SI / 高斯同构】` 标明所用体系及换算方法。
 
 ## 7.2 原子磁矩、洪德法则与朗德 g 因子
 
@@ -147,6 +147,8 @@ $$
 
 ### 轨道电子抗磁性：朗之万经典理论
 
+> 单位约定：**【标准 SI 制】**（对齐 S21 第 18–21 页；换作高斯 CGS 制时 $\omega_L = \frac{eH}{2m_e c}$，$\chi_{\mathrm{dia}}^{\mathrm{CGS}} = -\frac{NZe^2}{6m_e c^2}\overline{r^2}$）。
+
 外磁场穿过原子内绕核运动的电子轨道时，由电磁感应（楞次定律）诱导附加环流，其磁矩恒与外场**反向**。从力学角度看，电子轨道角动量 $\mathbf L$ 受到磁场力矩 $\frac{d\mathbf L}{dt} = \boldsymbol\mu_l\times\mathbf B = -\frac{e}{2m_e}\mathbf L\times\mathbf B$，绕磁场方向以**拉莫尔频率（Larmor frequency）**进动：
 
 $$
@@ -163,26 +165,28 @@ $$
 
 ### 局域磁矩顺磁性：朗之万经典理论与布里渊量子理论
 
+> 单位约定：**【索末菲 SI / 高斯 CGS 同构记法】**（对齐 S21 第 27–31 页：记磁极化强度 $I$、玻尔磁子 $M_B = \mu_0\mu_B = 1.1654\times 10^{-29}\ \mathrm{Wb\cdot m}$、原子磁矩 $M$，公式不显含 $\mu_0$；在高斯 CGS 制下令 $\mu_0=1$ 并将 $I\to M_{\mathrm{CGS}},\, M_B\to\mu_B^{\mathrm{CGS}}$，公式形式完全一致）。
+
 设单位体积有 $N$ 个彼此无相互作用的永久磁矩。
 
-1. **经典朗之万理论（取向连续）**：单磁矩大小为 $\mu$，与外场夹角 $\theta$ 处势能 $U = -\mu_0\mu H\cos\theta$。令无量纲参数 $\alpha = \frac{\mu_0\mu H}{k_BT}$，由 Boltzmann 分布对球面立体角积分：
+1. **经典朗之万理论（取向连续）**：单磁矩大小为 $M$，与外场夹角 $\theta$ 处势能 $U = -M H\cos\theta$。令无量纲参数 $\alpha = \frac{M H}{k_BT}$，由 Boltzmann 分布对球面立体角积分：
 
 $$
-M = N\mu\langle\cos\theta\rangle
-= N\mu\frac{\int_0^\pi e^{\alpha\cos\theta}\cos\theta\sin\theta\,d\theta}{\int_0^\pi e^{\alpha\cos\theta}\sin\theta\,d\theta}
-= N\mu\,L(\alpha),
+I = N M\langle\cos\theta\rangle
+= N M\frac{\int_0^\pi e^{\alpha\cos\theta}\cos\theta\sin\theta\,d\theta}{\int_0^\pi e^{\alpha\cos\theta}\sin\theta\,d\theta}
+= N M\,L(\alpha),
 $$
 
-其中**朗之万函数** $L(\alpha) = \coth\alpha - \frac{1}{\alpha}$。在常规实验条件下（如 $T=300\ \mathrm{K}, H=1\ \mathrm{MA/m}$），$\alpha \sim 10^{-3} \ll 1$，展开 $L(\alpha) = \frac{\alpha}{3} - \frac{\alpha^3}{45} + \cdots$，立即导出**居里定律（Curie's Law）**：
+其中**朗之万函数** $L(\alpha) = \coth\alpha - \frac{1}{\alpha}$。在常规实验条件下（如 $T=300\ \mathrm{K}, H=1\ \mathrm{MA/m}$），$\alpha \approx 0.003 \ll 1$，展开 $L(\alpha) = \frac{\alpha}{3} - \frac{\alpha^3}{45} + \cdots$，立即导出**居里定律（Curie's Law）**：
 
 $$
-\boxed{\chi = \frac{M}{H} = \frac{N\mu_0\mu^2}{3k_BT} = \frac{C}{T}}.
+\boxed{\chi = \frac{I}{H} = \frac{N M^2}{3k_BT} = \frac{C}{T}}.
 $$
 
-2. **量子布里渊理论（角动量空间量子化）**：总角动量沿外场投影仅允许取 $2J+1$ 个分立值 $M_J = J, J-1, \dots, -J$，势能 $U(M_J) = -\mu_0 g_J \mu_B M_J H$。定义 $\alpha = \frac{\mu_0 g_J J \mu_B H}{k_BT}$，将积分换为离散求和，导出**布里渊函数（Brillouin function）** $B_J(\alpha)$：
+2. **量子布里渊理论（角动量空间量子化）**：总角动量沿外场投影仅允许取 $2J+1$ 个分立值 $J_z = J, J-1, \dots, -J$，势能 $U(J_z) = -g_J M_B J_z H$。定义 $\alpha = \frac{g_J J M_B H}{k_BT}$，将积分换为离散求和，导出**布里渊函数（Brillouin function）** $B_J(\alpha)$：
 
 $$
-M = N g_J J \mu_B\,B_J(\alpha),\qquad
+I = N g_J J M_B\,B_J(\alpha),\qquad
 \boxed{B_J(\alpha) = \frac{2J+1}{2J}\coth\!\left(\frac{2J+1}{2J}\alpha\right) - \frac{1}{2J}\coth\!\left(\frac{\alpha}{2J}\right)}.
 $$
 
@@ -190,10 +194,11 @@ $$
 - **高温弱场展开**（$\alpha \ll 1$）：$B_J(\alpha) \approx \frac{J+1}{3J}\alpha$，给出量子居里定律：
 
 $$
-\boxed{\chi = \frac{N\mu_0 g_J^2 J(J+1)\mu_B^2}{3k_BT} = \frac{N\mu_0\mu_{\mathrm{eff}}^2}{3k_BT} = \frac{C}{T}}.
+\boxed{\chi = \frac{N g_J^2 J(J+1) M_B^2}{3k_BT} = \frac{N M_{\mathrm{eff}}^2}{3k_BT} = \frac{C}{T}},\qquad M_{\mathrm{eff}} = g_J\sqrt{J(J+1)}\,M_B.
 $$
 
-- **低温强场饱和**（$\alpha \gg 1$，如液氦温区与数特斯拉至数十特斯拉强磁场）：$B_J(\alpha) \to 1$，$M \to N g_J J \mu_B$，钾铬矾（$J=3/2$）、铁铵矾（$J=5/2$）、硫酸钆（$J=7/2$）的实验数据以 $H/T$ 为横坐标与对应 $B_J(\alpha)$ 曲线高度吻合。
+- **单位制换算提醒**：按索末菲 SI 约定，$I/H = \mu_0 M_{\mathrm{SI}}/H$ 的量纲为 $\mathrm{H\cdot m^{-1}}$；换回标准 SI 无量纲体积磁化率时，除以 $\mu_0$ 并代入 $M_B = \mu_0\mu_B$，立得 $\chi_{\mathrm{SI}} = \frac{N\mu_0 g_J^2 J(J+1)\mu_B^2}{3k_BT}$（$\alpha = \frac{\mu_0 g_J J\mu_B H}{k_BT}$）。
+- **低温强场饱和**（$\alpha \gg 1$，如液氦温区与强磁场）：$B_J(\alpha) \to 1$，$I \to N g_J J M_B$，钾铬矾（$J=3/2$）、铁铵矾（$J=5/2$）、硫酸钆（$J=7/2$）的实验数据以 $H/T$ 为横坐标与对应 $B_J(\alpha)$ 曲线高度吻合。
 
 ## 7.4 传导电子磁性：泡利顺磁与朗道抗磁
 
@@ -202,6 +207,8 @@ $$
 Li、Na、K 等碱金属以及 Al 等简单金属不含局域未满 $d/f$ 壳层，却表现出微弱且**几乎与温度无关的顺磁性**（$\chi \sim 10^{-5}$），经典居里定律（$\propto 1/T$）完全失效——这正是简并费米气体的量子效应。
 
 ### 泡利自旋顺磁性（Pauli Paramagnetism）
+
+> 单位约定：**【标准 SI 制】**（对齐 S21 第 32–33 页；换作高斯 CGS 制时令 $\mu_0=1$，即 $\chi_P^{\mathrm{CGS}} = \mu_B^2\mathcal D(E_F) = \frac{3n\mu_B^2}{2E_F}$，与下方朗道抗磁及 7.8 节 Stoner 推导直接衔接）。
 
 外磁场 $\mathbf H$ 使传导电子两个自旋子带发生塞曼劈裂：自旋磁矩平行外场（$\uparrow$）的子带能量下移 $-\mu_0\mu_B H$，反平行（$\downarrow$）的子带能量上移 $+\mu_0\mu_B H$。热平衡要求两子带共享同一化学势 $E_F$，因而宽约 $\mu_0\mu_B H$ 的自旋反平行电子翻转为自旋平行态。每单位体积两个子带的净粒子数差为（设 $\mathcal D(E_F)$ 为包含双自旋的单位体积总态密度，故单自旋子带态密度为 $\frac{1}{2}\mathcal D(E_F)$）：
 
@@ -220,20 +227,31 @@ $$
 
 ### 朗道轨道抗磁性（Landau Diamagnetism）
 
+> 单位约定：**【高斯 CGS 制】**（对齐 S21 第 34–36 页：$\omega_c = \frac{eH}{m_e c}$，$\mu_B = \frac{e\hbar}{2m_e c} = \frac{eh}{4\pi m_e c}$；换回标准 SI 制时 $\omega_c = \frac{eB}{m_e}$、$\chi_L^{\mathrm{SI}} = -\frac{1}{3}\mu_0\mu_B^2\mathcal D(E_F)$，比值 $\chi_L/\chi_P = -1/3$ 与单位制无关）。
+
 除自旋外，传导电子在磁场中绕磁感线作回旋运动，垂直磁场平面内的动能被量子化为分立的**朗道能级（Landau levels）**：
 
 $$
-E(n, k_z) = \frac{\hbar^2 k_z^2}{2m_e} + \left(n + \frac{1}{2}\right)\hbar\omega_c, \qquad \omega_c = \frac{eB}{m_e} = \frac{2\mu_B B}{\hbar}.
+E(n, p_z) = \frac{p_z^2}{2m_e} + \left(n + \frac{1}{2}\right)\hbar\omega_c
+= \frac{p_z^2}{2m_e} + \frac{ehH}{2\pi m_e c}\left(n + \frac{1}{2}\right)
+= \frac{p_z^2}{2m_e} + 2\mu_B H\left(n + \frac{1}{2}\right).
 $$
 
-每个朗道能级具有高度简并度，由配分函数求自由能并对磁场求导，在高温弱场经典极限下导出单粒子轨道抗磁贡献为 $-\frac{1}{3}\frac{n\mu_0\mu_B^2}{k_BT}$；对简并费米气体（将参与响应的经典比例 $n/(k_BT)$ 替换为费米面态密度 $\mathcal D(E_F) = \frac{3n}{2E_F}$，严格计算由 Euler–Maclaurin 求和给出），得到**朗道抗磁磁化率**：
+由相空间态密度与 $p_\perp dp_\perp = 2m_e\mu_B H$，每个朗道能级在 $dp_z$ 内的简并度为 $g_n = \frac{2eV}{h^2 c}H\,dp_z$（注：课件 S21 第 35 页将此处的 $h$ 误印作 $\hbar$，见参考资料勘误表）。对 $n$ 和 $p_z$ 求和得单粒子配分函数与热力学势 $\Phi = -k_B T\ln Z$：
 
 $$
-\boxed{\chi_L = -\frac{1}{3}\mu_0\mu_B^2\mathcal D(E_F) = -\frac{1}{3}\chi_P}.
+Z = \frac{e V H}{c h^2}\frac{\sqrt{2\pi m_e k_B T}}{2\sinh\!\left(\frac{\mu_B H}{k_B T}\right)},\qquad
+M = N k_B T\frac{\partial\ln Z}{\partial H} = -N\mu_B\left[\coth\!\left(\frac{\mu_B H}{k_B T}\right) - \frac{k_B T}{\mu_B H}\right].
+$$
+
+在高温低场（$\mu_B H \ll k_BT$）经典极限下得单粒子轨道抗磁率 $\chi_{\text{抗磁}}^{\mathrm{cl}} = -\frac{1}{3}\frac{n\mu_B^2}{k_B T}$；对简并金属，仅费米面附近宽约 $k_BT$ 的电子（有效浓度 $n' = \mathcal D(E_F)k_BT = \frac{3}{2}\frac{nk_BT}{E_F}$）参与响应，代入即得高斯 CGS 制下的**朗道抗磁磁化率**（严格推导由 Euler–Maclaurin 求和给出）：
+
+$$
+\boxed{\chi_L = -\frac{1}{2}\frac{n\mu_B^2}{E_F} = -\frac{1}{3}\mu_B^2\mathcal D(E_F) = -\frac{1}{3}\chi_P}.
 $$
 
 - **自由电子气净磁化率**：$\chi_{\mathrm{cond}} = \chi_P + \chi_L = +\frac{2}{3}\chi_P > 0$，总体呈弱顺磁性。
-- **实际金属的修正**：当考虑能带有效质量 $m^*$ 时，泡利顺磁涉及电子真实自旋磁矩 $\mu_B$（$\chi_P \propto m^*$），而朗道抗磁涉及回旋频率 $\omega_c = eB/m^*$（$\chi_L \propto 1/m^*$），故一般能带中 $\chi_L/\chi_P = -\frac{1}{3}(m_e/m^*)^2$。在有效质量极小的半金属（如 Bi）中，朗道抗磁性可远超泡利顺磁性而呈现强抗磁性；对 Cu、Ag、Au 等贵金属，填满的 $d$ 壳层离子实朗之万抗磁超过传导电子净顺磁，故宏观表现为抗磁性。
+- **实际金属的修正**：当考虑能带有效质量 $m^*$ 时，泡利顺磁涉及电子真实自旋磁矩 $\mu_B$（$\chi_P \propto m^*$），而朗道抗磁涉及回旋频率 $\omega_c \propto 1/m^*$（$\chi_L \propto 1/m^*$），故一般能带中 $\chi_L/\chi_P = -\frac{1}{3}(m_e/m^*)^2$。在有效质量极小的半金属（如 Bi）中，朗道抗磁性可远超泡利顺磁性而呈现强抗磁性；对 Cu、Ag、Au 等贵金属，填满的 $d$ 壳层离子实朗之万抗磁超过传导电子净顺磁，故宏观表现为抗磁性。
 
 <!-- /course:body -->
 
