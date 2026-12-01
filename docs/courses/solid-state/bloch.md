@@ -92,7 +92,7 @@ V(\mathbf r)=\sum_{\mathbf Q}V_{\mathbf Q}e^{i\mathbf Q\cdot\mathbf r},
 V_{\mathbf Q}=\frac1\Omega\int_\Omega V(\mathbf r)e^{-i\mathbf Q\cdot\mathbf r}d\mathbf r.
 $$
 
-这里 $V_{\mathbf Q}$ 的单位是能量，$\bar V=V_{\mathbf0}$ 是平均势；实势满足 $V_{-\mathbf Q}=V_{\mathbf Q}^*$。取全晶体归一化平面波基底：
+这里 $V_{\mathbf Q}$ 的单位是能量（课件 S10–S11 亦常将其记作 $U_{\mathbf G}$ 或 $U_{mn}$），$\bar V=V_{\mathbf0}$ 是平均势；实势满足 $V_{-\mathbf Q}=V_{\mathbf Q}^*$。取全晶体归一化平面波基底：
 
 $$
 \psi_{n\mathbf k}=\frac1{\sqrt{\mathcal V}}
@@ -120,7 +120,7 @@ $$
 
 在 $G_m=mg$ 基底下，只有相邻索引耦合，矩阵为三对角。可以将所有能量整体加 $U_0$ 而去掉平均势，但必须声明能量零点改变，不能把 $\bar V$ 当作不存在。
 
-**单位提醒（对照课件 S10–S11 与 A1）**：正文至 4.21 节保留显式 $\hbar^2/(2m_e)$；课件 S10–S11 与官方作业答案 A1 第 21–22 页常取无量纲 / Rydberg 型单位约定 $\frac{\hbar^2}{2m_e}=1$，此时中心方程对角项直接简记为 $|\mathbf k+\mathbf G|^2$（二阶简并行列式对角元写 $|\mathbf k+\mathbf G_n|^2-\varepsilon$）。注意与 4.22 节 Hartree 原子单位（$\hbar=m_e=e=4\pi\varepsilon_0=1$，动能 $-\nabla^2/2$）区分，不可混用。
+**单位对照（S10–S11 与 A1）**：S10 第 20 页与正文 4.1–4.21 节显式保留 $\frac{\hbar^2}{2m_e}$；而课件 S10 第 21–28 页、S11 第 3–20 页及官方作业答案 A1 第 21–23 页采用 **Rydberg 型原子单位**（令 $\frac{\hbar^2}{2m_e}=1$），此时中心方程简记为 $\sum_{\mathbf G'}\big[|\mathbf k+\mathbf G|^2\delta_{\mathbf G\mathbf G'}+U_{\mathbf G-\mathbf G'}\big]C_{n\mathbf k}(\mathbf G')=\varepsilon_n(\mathbf k)C_{n\mathbf k}(\mathbf G)$，二阶简并行列式对角元直接写 $|\mathbf k+\mathbf G_n|^2-\varepsilon$。注意与 4.22 节 Hartree 原子单位（$\hbar=m_e=e=4\pi\varepsilon_0=1$，动能 $-\frac12\nabla^2$）严格区分，不可混用。
 
 ## 4.9 空晶格：先学会折叠，再谈开隙
 

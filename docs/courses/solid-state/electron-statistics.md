@@ -30,7 +30,7 @@ tags:
 
 来源：S12，第 2–7 页。
 
-定义样品总态密度 $D(\varepsilon)$，使 $D(\varepsilon)d\varepsilon$ 为能量区间内的单电子态数；若单位体积态密度为 $\mathcal D$，则 $D=\mathcal V\mathcal D$。自旋简并且能带未单独计入自旋时，
+定义样品总态密度 $D(\varepsilon)$，使 $D(\varepsilon)d\varepsilon$ 为能量区间内的单电子态数；若单位体积态密度为 $\mathcal D$，则 $D=\mathcal V\mathcal D$（注意课件 S12 第 4 页定义的 $D(\varepsilon)=\frac{1}{2\pi^2}(\frac{2m}{\hbar^2})^{3/2}\sqrt\varepsilon$ 不含体积因子，对应本文的单位体积态密度 $\mathcal D(\varepsilon)$；配图中将能量自变量简记为 $E$，即本节的 $\varepsilon$）。自旋简并且能带未单独计入自旋时，
 
 $$
 D(\varepsilon)=\frac{2\mathcal V}{(2\pi)^3}
@@ -207,7 +207,7 @@ $$
 x(t)-x(0)=\frac{2J}{eE}\{\cos[k(t)a]-\cos(k_0a)\}.
 $$
 
-这里 $J$ 为固定的正跃迁能量，$t$ 为时间。观察条件是 $T_B$ 小于散射时间的量级，同时电场不能强到导致显著带间 Zener 跃迁；仅增大电场并不保证观察成功。
+这里 $J$ 为固定的正跃迁能量（对照 4.19 节紧束缚记号，$J=-t_1=|t_1|$），$t$ 为时间。观察条件是 $T_B$ 小于散射时间的量级，同时电场不能强到导致显著带间 Zener 跃迁；仅增大电场并不保证观察成功。
 
 按 $T_B=\tau$ 估计：$a=3\,\text{Å}$、$\tau=10^{-14}\,\mathrm s$ 给出约 $1.38\times10^7\,\mathrm{V/cm}$；超晶格 $a=10\,\mathrm{nm}$、$\tau=10^{-13}\,\mathrm s$ 时约为 $4.14\times10^4\,\mathrm{V/cm}$。较大的周期有利于降低所需电场，数值需保留 $2\pi$ 因子。
 

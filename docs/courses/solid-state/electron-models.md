@@ -28,19 +28,19 @@ tags:
 
 来源：S9，第 4–16、30 页。
 
-电子坐标为 $\mathbf r_i$，原子核坐标为 $\mathbf R_I$，原子核电荷为 $Z_Ie$。非相对论库仑哈密顿量在 SI 制中为
+电子坐标为 $\mathbf r_i$，原子核坐标为 $\mathbf R_I$，原子核电荷为 $Z_Ie$。与课件 S9（第 5、6、9、12–13、30 页）一致，以下非相对论库仑哈密顿量采用**高斯 CGS 静电单位**（库仑势能项不写 $\frac{1}{4\pi\varepsilon_0}$）：
 
 $$
 \begin{aligned}
 \hat H={}&\sum_i\frac{\hat{\mathbf p}_i^2}{2m_e}
 +\sum_I\frac{\hat{\mathbf P}_I^2}{2M_I}
-+\frac12\sum_{i\ne j}\frac{e^2}{4\pi\varepsilon_0|\mathbf r_i-\mathbf r_j|}\\
-&+\frac12\sum_{I\ne J}\frac{Z_IZ_Je^2}{4\pi\varepsilon_0|\mathbf R_I-\mathbf R_J|}
--\sum_{i,I}\frac{Z_Ie^2}{4\pi\varepsilon_0|\mathbf r_i-\mathbf R_I|}.
++\frac12\sum_{i\ne j}\frac{e^2}{|\mathbf r_i-\mathbf r_j|}\\
+&+\frac12\sum_{I\ne J}\frac{Z_IZ_Je^2}{|\mathbf R_I-\mathbf R_J|}
+-\sum_{i,I}\frac{Z_Ie^2}{|\mathbf r_i-\mathbf R_I|}\qquad\text{【高斯 CGS】}.
 \end{aligned}
 $$
 
-电子—核项为负，电子—电子与核—核项为正。两个 $1/2$ 避免重复计数，求和排除同一粒子的自相互作用。
+（换算至 SI 制时，只需将三个库仑势能项中的 $e^2$ 替换为 $\frac{e^2}{4\pi\varepsilon_0}$；S9 原课件将电—核吸引项误印为 $+$ 号，此处已按吸引作用订正为 $-$ 号。）电子—核项为负，电子—电子与核—核项为正。两个 $1/2$ 避免重复计数，求和排除同一粒子的自相互作用。
 
 **Born–Oppenheimer 近似**：电子与核运动的时间尺度通常差别很大，先固定核位置求电子态及势能面，再处理核在势能面上的运动。
 
