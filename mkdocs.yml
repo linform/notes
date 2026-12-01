@@ -18,6 +18,12 @@ nav:
           - 第四章（三） · 电子统计与运动: courses/solid-state/electron-statistics.md
           - 第四章（四） · 紧束缚与石墨烯: courses/solid-state/tight-binding.md
           - 第四章（五） · 密度泛函与自洽计算: courses/solid-state/dft.md
+          - 第五章 · 金属电子论: courses/solid-state/free-electron-metals.md
+          - 第六章（一） · 电子输运与玻尔兹曼方程: courses/solid-state/transport-boltzmann.md
+          - 第六章（二） · 磁阻效应与自旋输运: courses/solid-state/spintronics-transport.md
+          - 第七章（一） · 磁学量与顺抗磁性: courses/solid-state/magnetism-basics.md
+          - 第七章（二） · 磁有序与交换相互作用: courses/solid-state/magnetic-order-exchange.md
+          - 第七章（三） · 磁各向异性与磁畴: courses/solid-state/anisotropy-domains.md
           - 习题与解析: courses/solid-state/exercises.md
           - 复习速查与自测: courses/solid-state/review.md
           - 参考资料与订正: courses/solid-state/references.md

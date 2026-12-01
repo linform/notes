@@ -25,3 +25,38 @@
 *[GGA]: 广义梯度近似（Generalized Gradient Approximation）
 *[PBE]: Perdew–Burke–Ernzerhof 广义梯度泛函
 *[PAW]: 投影缀加波（Projector Augmented-Wave）
+*[RRR]: 剩余电阻比（Residual-Resistance Ratio）
+*[RTA]: 弛豫时间近似（Relaxation Time Approximation）
+*[OMR]: 普通磁阻（Ordinary Magnetoresistance）
+*[AMR]: 各向异性磁阻（Anisotropic Magnetoresistance）
+*[GMR]: 巨磁阻（Giant Magnetoresistance）
+*[TMR]: 隧道磁阻（Tunneling Magnetoresistance）
+*[CMR]: 庞磁阻（Colossal Magnetoresistance）
+*[SMR]: 自旋霍尔磁阻（Spin Hall Magnetoresistance）
+*[MTJ]: 磁隧道结（Magnetic Tunnel Junction）
+*[MRAM]: 磁性随机存储器（Magnetoresistive Random-Access Memory）
+*[STT]: 自旋转移矩（Spin-Transfer Torque）
+*[SOT]: 自旋轨道矩（Spin–Orbit Torque）
+*[OHE]: 常霍尔效应（Ordinary Hall Effect）
+*[AHE]: 反常霍尔效应（Anomalous Hall Effect）
+*[SHE]: 自旋霍尔效应（Spin Hall Effect）
+*[DSHE]: 正自旋霍尔效应（Direct Spin Hall Effect）
+*[ISHE]: 逆自旋霍尔效应（Inverse Spin Hall Effect）
+*[QHE]: 量子霍尔效应（Quantum Hall Effect）
+*[QSHE]: 量子自旋霍尔效应（Quantum Spin Hall Effect）
+*[QAHE]: 量子反常霍尔效应（Quantum Anomalous Hall Effect）
+*[NLSV]: 非局域自旋阀（Non-Local Spin Valve）
+*[FMR]: 铁磁共振（Ferromagnetic Resonance）
+*[LLG]: Landau–Lifshitz–Gilbert 磁化动力学方程
+*[FM]: 铁磁（Ferromagnetic / Ferromagnet）
+*[AFM]: 反铁磁（Antiferromagnetic / Antiferromagnet）
+*[DMI]: Dzyaloshinskii–Moriya 反对称交换相互作用
+*[RKKY]: Ruderman–Kittel–Kasuya–Yosida 间接交换相互作用
+*[PMA]: 垂直磁各向异性（Perpendicular Magnetic Anisotropy）
+*[HAMR]: 热辅助磁记录（Heat-Assisted Magnetic Recording）
+*[MOKE]: 磁光克尔效应（Magneto-Optical Kerr Effect）
+*[MFM]: 磁力显微镜（Magnetic Force Microscopy）
+*[SPLEEM]: 自旋极化低能电子显微镜（Spin-Polarized Low-Energy Electron Microscopy）
+*[PEEM]: 光电子发射显微镜（Photoemission Electron Microscopy）
+*[SEMPA]: 极化分析扫描电子显微镜（SEM with Polarization Analysis）
+*[SP-STM]: 自旋极化扫描隧道显微镜（Spin-Polarized STM）

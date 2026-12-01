@@ -40,6 +40,17 @@ tags:
 | S14，第 8、13–14、17 页 | 独立电子直积、HF 的相关与严格变分不等式 | 费米态需反对称化；HF 已含交换；允许密度满足 $E[n]\ge E_0$ |
 | S14，第 19–20、23 页 | 外势符号、轨道本征值与总能量、交换关联导数 | 统一 $v_{\mathrm{ext}}<0$ 的吸引势；补全双计数修正；使用泛函导数 $\delta E_{xc}/\delta n$ |
 | S14，第 26–28 页 | 将某种赝势的匹配条件推广到全部构造 | 区分 NC、US、PAW，并检查芯价划分与数值收敛 |
+| S15，第 10、12–13 页 | 电子密度公式 $n=N_A Z\rho_m/A$ 的单位量纲，以及 Drude 早期 $\frac12$ 因子与双重误差抵消 | 明确 SI 中用摩尔质量 $M_{\mathrm{mol}}\,(\mathrm{kg/mol})$；对照 5.1 与 5.3 节说明早期估算与严格弛豫方程差异 |
+| S16，第 26、30–31 页 | 将电阻率误写为“电导率的导数”；把磁电导张量对角元 $\sigma_{xx}(B)$ 的衰减直接等同于单带纵向磁阻 | 明确电阻率是电导率张量的矩阵逆 $\boldsymbol\rho=\boldsymbol\sigma^{-1}$；单带常 $\tau$ 模型下 $\rho_{xx}=1/\sigma_0$ 与 $B$ 无关 |
+| S17，第 37、42 页 | 第 37 页速记框漏写 $\hbar$（$\mathbf v=\nabla_{\mathbf k}E$）；第 42 页习题 2 将相空间平衡分布印作 $2m^3/\hbar^3$ | 补全 $\mathbf v=\frac1\hbar\nabla_{\mathbf k}E$；习题 2 严格推导为 $f_0(\mathbf r,\mathbf v)=\frac{2m^3}{h^3}f(E)=\frac{2m^3}{(2\pi\hbar)^3}f(E)$ |
+| S18，第 28、39 页 | TMR 中间等式将 $(R_{\mathrm{AP}}-R_{\mathrm{P}})/R_{\mathrm{P}}$ 误倒写为 $(R_{\mathrm{P}}-R_{\mathrm{AP}})/R_{\mathrm{AP}}$；Edwin Hall 生卒年误印为 1855–1983 | 统一采用 $\mathrm{TMR}=(G_{\mathrm{P}}-G_{\mathrm{AP}})/G_{\mathrm{AP}}=(R_{\mathrm{AP}}-R_{\mathrm{P}})/R_{\mathrm{P}}=2P_1P_2/(1-P_1P_2)$；Edwin Hall 为 1855–1938 |
+| S20，第 32、36 页 | 表格将 $\mathrm{Nd^{3+}}$ 自由离子有效磁矩误印为 $3.52\,\mu_B$；小结将 Landé 拼作 Laude | 精确计算 $\frac{8}{11}\sqrt{24.75}\approx 3.62\,\mu_B$；统一拼写为 Landé 因子 |
+| S21，第 5、18、27–29、38、45 页 | 玻尔磁子混用 $\mu_B=9.274\times10^{-24}\ \mathrm{J/T}$ 与 Sommerfeld 约定 $M_B=\mu_0\mu_B=1.165\times10^{-29}\ \mathrm{Wb\cdot m}$；力矩方程漏 $\mu_0$；铁居里温度列为 $1063\ \mathrm K$ | 正文全采用标准 SI $\mu_B=e\hbar/(2m_e)$ 并显式保留 $\mu_0$，特设警告框辨析两种约定；BCC Fe 标准 $T_C\approx 1043\ \mathrm K$ |
+| S22，第 31、35 页 | 同一份课件先后采用 $\mathcal H_{\mathrm{ex}}=+A\mathbf s_1\cdot\mathbf s_2$（第 31 页）与 $-2A\mathbf s_1\cdot\mathbf s_2$（第 35 页）两种符号约定 | 正文统一采用 $-2A\mathbf s_1\cdot\mathbf s_2$（$A>0$ 铁磁，$A<0$ 反铁磁）并说明符号约定差异 |
+| S23，第 21 页 | Stoner 能量推导中动能项与分子场自能项同时省略因子 $1/2$（比值不变） | 正文补全两项精确的 $1/2$ 系数，并区分总态密度 $\mathcal D(E_F)$ 与单自旋态密度 $\tilde{\mathcal D}(E_F)$ |
+| S24，第 5、31–32 页 | 偶极能公式误把 $(\mathbf r_{ij}\cdot\mathbf m_i)(\mathbf r_{ij}\cdot\mathbf m_j)$ 写成两项均为 $\mathbf m_i$；Fe 畴壁宽代入公式漏掉根号内因子 2 | 补全对称偶极能与 SI 系数 $\frac{\mu_0}{4\pi}$；明确不同晶格交换劲度 $A=cJS^2/a$ 并同时给出离散估算与严格变分解 $4\sqrt{AK_u}$ |
+| S25，第 28 页 | 表 8.5 将 Co 纳米颗粒半径单位误印为 `mm`、$1\times 10^{12}\ \mathrm y$ 误印为 `L×10¹² y` | 正文订正为纳米尺度（$3.0\text{–}5.0\ \mathrm{nm}$）与 $10^{12}$ 年量级 |
+| A1，第 17 页 | 官方作业 5 参考答案高温极限一行笔误写作 $\langle U_{LT}\rangle \to Nk_BT+U_0$ | 高温下标应为 $HT$，且高温展开中零点能 $U_0$ 与玻色分布常数项抵消（见例 6 解析） |
 
 ## 已检索的学习资料
 
@@ -103,7 +114,16 @@ tags:
 | 教材 | 版本核对与获取 | 对应阅读 |
 | --- | --- | --- |
 | 阎守胜《固体物理基础》，北京大学出版社 | [高校馆藏书目](https://opac.hbnu.edu.cn/ILASOPAC/NTRdrBookRetr.do?LeftSubjectKey=%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%AD%A6&LeftSubjectType=subject&PageNum=10&ResearchSearchType=null&SearchKey=O48&SearchType=classno&researchSearchKey=null&searchWay=searchWayPrv)记录 2000 年版，ISBN 7-301-04629-4；[国科大课程书目](https://jwba.ucas.ac.cn/sc/course/courseplan/319959)另列第 3 版（2011）。借阅时核对手中版本。 | 电子气体、能带、晶格振动；按主题查目录。 |
-| 黄昆原著、韩汝琦改编《固体物理学》，高等教育出版社 | [1988 年版馆藏](https://opac.sicau.edu.cn/opac/book/95a5998237d8ecb06a7acd6559931c88)，ISBN 7-04-001025-9；[出版社第 2 版](https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=6266d665938b7cc2960eea23)，朱邦芬校订，ISBN 978-7-04-058601-5。 | 晶体结构、固体结合、晶格振动、能带；章节顺序较接近本课。 |
+| 黄昆原著、韩汝琦改编《固体物理学》，高等教育出版社 | [1988 年版馆藏](https://opac.sicau.edu.cn/opac/book/95a5998237d8ecb06a7acd6559931c88)，ISBN 7-04-001025-9；[出版社第 2 版](https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=6266d665938b7cc2960eea23)，朱邦芬校订，ISBN 978-7-04-058601-5。 | 晶体结构、固体结合、晶格振动、能带、金属电子论与热电子发射。 |
+| 陆栋、蒋平、徐至中《固体物理学》，上海科学技术出版社 | 第 5–7 章课件（魏大海）指定中文参考书。 | 金属电子论、电子输运与玻尔兹曼方程。 |
+| 姜寿亭、李卫《凝聚态磁性物理》，科学出版社；戴道生、钱昆明《铁磁学》 | 第 7 章磁性课件核心中文参考书（含磁学量 SI/CGS 换算附表、分子场、磁各向异性与技术磁化）。 | 固体磁性各节推导与单位制核对。 |
+
+### 第五至七章推荐英文教材与专著
+
+- **C. Kittel, *Introduction to Solid State Physics*（8th ed.）**：本课程第 5–7 章主教材，涵盖自由电子费米气体、顺抗磁性、铁磁/反铁磁与磁畴基础。
+- **N. W. Ashcroft & N. D. Mermin, *Solid State Physics***：第 1–2、12–13、16、31–33 章对 Drude/Sommerfeld、玻尔兹曼输运方程与磁学有极严谨的推导。
+- **S. Blundell, *Magnetism in Condensed Matter*（Oxford）**；**J. M. D. Coey, *Magnetism and Magnetic Materials*（Cambridge）**：现代凝聚态磁学与自旋电子学极佳进阶参考。
+- **A. Hubert & R. Schäfer, *Magnetic Domains***：第 7.10–7.11 节磁畴构型、畴壁与显微表征的经典专著（S24 第 4 页明确推荐）。
 
 本次未找到上述两本中文教材可供本站公开附载的授权全文，故附版本和获取入口；不同版次不混用页码。
 
@@ -135,12 +155,13 @@ tags:
 
 ## 更新记录
 
+- **2026-12-01**：根据最新课件 S15–S25（657 页）与官方作业参考答案 A1（28 页），新增第五章[金属电子论](free-electron-metals.md)、第六章[电子输运与玻尔兹曼方程](transport-boltzmann.md)、[磁阻效应与自旋输运](spintronics-transport.md)以及第七章[磁学量与顺抗磁性](magnetism-basics.md)、[磁有序与交换相互作用](magnetic-order-exchange.md)、[磁各向异性与磁畴](anisotropy-domains.md)共 6 个学习单元；核对例 1–8 官方答案并新增例 11–20；闭卷自测扩充至 Q1–Q58 并绘制三幅轻量物理示意图；补充 S15–S25 与 A1 课件勘误辨析。
+
 - **2026-10-26**：逐页核对 S1–S14 的 551 页及演讲者备注，汇总 8 页明确作业，合并重复后整理为 7 组、8 道题；补齐题目、推导、答案和模型条件，另列不需上交的预习任务、课堂练习与原笔记补充题。
 
 - **2026-10-19**：附 S1–S14 原始 PPTX，各章增加课件下载与配套阅读；补齐公开讲义全文、中文教材版本入口及 MIT 讲义阅读副本。
 
 - **2026-10-19**：按八个学习单元重组，增加章节目标、小结、统一自测和完整 Markdown 下载；物理推导以原有笔记为基础保留。
 - **2026-10-18**：整理 S10–S14 的周期势、电子统计、紧束缚和密度泛函内容。
-- **待补充**：电子输运与磁性后续专章，等待相应课件。
 
 若发现问题，请通过页面右上角“编辑此页”或[提交纠错](https://github.com/linform/notes/issues/new)提供章节、课件页码和具体疑问。

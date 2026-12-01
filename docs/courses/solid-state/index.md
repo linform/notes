@@ -10,11 +10,11 @@ tags:
 
 # 固体物理
 
-课程内容整理至能带理论（六）。点击下方任意单元或小节直接进入阅读。
+课程内容已完整整理至第七章《固体磁性》（涵盖全部 25 份教学课件 S1–S25 及官方作业参考答案 A1，共 14 个学习单元）。点击下方任意单元或小节直接进入阅读。
 
 <div class="notes-section-jump" markdown="1">
 
-**快速入口**：[课件作业与解析（7 组）](exercises.md#homework-index) · [复习速查与闭卷自测](review.md#self-test) · [原始课件下载（S1–S14）](#course-sources) · [符号约定](#symbols) · [参考书与订正](references.md#reading-library) · [完整阅读版](../../固体物理.md) · <a href="../../downloads/solid-state.md" download="固体物理.md">下载 Markdown</a> · <a href="../../downloads/solid-state-anki.csv" download="固体物理-Anki自测卡.csv">下载 Anki 卡</a>
+**快速入口**：[课件作业与解析（例 1–20）](exercises.md#homework-index) · [复习速查与闭卷自测（58 题）](review.md#self-test) · [课件索引（S1–S25 + A1）](#course-sources) · [符号约定](#symbols) · [参考书与订正](references.md#reading-library) · [完整阅读版](../../固体物理.md) · <a href="../../downloads/solid-state.md" download="固体物理.md">下载 Markdown</a> · <a href="../../downloads/solid-state-anki.csv" download="固体物理-Anki自测卡.csv">下载 Anki 卡</a>
 
 </div>
 
@@ -150,29 +150,125 @@ tags:
 
 </div>
 
+<div class="notes-unit-card" markdown="1">
+
+<span class="notes-unit-card__meta">第五章 · S15（64 页）</span>
+
+### [金属电子论](free-electron-metals.md)
+
+从经典 Drude 模型过渡到 Sommerfeld 量子自由电子气，推导热导率、功函数与接触电势差。
+
+<div class="notes-unit-card__sections" markdown="1">
+
+[5.1 Drude 模型](free-electron-metals.md#51-drude) [5.2 Sommerfeld 展开](free-electron-metals.md#52-sommerfeld) [5.3 电导与热导率](free-electron-metals.md#53) [5.4 热电子发射与功函数](free-electron-metals.md#54) [5.5 接触电势差](free-electron-metals.md#55)
+
+</div>
+
+</div>
+
+<div class="notes-unit-card" markdown="1">
+
+<span class="notes-unit-card__meta">第六章（一） · S16–S17（107 页）</span>
+
+### [电子输运与玻尔兹曼方程](transport-boltzmann.md)
+
+由准经典磁场电导与马西森定则切入，推导声子散射 $T^5$ 律并由玻尔兹曼方程得出费米面电导率张量。
+
+<div class="notes-unit-card__sections" markdown="1">
+
+[6.1 准经典与磁电导](transport-boltzmann.md#61) [6.2 马西森定则与 RRR](transport-boltzmann.md#62) [6.3 电声散射与 $T^5$ 律](transport-boltzmann.md#63) [6.4 玻尔兹曼方程](transport-boltzmann.md#64) [6.5 电导率张量](transport-boltzmann.md#65)
+
+</div>
+
+</div>
+
+<div class="notes-unit-card" markdown="1">
+
+<span class="notes-unit-card__meta">第六章（二） · S18（86 页）</span>
+
+### [磁阻效应与自旋输运](spintronics-transport.md)
+
+系统梳理 OMR/AMR/GMR/TMR 磁阻家族、霍尔效应大家庭、SHE/ISHE 以及 NLSV 与自旋泵浦探测。
+
+<div class="notes-unit-card__sections" markdown="1">
+
+[6.6 OMR 与 AMR](spintronics-transport.md#66-omr-amr) [6.7 GMR 与 TMR](spintronics-transport.md#67-gmrtmr) [6.8 霍尔效应家族](spintronics-transport.md#68) [6.9 SHE 与 ISHE](spintronics-transport.md#69) [6.10 NLSV 与自旋泵浦](spintronics-transport.md#610)
+
+</div>
+
+</div>
+
+<div class="notes-unit-card" markdown="1">
+
+<span class="notes-unit-card__meta">第七章（一） · S19–S21前半（约 131 页）</span>
+
+### [磁学量与顺抗磁性](magnetism-basics.md)
+
+厘清 SI/CGS 单位换算，运用洪德法则与朗德因子分析轨道淬灭，推导朗之万/布里渊顺磁及泡利/朗道磁性。
+
+<div class="notes-unit-card__sections" markdown="1">
+
+[7.1 基本磁学量与换算](magnetism-basics.md#71) [7.2 洪德法则与朗德因子](magnetism-basics.md#72-g) [7.3 抗磁与局域顺磁](magnetism-basics.md#73) [7.4 泡利顺磁与朗道抗磁](magnetism-basics.md#74)
+
+</div>
+
+</div>
+
+<div class="notes-unit-card" markdown="1">
+
+<span class="notes-unit-card__meta">第七章（二） · S21后半–S23前半（约 138 页）</span>
+
+### [磁有序与交换相互作用](magnetic-order-exchange.md)
+
+掌握 Weiss 分子场、反铁磁与亚铁磁子格理论，贯通直接/超/双交换、DMI、RKKY 与 Stoner 巡游磁性。
+
+<div class="notes-unit-card__sections" markdown="1">
+
+[7.5 铁磁分子场与 Arrott 图](magnetic-order-exchange.md#75) [7.6 反铁磁与亚铁磁](magnetic-order-exchange.md#76) [7.7 交换作用与 DMI/RKKY](magnetic-order-exchange.md#77) [7.8 Stoner 判据与低维磁序](magnetic-order-exchange.md#78)
+
+</div>
+
+</div>
+
+<div class="notes-unit-card" markdown="1">
+
+<span class="notes-unit-card__meta">第七章（三） · S23后半–S25（约 131 页）</span>
+
+### [磁各向异性与磁畴](anisotropy-domains.md)
+
+归纳六类磁各向异性及测量法，推导 Bloch/Néel 畴壁宽度与壁能，对比九类显微表征与技术磁化动力学。
+
+<div class="notes-unit-card__sections" markdown="1">
+
+[7.9 磁各向异性与测量](anisotropy-domains.md#79) [7.10 磁畴与畴壁计算](anisotropy-domains.md#710) [7.11 磁畴显微表征](anisotropy-domains.md#711) [7.12 技术磁化与动力学](anisotropy-domains.md#712)
+
+</div>
+
+</div>
+
 </div>
 
 ## 整理状态与参考书
 
-现有 14 份课件、551 页已整理，明确标注的作业已逐页核对并补全解析。页面状态表示整理进度，不表示实际授课进度或所有结论均已独立审稿。后续电子输运与磁性专章尚无对应课件；收到资料后再补充。来源核对、课件订正和更新记录见[参考资料与订正](references.md)及[参考书与公开讲义](references.md#reading-library)。
+全部 25 份教学课件（S1–S25，共 1,208 页）及官方作业参考答案（A1，28 页）已逐页核对整理完成，明确标注的作业与课后习题均已补全推导与数值验算（例 1–20）。页面状态表示整理进度，不代表所有结论均已独立审稿。来源核对、课件订正和更新记录见[参考资料与订正](references.md)及[参考书与公开讲义](references.md#reading-library)。
 
 <!-- course:body -->
 
-以中国科学院大学「固体物理（2班）」课件为主线，按概念、物理图像、推导和应用整理。授课教师：王峙、魏大海。本文覆盖现有 14 份课件、共 551 页，更新日期：2026-10-18。
+以中国科学院大学「固体物理（2班）」课件为主线，按概念、物理图像、推导和应用整理。授课教师：王峙（第 1–4 章）、魏大海（第 5–7 章）。本文覆盖全部 25 份教学课件（共 1,208 页）与官方作业参考答案（28 页），更新日期：2026-12-01。
 
-**范围**：第一章晶体结构、第二章晶体结合、第三章晶格振动，以及第四章能带理论（一）至（六），包括电子统计与热容、半经典运动、紧束缚和基态密度泛函理论。电子输运与磁性的后续专章尚无对应课件；本文保留第四章涉及的入门内容，不延伸为这些专章的完整笔记。
+**范围**：第一章晶体结构、第二章晶体结合、第三章晶格振动、第四章能带理论（一）至（六）、第五章金属电子论、第六章固体中的电子输运（含玻尔兹曼方程、磁阻与自旋输运），以及第七章固体中的磁性（含基本磁学量、原子磁矩、顺抗磁性、铁磁/反铁磁/亚铁磁、交换相互作用、Stoner 能带磁性、磁各向异性、磁畴与技术磁化）。
 
 <span id="course-sources"></span>
 
 ## 阅读路线与课件索引
 
-先理解「原子怎样排列」，再理解「为什么能够结合」，接着研究「原子怎样振动」，最后进入「电子怎样运动」。倒格子和第一布里渊区连接了晶体衍射、声子和能带，是贯穿全篇的共同语言。
+全课程沿两条逻辑主线展开：**前四章**回答「原子怎样排列、结合、振动，以及电子在静态周期势中形成怎样的能带」；**后三章**回答「电子在非平衡外场下怎样输运（What are electrons doing in a solid?）」与「自旋在固体中怎样形成宏观磁性（What are the spins doing in a solid?）」。
 
-本表的文件名可直接下载原始 PPTX，合计约 126 MiB；按需下载单份即可。下载后使用 PowerPoint、WPS 或 LibreOffice 打开，浏览器通常不会直接播放 PPTX。站内按 S1–S14 保存，下载文件保留原名；内容与收到的课件一致，授课教师为王峙、魏大海，原作者权利保留。
+下表中 **S1–S14**（合计约 126 MiB）可直接点击下载站内原始 PPTX（下载后用 PowerPoint、WPS 或 LibreOffice 打开）。**S15–S25 与 A1**（合计约 107 MiB，其中 S24 单文件 30.8 MiB）因超出站点单文件 20 MiB 与总产物 250 MiB 的静态托管限制，保留在本地工作目录 `ref/固体物理/` 中，不直接打包至 GitHub Pages，核心推导、表格与重绘关键图示均已整理进正文。授课教师为王峙、魏大海，原作者权利保留。
 
-公开讲义的全文与分章入口见文末参考资料。[下载课件校验清单](../../assets/solid-state/slides/manifest.json)可核对原名、页数、大小和 SHA-256。
+公开讲义的全文与分章入口见文末参考资料。[下载 S1–S14 课件校验清单](../../assets/solid-state/slides/manifest.json)可核对原名、页数、大小和 SHA-256。
 
-| 编号 | 原始课件下载 | 页数 | 本文对应内容 |
+| 编号 | 课件名称与获取方式 | 页数 | 本文对应内容 |
 | --- | --- | ---: | --- |
 | S1 | [固体物理（2班）1.晶体结构（1） (1).pptx](../../assets/solid-state/slides/s01.pptx){ download="固体物理（2班）1.晶体结构（1） (1).pptx" }<br>PPTX · 9.0 MiB | 45 | 晶格与基元、原胞、立方格子 |
 | S2 | [固体物理（2班）1.晶体结构（2） (1).pptx](../../assets/solid-state/slides/s02.pptx){ download="固体物理（2班）1.晶体结构（2） (1).pptx" }<br>PPTX · 15.3 MiB | 58 | 晶向晶面、点群、晶系、典型结构 |
@@ -188,20 +284,32 @@ tags:
 | S12 | [固体物理（2班）4.能带理论（4）.pptx](../../assets/solid-state/slides/s12.pptx){ download="固体物理（2班）4.能带理论（4）.pptx" }<br>PPTX · 8.1 MiB | 31 | 态密度、费米统计、热容、半经典运动 |
 | S13 | [固体物理（2班）4.能带理论（5）.pptx](../../assets/solid-state/slides/s13.pptx){ download="固体物理（2班）4.能带理论（5）.pptx" }<br>PPTX · 7.4 MiB | 27 | 紧束缚、简单立方轨道、石墨烯 |
 | S14 | [固体物理（2班）4.能带理论（6）.pptx](../../assets/solid-state/slides/s14.pptx){ download="固体物理（2班）4.能带理论（6）.pptx" }<br>PPTX · 12.9 MiB | 33 | Hartree／HF、HK／KS、自洽与赝势 |
+| S15 | `固体物理2班-第5章-金属电子论(x2).pptx`<br>本地存档 · 2.7 MiB | 64 | Drude/Sommerfeld 模型、热导、功函数、接触电势差 |
+| S16 | `固体物理2班-第6章-电子输运1.pptx`<br>本地存档 · 2.2 MiB | 65 | 准经典电导、磁场电导率张量、马西森定则、电声散射 |
+| S17 | `固体物理2班-第6章-电子输运2-玻尔兹曼方程.pptx`<br>本地存档 · 2.4 MiB | 42 | 相空间分布、玻尔兹曼方程、弛豫时间与费米面电导率 |
+| S18 | `固体物理2班-第6章-电子输运3（磁电部分）.ppt`<br>本地存档 · 11.4 MiB | 86 | OMR/AMR/GMR/TMR、霍尔家族、SHE/ISHE、NLSV 与自旋泵浦 |
+| S19 | `7固体物理-固体磁性1.pptx`<br>本地存档 · 16.5 MiB | 55 | 磁学史、Stern–Gerlach 实验、基本磁学量与 SI/CGS 换算 |
+| S20 | `7固体物理-固体磁性2.pptx`<br>本地存档 · 3.3 MiB | 40 | 原子电子结构、L–S/j–j 耦合、洪德法则、朗德因子与轨道淬灭 |
+| S21 | `7固体物理-固体磁性3基础班.pptx`<br>本地存档 · 9.2 MiB | 82 | 朗之万抗磁/顺磁、布里渊函数、泡利/朗道磁性、铁磁/反铁磁/亚铁磁 |
+| S22 | `7固体物理-固体磁性4-磁相互作用.pptx`<br>本地存档 · 13.8 MiB | 60 | 亚铁磁子格、螺旋/自旋玻璃/超顺磁、Heisenberg/超/双交换、DMI、RKKY、Kondo |
+| S23 | `7固体物理-固体磁性5-基础班.pptx`<br>本地存档 · 7.4 MiB | 64 | Stoner 能带磁性与判据、刚带模型、Mermin–Wagner 定理、六类磁各向异性 |
+| S24 | `261208 固体磁性6 第7节 磁畴.pptx`<br>本地存档 · 30.8 MiB | 67 | 微磁学能量、典型磁畴构型、Bloch/Néel 畴壁计算、九类显微表征技术 |
+| S25 | `261215 固体磁性6 第8节 技术磁化.pptx`<br>本地存档 · 5.6 MiB | 32 | 初始磁化四阶段、剩磁比、Stoner–Wohlfarth 模型、钉扎与磁后效应 |
+| A1 | `固体物理（2班）作业参考答案 (1).pptx`<br>本地存档 · 1.8 MiB | 28 | 第 1–4 章全部 7 组作业（例 1–8）官方参考答案与变式思考 |
 
-下文的「S3，第 21–24 页」指 PowerPoint 文件内的幻灯片序号。重复的小结、照片和历史介绍合并整理，核心公式与例题保留。课件文件中有晚于本次更新日的计划授课日期，本文按收到的文件整理，不据此判断实际授课进度。
+下文的「S16，第 52–59 页」指 PowerPoint 文件内的幻灯片序号。重复的回顾页、照片和背景介绍已合并精炼，核心物理图像、推导过程、单位制辨析与全部习题均完整保留。
 
-### 新增课件的学习路线
+### 分目标学习路线
 
 | 学习目标 | 建议顺序 | 学完应能完成的任务 |
 | --- | --- | --- |
-| 看懂周期电子态 | 4.6–4.9 | 区分 Bloch 相位与周期部分，写中心方程，解释折叠为何不自动开隙 |
-| 会解弱周期势 | 4.10–4.11 → 例 7 | 从傅里叶分量找耦合，筛选简并点，选择两态或多态矩阵 |
-| 联系电子热学与运动 | 4.12–4.17 → 例 9、10 | 正确数态，固定粒子数求化学势，区分热容、速度与有效质量 |
-| 从轨道理解能带 | 4.18–4.21 → 例 8 | 写最近邻模型，判断简并、带宽与石墨烯接触点 |
-| 理解第一性原理的主线 | 4.22–4.26 | 分清能量泛函、KS 本征值、SCF 收敛与数值收敛 |
+| 掌握晶体与晶格动力学 | 1.1–3.11 → 例 1–6 | 写原胞与倒格子、算结构因子与结合能平衡、推导声子色散与德拜热容 |
+| 理解能带与第一性原理 | 4.1–4.26 → 例 7–10 | 写中心方程求简并开隙、数态求电子热容与有效质量、建立 TB 与 KS-DFT 主线 |
+| 贯通金属电子与玻尔兹曼输运 | 5.1–6.5 → 例 11–14 | 区分 Drude 与 Sommerfeld 差异、推导热电子发射、电声散射 $T^5$ 律与费米面电导率张量 |
+| 掌握自旋电子输运前沿 | 6.6–6.10 → 例 15–17 | 用双电流与 Jullière 模型算 GMR/TMR、区分六类霍尔效应与 SHE/ISHE 探测方案 |
+| 建立固体磁性完整框架 | 7.1–7.12 → 例 18–20 | 熟练 SI/CGS 换算与洪德法则算磁矩、用分子场/交换/Stoner 解释磁序、推导畴壁宽与技术磁化 |
 
-第一次阅读可先掌握 Bloch 形式、中心方程、两态开隙、三维自由电子 DOS、电子热容与最近邻 TB 六个结果；第二遍再复现推导，并检查每个结果的前提。DFT 部分需要变分和泛函的概念，可在前述能带模型之后学习。
+第一次阅读可优先抓住每节的物理图像、方框公式和对比表；第二遍复现推导并核对前提与单位制；复习阶段直接从文末习题解析和闭卷自测倒查薄弱环节。
 
 ### 学习时需要的基础
 
@@ -209,14 +317,10 @@ tags:
 | --- | --- | --- |
 | 晶格、倒格子、衍射 | 向量点乘、叉乘、复指数 | 原胞计数、$\mathbf b_i\cdot\mathbf a_j=2\pi\delta_{ij}$、Bragg 定律 |
 | 结合能与平衡 | 一阶／二阶导数、链式法则 | 势阱极小值、$p=-dU/dV$ |
-| 一维链 | 牛顿方程、简谐运动 | 集体振动、色散、声学／光学支 |
-| 声子与热容 | 谐振子能级、玻色分布、积分 | 模式能量量子化、低温模式冻结、$T^3$ 律 |
-| 单电子模型 | 薛定谔方程、归一化、边界条件 | 波函数形状、允许能级和穿透尾部 |
-| 周期势与能带 | 傅里叶级数、厄米矩阵、微扰论 | Bloch 定理、分支耦合、简并处对角化 |
-| 电子热学与运动 | 费米分布、定积分、二阶导数 | 费米面、低温热容、群速度和有效质量 |
-| 密度泛函 | 变分、轨道正交、泛函导数 | 从密度构造有效势并迭代至自洽 |
-
-初学时先读每节定义和比较表，再自行复现方框公式的推导。复习时可从文末例题倒推所需概念，最后用自测题检查是否能独立解释物理意义。
+| 晶格振动与热容 | 谐振子能级、玻色分布、积分 | 声学／光学支、低温模式冻结、$T^3$ 律 |
+| 周期势与能带 | 傅里叶级数、微扰论、费米分布 | Bloch 定理、简并开隙、群速度与有效质量 |
+| 金属电子与玻尔兹曼输运 | 偏微分、随体导数、动理学积分 | Sommerfeld 展开、弛豫时间近似、$(1-\cos\theta)$ 权重、$T^5$ 律 |
+| 自旋输运与固体磁性 | 电磁学介质关系、角动量耦合、变分法 | SI/CGS 换算、洪德法则、Weiss 分子场、交换积分、Bloch 壁宽 $\pi\sqrt{A/K}$ |
 
 <span id="symbols"></span>
 
@@ -228,19 +332,21 @@ tags:
 | $\mathbf b_i,\mathbf G$ | 倒格子基矢、倒格矢，采用含 $2\pi$ 的定义 |
 | $a$ | 立方格子的惯用晶格常数；链模型中按该节另行定义 |
 | $N_c,s,N_{\mathrm{at}}$ | 原胞数、每原胞原子数、总原子数，$N_{\mathrm{at}}=sN_c$ |
-| $\beta$ | 一维链最近邻力常数，单位 $\mathrm{N/m}$ |
-| $q,\mathbf q$ | 格波或声子的波矢 |
-| $\omega,\nu$ | 角频率、振动分支编号；普通频率写成 $f=\omega/(2\pi)$ |
-| $n_{\mathbf q\nu},\bar n$ | 某模式的声子占据数、热平均占据数 |
+| $\beta$ | 一维链最近邻力常数（第 3 章），或临界磁化指数（第 7 章，按上下文区分） |
+| $q,\mathbf q$ | 格波或声子的波矢；在输运中亦表载流子电荷量（$q=\pm e$） |
+| $\omega,\nu$ | 角频率、振动分支编号；回旋频率写 $\omega_c$，拉莫尔频率写 $\omega_L$ |
 | $C_V,c_V$ | 样品总等容热容、单位体积等容热容 |
 | $E_b$ | 本课采用的每原子结合能，稳定结合时为负值 |
 | $\Omega,\mathcal V,N_e,n_e$ | 原胞体积、晶体体积、电子数、平均电子数密度，$\mathcal V=N_c\Omega$、$n_e=N_e/\mathcal V$ |
-| $n(\mathbf r)$ | 空间分辨的电子粒子数密度，不是负电荷密度 |
-| $\mathbf k,n,\varepsilon_n(\mathbf k)$ | 电子 Bloch 波矢、能带编号和色散；局部上下文中 $n$ 也可作密度函数名 |
-| $V_{\mathbf Q},\bar V$ | 周期势的傅里叶系数及平均势 $V_{\mathbf0}$；$U_0,U_1$ 专用于课件势的振幅 |
+| $\mathbf k,n,\varepsilon_n(\mathbf k)$ | 电子 Bloch 波矢、能带编号和色散 |
 | $D,\mathcal D$ | 总电子 DOS 与单位体积 DOS，$D=\mathcal V\mathcal D$；自旋是否计入需声明 |
-| $E_F,\mu,T_F$ | 金属零温费米能、有限温度化学势、费米温度 |
-| $e,t_1,J$ | $e>0$ 是元电荷；$t_1$ 为带符号的 TB 跃迁；$J>0$ 用于 $-2J\cos ka$ 模型 |
-| $E,\varepsilon,\epsilon_i$ | $E$ 可表示总能量／泛函值，$\varepsilon$ 为模型单电子能量，$\epsilon_i$ 专指 KS 本征值；电场写 $\mathbf E$ 或局部一维 $E$ |
+| $E_F,\mu,T_F$ | 金属零温费米能、有限温度化学势（输运中亦表迁移率，磁学中 $\mu_0/\mu_r$ 表磁导率） |
+| $W,\chi$ | 第 5 章中 $W=\chi-E_F$ 为功函数、$\chi$ 为势阱深度；第 7 章中 $\chi=M/H$ 为磁化率 |
+| $\tau,\sigma,\rho,L,\kappa$ | 弛豫时间、电导率、电阻率、洛伦兹数、热导率 |
+| $\mathbf B,\mathbf H,\mathbf M,\mathbf J$ | SI 制磁感应强度（$\mathrm T$）、磁场强度（$\mathrm{A/m}$）、磁化强度（$\mathrm{A/m}$）、磁极化强度（$\mathbf J=\mu_0\mathbf M$，输运中 $\mathbf J$ 为电流密度） |
+| $\mu_B,g_J,L(\alpha),B_J(\alpha)$ | 玻尔磁子 $e\hbar/(2m_e)$、朗德因子、朗之万函数、布里渊函数 |
+| $T_C,T_N,w,J_{ij}$ | 居里温度、奈尔温度、Weiss 分子场系数、Heisenberg 交换积分（课件有时记 $A$） |
+| $K_1,K_u,A,\delta,\gamma,H_c$ | 磁各向异性常数、交换劲度常数、畴壁宽度、单位面积畴壁能、矫顽力 |
+| $\theta_{\mathrm{SH}},L_{sf},\mathbf D_{ij}$ | 自旋霍尔角、自旋扩散长度、DMI 矢量 |
 
 <!-- /course:body -->

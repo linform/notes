@@ -48,6 +48,30 @@
       "heading": ""
     },
     {
+      "file": "free-electron-metals.md",
+      "heading": "## 第五章　金属电子论"
+    },
+    {
+      "file": "transport-boltzmann.md",
+      "heading": "## 第六章　固体中的电子输运"
+    },
+    {
+      "file": "spintronics-transport.md",
+      "heading": ""
+    },
+    {
+      "file": "magnetism-basics.md",
+      "heading": "## 第七章　固体中的磁性"
+    },
+    {
+      "file": "magnetic-order-exchange.md",
+      "heading": ""
+    },
+    {
+      "file": "anisotropy-domains.md",
+      "heading": ""
+    },
+    {
       "file": "exercises.md",
       "heading": "## 课件作业与解题示例"
     },

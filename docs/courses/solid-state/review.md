@@ -12,7 +12,7 @@ tags:
 
 <div class="notes-section-jump" markdown="1">
 
-**本页速跳**：[核心联系](#_2) · [能带解题流程](#_3) · [易错点检查](#_4) · [闭卷自测](#self-test)（[第一章 Q1–Q5](#q01) · [第二章 Q33–Q34](#q33) · [第三章 Q6–Q11](#q06) · [单电子/Bloch Q12–Q19](#q12) · [统计/运动 Q20–Q26](#q20) · [紧束缚 Q27–Q29](#q27) · [DFT Q30–Q32](#q30)）
+**本页速跳**：[核心联系](#_2) · [能带解题流程](#_3) · [易错点检查](#_4) · [闭卷自测](#self-test)（[第一章 Q1–Q5](#q01) · [第二章 Q33–Q34](#q33) · [第三章 Q6–Q11](#q06) · [单电子/Bloch Q12–Q19](#q12) · [统计/运动 Q20–Q26](#q20) · [紧束缚 Q27–Q29](#q27) · [DFT Q30–Q32](#q30) · [第五章 Q35–Q38](#q35) · [第六章 Q39–Q46](#q39) · [第七章 Q47–Q58](#q47)）
 
 </div>
 
@@ -33,6 +33,14 @@ tags:
 | 色散与动力学 | 一阶导数给群速度，二阶导数给逆有效质量 |
 | 轨道与 Dirac 点 | 两子格形成两条 π 带；结构相位和在 $K$ 点抵消，使两带接触 |
 | 模型与 DFT | NFE／TB 用给定势或跃迁理解能带；DFT 自洽近似基态有效势和总能量 |
+| Drude 与 Sommerfeld | 二者都用独立自由电子，但量子统计把热激发、导电与热导都压缩到费米面附近 |
+| 周期势与电阻 | 理想周期晶格中 Bloch 波无散射；电阻源于声子热振动与杂质缺陷破坏周期性 |
+| 散射与玻尔兹曼方程 | 外场使费米球平移、散射拉回平衡；大角度权重 $(1-\cos\theta)$ 导致低温 $\rho\propto T^5$ |
+| 自旋通道与磁阻 | 铁磁体两自旋 $3d$ 态密度不等，并联双通道和自旋守恒隧穿分别产生 GMR 与 TMR |
+| SOC 与霍尔家族 | 自旋轨道耦合把纵向电荷流转化为横向纯自旋流（SHE）与反常霍尔电压（AHE） |
+| 原子磁矩与晶体场 | 孤立离子服从洪德法则与朗德 $g$ 因子；晶体中 $3d$ 轨道淬灭而 $4f$ 受外层屏蔽 |
+| 交换作用与分子场 | Weiss 分子场本质是泡利原理叠加库仑静电的量子交换积分，并非真实强磁场 |
+| 各向异性与磁畴 | 交换能与退磁能竞争催生磁畴，与各向异性能平衡决定畴壁宽度 $\delta\propto\sqrt{A/K}$ |
 
 ## 能带题的最短解题流程
 
@@ -66,6 +74,14 @@ tags:
 - [ ] 石墨烯区分 C—C 距离与晶格常数，区分 $sp^2$ 的 σ 键与 $p_z$ 的 π 带。
 - [ ] DFT 统一原子单位和外势符号；$E_{xc}$、$v_{xc}$ 与 KS 本征值各不相同。
 - [ ] 区分 SCF 自洽、基组／$k$ 网格收敛，以及泛函近似误差。
+- [ ] 金属电子论中区分功函数 $W=\chi-E_F$ 与势阱总深度 $\chi$；检查 Richardson–Dushman 的 $T^2$ 因子。
+- [ ] 磁场输运区分电导率分量 $\sigma_{xx}(B)$ 衰减与电阻率矩阵求逆 $\rho_{xx}=\sigma_{xx}/(\sigma_{xx}^2+\sigma_{xy}^2)$。
+- [ ] 写相空间速度分布时用 $h^3=(2\pi\hbar)^3$，勿与 $\hbar^3$ 混淆。
+- [ ] 区分 Jullière 公式中的电导比 $(G_P-G_{AP})/G_{AP}$ 与电阻比 $(R_{AP}-R_P)/R_P$。
+- [ ] 磁学计算先锁定 SI 与 CGS（emu）单位制：$\chi_{\mathrm{SI}}=4\pi\chi_{\mathrm{CGS}}$，区分 $\mu_B\,(\mathrm{J/T})$ 与 $\mu_0\mu_B\,(\mathrm{Wb\cdot m})$。
+- [ ] 计算 $3d$ 离子磁矩时记住晶体场轨道淬灭（近纯自旋值），而 $4f$ 离子用总角动量 $J$。
+- [ ] 区分分子场近似的低温指数规律与真实三维磁振子激发的 Bloch $T^{3/2}$ 律。
+- [ ] 区分体材料 Bloch 畴壁（面内平行壁面旋转）与超薄膜 Néel 畴壁（垂直壁面、保持在膜面内旋转）。
 
 <span id="self-test"></span>
 
@@ -342,6 +358,198 @@ tags:
 
 ??? question "怎样从势能曲线判断平衡位置与稳定性？"
     平衡位置满足一阶导数为零；沿所考察形变方向的局部稳定还要求二阶导数为正。
+
+<!-- /question -->
+
+<!-- question:q35 -->
+<span id="q35"></span>
+
+??? question "经典 Drude 模型为何恰好给出接近实验的洛伦兹数？"
+    经典模型高估电子热容约两个量级，同时用热速率平方低估费米速率平方约两个量级，二者在乘积 $c_V v^2$ 中发生双重误差抵消。
+
+<!-- /question -->
+
+<!-- question:q36 -->
+<span id="q36"></span>
+
+??? question "热电子发射中，量子理论与经典理论对功函数的解释有何不同？"
+    经典理论将功函数等同于整个金属势阱深度 $\chi$ 且前置因子 $\propto T^{1/2}$；量子理论因电子已填满至 $E_F$，功函数为 $W=\chi-E_F$，发射电流服从 $j=A_0 T^2 e^{-W/(k_BT)}$。
+
+<!-- /question -->
+
+<!-- question:q37 -->
+<span id="q37"></span>
+
+??? question "两块功函数不同的金属接触平衡后，哪一块电势更高？"
+    功函数较小的金属初始费米能级更高，电子流向功函数较大的金属直至费米能级拉齐，因此功函数较小的金属带正电、电势更高：$V_A - V_B = (W_B - W_A)/e$。
+
+<!-- /question -->
+
+<!-- question:q38 -->
+<span id="q38"></span>
+
+??? question "为什么极低温下金属的 Wiedemann–Franz 定律在中低温区会偏离？"
+    低温小角度非弹性声子散射会显著降低热流（缩短 $\tau_\kappa$），但对改变电子动量方向效率低（$\tau_\sigma$ 仍大），导致 $\tau_\kappa < \tau_\sigma$，实验洛伦兹数低于 $\frac{\pi^2}{3}(k_B/e)^2$。
+
+<!-- /question -->
+
+<!-- question:q39 -->
+<span id="q39"></span>
+
+??? question "为什么严格周期势场中的电子不产生电阻？实际电阻源于什么？"
+    严格周期势的本征态是永不衰减的 Bloch 波，群速度恒定；实际电阻来自晶格热振动（声子，本征电阻）和杂质、缺陷（剩余电阻）对周期性的破坏。
+
+<!-- /question -->
+
+<!-- question:q40 -->
+<span id="q40"></span>
+
+??? question "各向同性单带常弛豫时间模型中，$\sigma_{xx}(B)$ 随磁场减小，纵向电阻率 $\rho_{xx}$ 为何不变？"
+    横向开路条件 $j_y=0$ 建立的霍尔电场恰好抵消洛伦兹力，电阻率张量须对电导率张量作矩阵求逆，结果 $\rho_{xx}=\sigma_{xx}/(\sigma_{xx}^2+\sigma_{xy}^2)=1/\sigma_0$ 与 $B$ 无关。
+
+<!-- /question -->
+
+<!-- question:q41 -->
+<span id="q41"></span>
+
+??? question "纯金属低温声子电阻率为何服从 Bloch $T^5$ 律而非 $T^3$ 律？"
+    低温下总声子数密度 $\bar n_p \propto T^3$，同时仅长波小波矢声子被激发（$\bar q\propto T$），导致单次碰撞的动量衰减权重 $(1-\cos\bar\theta)\propto \bar q^2 \propto T^2$，二者相乘给出 $\rho_l\propto T^5$。
+
+<!-- /question -->
+
+<!-- question:q42 -->
+<span id="q42"></span>
+
+??? question "由玻尔兹曼方程导出的直流电导率张量为何只是费米面上的面积分？"
+    因为非平衡偏离 $f_1 \propto -\partial f_0/\partial\varepsilon$，在 $T\ll T_F$ 时近似为 $\delta(\varepsilon - E_F)$，仅费米面附近电子可被外场重新占据并贡献净电流。
+
+<!-- /question -->
+
+<!-- question:q43 -->
+<span id="q43"></span>
+
+??? question "GMR 的双电流通道模型中，为何反平行态（AP）电阻高于平行态（P）？"
+    平行态下多数自旋在两层均受弱散射形成低阻短路通道（$R_P=\frac{2R_\uparrow R_\downarrow}{R_\uparrow+R_\downarrow}$），反平行态下两个自旋通道都在其中一层遭遇强散射（$R_{AP}=\frac{1}{2}(R_\uparrow+R_\downarrow)\ge R_P$）。
+
+<!-- /question -->
+
+<!-- question:q44 -->
+<span id="q44"></span>
+
+??? question "在 Jullière 模型中，如何由电极自旋极化率写出 TMR，且 MgO 势垒为何大幅提升 TMR？"
+    $\mathrm{TMR}=(R_{AP}-R_P)/R_P=(G_P-G_{AP})/G_{AP}=2P_1P_2/(1-P_1P_2)$；单晶 $\mathrm{MgO}(001)$ 势垒对 $\Delta_1$ 对称性布洛赫波具有极强相干自旋过滤效应，使有效极化率远高于非晶 $\mathrm{Al_2O_3}$。
+
+<!-- /question -->
+
+<!-- question:q45 -->
+<span id="q45"></span>
+
+??? question "纯自旋流与普通电流、自旋极化电流有何区别？"
+    纯自旋流中自旋向上与向下电子沿相反方向等量运动，净电荷流 $I_e=I_\uparrow+I_\downarrow=0$ 而自旋角动量流 $I_s=I_\uparrow-I_\downarrow\ne 0$，因此不伴随焦耳热耗散。
+
+<!-- /question -->
+
+<!-- question:q46 -->
+<span id="q46"></span>
+
+??? question "如何在实验中区分常霍尔效应、反常霍尔效应与自旋霍尔效应？"
+    常霍尔电压随外场线性无磁滞；反常霍尔电压在低场呈与磁化同步的磁滞回线与饱和平台；自旋霍尔效应无横向电荷电压（$V_H=0$），须通过 Kerr 光学成像、Spin-LED 或非局域/自旋泵浦 ISHE 电压间接测出。
+
+<!-- /question -->
+
+<!-- question:q47 -->
+<span id="q47"></span>
+
+??? question "磁学中 SI 制与高斯 CGS 制的体积磁化率及磁场强度如何换算？"
+    $\chi_{\mathrm{SI}}=4\pi\chi_{\mathrm{CGS}}$；$1\ \mathrm{Oe}=\frac{10^3}{4\pi}\ \mathrm{A\cdot m^{-1}}$；$1\ \mathrm{Gs}=10^{-4}\ \mathrm{T}$；$1\ \mathrm{emu/cm^3}=10^3\ \mathrm{A\cdot m^{-1}}$。
+
+<!-- /question -->
+
+<!-- question:q48 -->
+<span id="q48"></span>
+
+??? question "为什么 $3d$ 过渡金属离子实验磁矩接近纯自旋值，而 $4f$ 稀土离子符合总角动量 $J$ 公式？"
+    $3d$ 电子位于最外层，受周围强非球对称晶体场锁定发生轨道角动量淬灭；$4f$ 电子深埋在满壳层 $5s^2 5p^6$ 之内受到屏蔽，晶体场远弱于自旋轨道耦合，轨道矩得以保留。
+
+<!-- /question -->
+
+<!-- question:q49 -->
+<span id="q49"></span>
+
+??? question "朗之万轨道抗磁性为何与温度无关且所有物质都具备？"
+    外磁场使所有轨道电子以相同方向发生拉莫尔进动，产生反向附加磁矩，该机制不依赖热占据统计且对满壳层电子同样成立，只是在顺磁/铁磁体中常被更强正磁化率掩盖。
+
+<!-- /question -->
+
+<!-- question:q50 -->
+<span id="q50"></span>
+
+??? question "自由电子气的泡利顺磁与朗道抗磁磁化率有何关系？为何几乎与温度无关？"
+    $\chi_P=\mu_0\mu_B^2\mathcal D(E_F)$，$\chi_L=-\frac{1}{3}\chi_P$，净贡献为 $+\frac{2}{3}\chi_P$；因简并费米气体仅费米面附近电子能翻转自旋响应磁场，响应比例固定由 $\mathcal D(E_F)$ 决定而不随 $1/T$ 变化。
+
+<!-- /question -->
+
+<!-- question:q51 -->
+<span id="q51"></span>
+
+??? question "Weiss 分子场是真实磁场吗？实验与理论如何证实其本质？"
+    不是。BCC Fe 分子场等效值达 $\sim 10^3\ \mathrm{T}$，但 1922 年 Dorfman 的 $\beta$ 射线穿透镍箔实验未见强磁偏转；微观上它是泡利不相容原理叠加静电库仑作用的量子交换积分的平均场表现。
+
+<!-- /question -->
+
+<!-- question:q52 -->
+<span id="q52"></span>
+
+??? question "反铁磁体在 $T > T_N$ 和 $T < T_N$ 时的磁化率各有何特征？"
+    高于 $T_N$ 服从负截距居里–外斯定律 $\chi=C/(T+\theta)$；低于 $T_N$ 时，平行自旋轴的 $\chi_\parallel$ 随 $T\to 0$ 趋于零，垂直自旋轴的 $\chi_\perp=-1/w_2$ 基本为常数。
+
+<!-- /question -->
+
+<!-- question:q53 -->
+<span id="q53"></span>
+
+??? question "超交换、双交换与 RKKY 作用分别发生在哪类材料中、倾向何种磁序？"
+    超交换多见于同价绝缘氧化物（如 NiO），$180^\circ$ 键常致反铁磁；双交换见于混合价锰氧化物（如 LSMO），巡游电子跃迁驱动铁磁金属态；RKKY 见于稀土与金属多层膜，借传导电子呈周期性铁磁/反铁磁振荡。
+
+<!-- /question -->
+
+<!-- question:q54 -->
+<span id="q54"></span>
+
+??? question "写出 Stoner 铁磁判据，并说明为何二维真实薄膜不受 Mermin–Wagner 定理禁止而具铁磁性？"
+    Stoner 判据为 $U\mathcal D(E_F)\ge 1$（高交换能且窄带高费米面态密度，如 Fe、Co、Ni）；Mermin–Wagner 定理仅禁止各向同性短程二维海森堡模型，真实薄膜总存在磁各向异性打开磁振子能隙，使 $T_C\sim J/\ln(J/K)>0$。
+
+<!-- /question -->
+
+<!-- question:q55 -->
+<span id="q55"></span>
+
+??? question "形状各向异性与表面各向异性如何竞争决定超薄膜磁矩的面内或垂直取向？"
+    薄膜退磁能 $\frac{1}{2}\mu_0 M_s^2\cos^2\theta$ 倾向将磁矩压在面内，而界面/表面各向异性按 $2K_s/d$ 随膜厚减小迅速增强；当膜厚 $d$ 低于临界厚度时垂直表面项胜出，形成垂直磁各向异性（PMA）。
+
+<!-- /question -->
+
+<!-- question:q56 -->
+<span id="q56"></span>
+
+??? question "Bloch 畴壁的宽度和单位面积壁能如何依赖交换劲度 $A$ 与各向异性常数 $K_u$？薄膜减薄为何转为 Néel 壁？"
+    严格变分给出 $\delta_B=\pi\sqrt{A/K_u}$、$\gamma_B=4\sqrt{AK_u}$；减薄至几十纳米以下时，Bloch 壁在上下膜面产生大量面磁荷使退磁能激增，改为面内旋转的 Néel 壁反而总能更低。
+
+<!-- /question -->
+
+<!-- question:q57 -->
+<span id="q57"></span>
+
+??? question "想以原子级分辨率成像磁畴、或区分多层膜中不同元素的磁畴，应分别选用哪种显微技术？"
+    原子级分辨率选用自旋极化扫描隧道显微镜（SP-STM）；元素分辨磁畴成像选用同步辐射磁圆二色光电子显微镜（XMCD-PEEM）。
+
+<!-- /question -->
+
+<!-- question:q58 -->
+<span id="q58"></span>
+
+??? question "实际铁磁体的矫顽力为何通常远小于 Stoner–Wohlfarth 一致转动理论极限 $H_K$？"
+    宏观磁体并非整体一致旋转，而是优先在晶界或缺陷处低场形核产生反磁畴，再由畴壁移动和克服钉扎势垒（巴克豪森跳跃）完成翻转，所需磁场远低于 $H_K$。
 
 <!-- /question -->
 

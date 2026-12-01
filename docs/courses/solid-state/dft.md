@@ -203,4 +203,4 @@ KS 方程通过密度构造有效势并迭代到自洽。本征值求和不是�
 
 ## 下一步
 
-[上一单元：第四章（四）　紧束缚与石墨烯](tight-binding.md) · [进入习题解析](exercises.md)
+[上一单元：第四章（四）　紧束缚与石墨烯](tight-binding.md) · [下一单元：第五章　金属电子论](free-electron-metals.md)
