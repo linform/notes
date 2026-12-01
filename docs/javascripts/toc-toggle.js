@@ -1,22 +1,31 @@
-/* Keep the theme's generated TOC expanded by default; reader toggle is per-page only. */
+/* Keep desktop sidebars expanded by default; reader toggles are per-page only. */
 (() => {
-  function initialize() {
-    const sidebar = document.querySelector('.md-sidebar--secondary:not([hidden])');
-    const nav = sidebar?.querySelector('.md-nav--secondary');
-    if (!nav?.querySelector('a[href]') || sidebar.querySelector('.notes-toc-toggle')) return;
+  function setupToggle({
+    sidebarSelector,
+    navSelector,
+    navId,
+    sidebarClass,
+    collapsedClass,
+    buttonClass,
+    collapseLabel,
+    expandLabel,
+  }) {
+    const sidebar = document.querySelector(sidebarSelector);
+    const nav = sidebar?.querySelector(navSelector);
+    if (!nav?.querySelector('a[href]') || sidebar.querySelector(`.${buttonClass}`)) return;
 
     let collapsed = false;
-    nav.id = 'notes-page-toc';
+    nav.id = navId;
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = 'notes-toc-toggle';
+    button.className = buttonClass;
     button.setAttribute('aria-controls', nav.id);
     sidebar.prepend(button);
-    sidebar.classList.add('notes-toc');
+    sidebar.classList.add(sidebarClass);
 
     function render() {
-      sidebar.classList.toggle('notes-toc--collapsed', collapsed);
-      button.textContent = collapsed ? '展开目录' : '收起目录';
+      sidebar.classList.toggle(collapsedClass, collapsed);
+      button.textContent = collapsed ? expandLabel : collapseLabel;
       button.setAttribute('aria-expanded', String(!collapsed));
     }
 
@@ -25,6 +34,29 @@
       render();
     });
     render();
+  }
+
+  function initialize() {
+    setupToggle({
+      sidebarSelector: '.md-sidebar--primary:not([hidden])',
+      navSelector: '.md-nav--primary',
+      navId: 'notes-site-nav',
+      sidebarClass: 'notes-nav',
+      collapsedClass: 'notes-nav--collapsed',
+      buttonClass: 'notes-nav-toggle',
+      collapseLabel: '收起导航',
+      expandLabel: '展开导航',
+    });
+    setupToggle({
+      sidebarSelector: '.md-sidebar--secondary:not([hidden])',
+      navSelector: '.md-nav--secondary',
+      navId: 'notes-page-toc',
+      sidebarClass: 'notes-toc',
+      collapsedClass: 'notes-toc--collapsed',
+      buttonClass: 'notes-toc-toggle',
+      collapseLabel: '收起目录',
+      expandLabel: '展开目录',
+    });
   }
 
   // Material emits on initial load and when instant navigation is enabled.

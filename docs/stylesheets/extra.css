@@ -211,9 +211,61 @@ body[data-md-color-scheme="default"] ::selection {
   max-width: 76rem;
 }
 
-/* Give the article room while keeping the desktop contents comfortably legible. */
-.notes-toc-toggle {
+/* Give the article room while keeping desktop navigation and TOC comfortably legible. */
+.notes-toc-toggle,
+.notes-nav-toggle {
   display: none;
+}
+
+@media screen and (min-width: 76.25em) {
+  .notes-nav .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link {
+    min-height: 1.6rem;
+    padding-right: 4.2rem;
+  }
+
+  .notes-nav-toggle {
+    position: absolute;
+    top: 1.15rem;
+    right: .9rem;
+    z-index: 2;
+    display: block;
+    padding: .25rem .4rem;
+    border: 1px solid var(--md-default-fg-color--lighter);
+    border-radius: .25rem;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color--light);
+    font: inherit;
+    font-size: .6rem;
+    line-height: 1.4;
+    cursor: pointer;
+  }
+
+  .notes-nav-toggle:hover {
+    color: var(--md-default-fg-color);
+    border-color: currentColor;
+  }
+
+  .notes-nav-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .md-sidebar--primary.notes-nav--collapsed {
+    width: 2rem;
+  }
+
+  .notes-nav--collapsed .md-sidebar__scrollwrap {
+    display: none;
+  }
+
+  .notes-nav--collapsed .notes-nav-toggle {
+    left: .2rem;
+    right: auto;
+    width: 1.6rem;
+    padding: .5rem .4rem;
+    line-height: 1.6;
+    word-break: break-all;
+  }
 }
 
 @media screen and (min-width: 60em) {
@@ -683,6 +735,7 @@ body[data-md-color-scheme="slate"] .notes-home {
 
 @media print {
   .notes-toc-toggle,
+  .notes-nav-toggle,
   .md-content__button {
     display: none !important;
   }

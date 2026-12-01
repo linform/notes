@@ -151,9 +151,9 @@ extra:
     待补充: 待补充：尚缺部分课件或推导
 
 extra_javascript:
-  - javascripts/toc-toggle.js
+  - javascripts/toc-toggle.js?v=20261201-sidebar
   - javascripts/mathjax.js?v=20261020-instant
   - javascripts/vendor/mathjax/tex-chtml.js
 
 extra_css:
-  - stylesheets/extra.css
+  - stylesheets/extra.css?v=20261201-sidebar
