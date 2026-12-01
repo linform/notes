@@ -89,6 +89,8 @@ $$
 
 当 $T\ll T_F$ 时，热激发主要发生在 $\mu$ 附近宽约 $k_BT$ 的窗口。经典 Boltzmann 极限要求有关能量满足 $\varepsilon-\mu\gg k_BT$，此时 $f\approx e^{-(\varepsilon-\mu)/(k_BT)}$；仅写 $\varepsilon\gg\mu$ 不足以判断。
 
+![各维度自由电子态密度对比与费米分布热激发窗口](../../assets/solid-state/dos-fermi-window.png)
+
 ## 4.14 Sommerfeld 展开与电子热容
 
 来源：S12，第 13–19 页。以下固定 $N_e$ 和体积，并要求 DOS 在 $E_F$ 附近足够平滑，温度远低于相关能量尺度。
@@ -178,6 +180,8 @@ $$
 这里 $m^{*-1}$ 是矩阵；求 $m^*$ 需要矩阵求逆，不能对每个非对角元素分别取倒数。主轴坐标下二次带底可写为 $\varepsilon_c+\sum_i\hbar^2q_i^2/(2m_i^*)$。
 
 一维 $m^*=\hbar^2/(d^2\varepsilon/dk^2)$：带底正曲率对应正质量，带顶负曲率对应负电子有效质量。接近满带时，用缺失电子形成的正电荷空穴描述，空穴在价带顶附近有正质量。有效质量描述晶格势已包含在色散中的响应，不应再另加一份相同的周期势力而重复计数。
+
+![一维周期能带、群速度与有效质量对应关系](../../assets/solid-state/band-velocity-mass.png)
 
 **实验联系**：各向同性抛物线带的回旋频率 $\omega_c=eB/|m^*|$；椭球色散中若 $\mathbf B\parallel z$，回旋质量为 $\sqrt{m_x^*m_y^*}$（正质量载流子）。DOS 质量、输运质量和回旋质量由不同方向／平均方式决定，一般不能直接混同。回旋共振需散射足够弱，通常要求 $\omega_c\tau\gtrsim1$。
 

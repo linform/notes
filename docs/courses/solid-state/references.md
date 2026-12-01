@@ -155,7 +155,7 @@ tags:
 
 ## 更新记录
 
-- **2026-12-01**：根据最新课件 S15–S25（657 页）与官方作业参考答案 A1（28 页），新增第五章[金属电子论](free-electron-metals.md)、第六章[电子输运与玻尔兹曼方程](transport-boltzmann.md)、[磁阻效应与自旋输运](spintronics-transport.md)以及第七章[磁学量与顺抗磁性](magnetism-basics.md)、[磁有序与交换相互作用](magnetic-order-exchange.md)、[磁各向异性与磁畴](anisotropy-domains.md)共 6 个学习单元；核对例 1–8 官方答案并新增例 11–20；闭卷自测扩充至 Q1–Q58 并绘制四幅轻量物理示意图；补充 S15–S25 与 A1 课件勘误辨析。
+- **2026-12-01**：根据最新课件 S15–S25（657 页）与官方作业参考答案 A1（28 页），新增第五章[金属电子论](free-electron-metals.md)、第六章[电子输运与玻尔兹曼方程](transport-boltzmann.md)、[磁阻效应与自旋输运](spintronics-transport.md)以及第七章[磁学量与顺抗磁性](magnetism-basics.md)、[磁有序与交换相互作用](magnetic-order-exchange.md)、[磁各向异性与磁畴](anisotropy-domains.md)共 6 个学习单元；核对例 1–8 官方答案并新增例 11–20；闭卷自测扩充至 Q1–Q58；补齐 15 幅覆盖全课程 14 个学习单元的物理示意图；按课件逐节统一单位制并补充 S15–S25 与 A1 课件勘误辨析。
 
 - **2026-10-26**：逐页核对 S1–S14 的 551 页及演讲者备注，汇总 8 页明确作业，合并重复后整理为 7 组、8 道题；补齐题目、推导、答案和模型条件，另列不需上交的预习任务、课堂练习与原笔记补充题。
 

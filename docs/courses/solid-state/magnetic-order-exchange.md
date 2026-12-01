@@ -240,6 +240,8 @@ $$
 \boxed{U\mathcal D(E_F) \ge 1\quad\text{（或单自旋态密度记法 }I\tilde{\mathcal D}(E_F) \ge 1\text{）}}.
 $$
 
+![RKKY 间接交换振荡耦合与 Stoner 巡游电子能带劈裂示意](../../assets/solid-state/exchange-stoner.png)
+
 这解释了为何整个周期表元素中只有窄 $3d$ 能带且费米面恰位于高态密度峰处的 **Fe、Co、Ni** 满足铁磁自发劈裂（$4s/4p$ 带太宽、$\mathcal D(E_F)$ 太低；Cu 的 $3d$ 带已全满，$E_F$ 落在低态密度 $4s$ 带）。
 
 **刚带模型（Rigid-Band Model）**进一步假设相近元素合金（如 $\mathrm{Ni_{1-x}Cu_x, Ni_{1-x}Fe_x}$）的能带形状不变，仅随价电子数 $n_d^{\mathrm{alloy}} = (1-x)n_d^A + x n_d^B$ 移动费米面，从而简明解释了 $\mathrm{Ni_{1-x}Cu_x}$ 在 $x \approx 0.6$（刚好填满 Ni 少数自旋 $3d$ 态的 $0.6$ 个空穴）时磁矩线性降为零以及 Slater–Pauling 曲线规律。

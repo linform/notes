@@ -140,6 +140,8 @@ $$
 
 其中反常霍尔项在低场下常远大于常霍尔项，且直接复刻磁化强度 $M(H)$ 的磁滞回线。
 
+![巨磁阻 Mott 双自旋通道模型与霍尔效应家族几何对比](../../assets/solid-state/gmr-hall-mechanisms.png)
+
 ### 电荷流、自旋极化流与纯自旋流
 
 将电流拆分为自旋向上流 $I_\uparrow$ 与自旋向下流 $I_\downarrow$，定义**电荷流** $I_e = I_\uparrow + I_\downarrow$ 与**自旋流** $I_s = I_\uparrow - I_\downarrow$（对应角动量传输）：
