@@ -237,11 +237,12 @@ E(n, p_z) = \frac{p_z^2}{2m_e} + \left(n + \frac{1}{2}\right)\hbar\omega_c
 = \frac{p_z^2}{2m_e} + 2\mu_B H\left(n + \frac{1}{2}\right).
 $$
 
-由相空间态密度与 $p_\perp dp_\perp = 2m_e\mu_B H$，每个朗道能级在 $dp_z$ 内的简并度为 $g_n = \frac{2eV}{h^2 c}H\,dp_z$（注：课件 S21 第 35 页将此处的 $h$ 误印作 $\hbar$，见参考资料勘误表）。对 $n$ 和 $p_z$ 求和得单粒子配分函数与热力学势 $\Phi = -k_B T\ln Z$：
+由相空间态密度与 $p_\perp dp_\perp = 2m_e\mu_B H$，每个朗道能级在 $dp_z$ 内的简并度（计入自旋因子 2）为 $g_n = \frac{2eVH}{h^2 c}\,dp_z$（注：课件 S21 第 35 页将此处的 $h$ 误印作 $\hbar$，见参考资料勘误表）。对 $n$ 和 $p_z$ 求和得单粒子配分函数 $Z$；设单位体积自由电子数为 $n$，由热力学势求磁化强度 $M = n k_B T\frac{\partial\ln Z}{\partial H}$：
 
 $$
-Z = \frac{e V H}{c h^2}\frac{\sqrt{2\pi m_e k_B T}}{2\sinh\!\left(\frac{\mu_B H}{k_B T}\right)},\qquad
-M = N k_B T\frac{\partial\ln Z}{\partial H} = -N\mu_B\left[\coth\!\left(\frac{\mu_B H}{k_B T}\right) - \frac{k_B T}{\mu_B H}\right].
+Z = \frac{2eVH}{c h^2}\frac{\sqrt{2\pi m_e k_B T}}{2\sinh\!\left(\frac{\mu_B H}{k_B T}\right)}
+= \frac{e V H}{c h^2}\frac{\sqrt{2\pi m_e k_B T}}{\sinh\!\left(\frac{\mu_B H}{k_B T}\right)},\qquad
+M = n k_B T\frac{\partial\ln Z}{\partial H} = -n\mu_B\left[\coth\!\left(\frac{\mu_B H}{k_B T}\right) - \frac{k_B T}{\mu_B H}\right].
 $$
 
 在高温低场（$\mu_B H \ll k_BT$）经典极限下得单粒子轨道抗磁率 $\chi_{\text{抗磁}}^{\mathrm{cl}} = -\frac{1}{3}\frac{n\mu_B^2}{k_B T}$；对简并金属，仅费米面附近宽约 $k_BT$ 的电子（有效浓度 $n' = \mathcal D(E_F)k_BT = \frac{3}{2}\frac{nk_BT}{E_F}$）参与响应，代入即得高斯 CGS 制下的**朗道抗磁磁化率**（严格推导由 Euler–Maclaurin 求和给出）：
