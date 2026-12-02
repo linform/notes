@@ -211,7 +211,7 @@ $$
 \boxed{\frac{d\mathbf M}{dt} = -\gamma\mu_0\mathbf M\times\mathbf H_{\mathrm{eff}} + \frac{\alpha}{M}\left(\mathbf M\times\frac{d\mathbf M}{dt}\right)},
 $$
 
-其中 $\gamma$ 为旋磁比，$\alpha$ 为 Gilbert 阻尼系数。进动的铁磁磁矩跨过 FM/NM 界面向邻接非磁金属持续“泵出”纯自旋流（Tserkovnyak et al. 2002；Saitoh et al. 2006）：
+其中 $\gamma$ 为旋磁比，$\alpha$ 为 Gilbert 阻尼系数（上式采用**【标准 SI 制】**，高斯 CGS 制等价写法见 7.9 节 FMR 条目）。进动的铁磁磁矩跨过 FM/NM 界面向邻接非磁金属持续“泵出”纯自旋流（Tserkovnyak et al. 2002；Saitoh et al. 2006）：
 
 $$
 \boxed{\mathbf J_s = \frac{\hbar g_r^{\uparrow\downarrow}}{4\pi M^2}\left(\mathbf M\times\frac{\partial\mathbf M}{\partial t}\right)},

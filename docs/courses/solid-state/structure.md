@@ -83,7 +83,7 @@ Wigner–Seitz（WS）原胞的构造：选一个格点，连接周围格点，�
 
 惯用单胞突出晶格对称性，可能含多个格点。超胞由原胞或惯用单胞作整数倍扩展，便于描述缺陷、掺杂和计算模型。
 
-![二维布拉维格子的平行四边形原胞与 Wigner-Seitz 原胞](../../assets/solid-state/ws-cell.png)
+![二维布拉维格子的平行四边形原胞与 Wigner–Seitz 原胞](../../assets/solid-state/ws-cell.png)
 
 依据 S1 第 19 页重绘：不同形状的原胞含相同格点数、具有相同面积，而 Wigner–Seitz 原胞完整保留晶格点群对称性。
 
@@ -404,7 +404,7 @@ $$
 | STM | 针尖与样品间的隧穿 | 表面形貌与局域电子态 | 对电子态敏感，图像不是原子核位置的直接照片 |
 | AFM | 针尖与样品间作用力 | 表面形貌、局域相互作用 | 分辨率和对比取决于针尖、模式和环境 |
 
-非相对论粒子的德布罗意关系为 $\lambda=h/\sqrt{2mE}$。电子近似有 $\lambda(\mathrm{nm})\approx1.227/\sqrt{E(\mathrm{eV})}$，中子约为 $0.0286/\sqrt{E(\mathrm{eV})}$。高能电子需考虑相对论修正。
+非相对论粒子的德布罗意关系为 $\lambda=h/\sqrt{2mE}$。电子近似有 $\lambda(\mathrm{nm})\approx1.226/\sqrt{E(\mathrm{eV})}$，中子约为 $0.0286/\sqrt{E(\mathrm{eV})}$。高能电子需考虑相对论修正。
 
 STM 的距离敏感性可写为 $I\propto e^{-2\kappa d}$，其中 $\kappa\approx\sqrt{2m_e\Phi}/\hbar$，$\Phi$ 是有效势垒高度。针尖高度变化很小，就能使电流显著变化。
 

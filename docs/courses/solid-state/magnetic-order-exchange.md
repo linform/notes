@@ -110,7 +110,7 @@ $$
 $$
 
 - **低温各向异性磁化率（$T < T_N$）**：
-  - 外场**平行**于反铁磁自旋轴（$\chi_\parallel$）：$\chi_\parallel = \frac{3CL'(\alpha)}{T - 3CL'(\alpha)(w_1+w_2)}$，低温下反平行磁序锁定磁矩，随 $T\to 0$ 时 $\chi_\parallel \to 0$；升温热扰动助推响应，$\chi_\parallel$ 单调增至 $T_N$ 处极大值；
+  - 外场**平行**于反铁磁自旋轴（$\chi_\parallel$）：$\chi_\parallel = \frac{3CL'(\alpha)}{T - \frac{3}{2}CL'(\alpha)(w_1+w_2)}$，在 $T \to T_N^-$ 时由 $L'(0)=1/3$ 严格连续衔接至 $\chi(T_N)=\frac{C}{T_N-\theta_a}=-\frac{1}{w_2}=\chi_\perp$；低温下反平行磁序锁定磁矩，随 $T\to 0$ 时 $\chi_\parallel \to 0$；升温热扰动助推响应，$\chi_\parallel$ 单调增至 $T_N$ 处极大值；
   - 外场**垂直**于自旋轴（$\chi_\perp$）：外场仅令两子格向磁场方向对称微倾小角，平衡力矩给出**与温度无关的常数** $\boxed{\chi_\perp = -\frac{1}{w_2} = \chi(T_N)}$。多晶粉体平均满足 $\chi_{\mathrm{poly}}(0) = \frac{2}{3}\chi(T_N)$。
 
 ### 亚铁磁性（Ferrimagnetism）

@@ -39,7 +39,7 @@ H=\begin{pmatrix}\varepsilon_c&t_1\\t_1&\varepsilon_c\end{pmatrix},
 \psi_a=\frac{\phi_B-\phi_C}{\sqrt2}.
 $$
 
-两态能量分别为 $\varepsilon_c+t_1$ 和 $\varepsilon_c-t_1$。在常用的同相 $s$ 轨道约定下 $t_1<0$，对称组合 $\psi_s$ 为较低的成键态（$\varepsilon_c+t_1$），反对称组合 $\psi_a$ 为较高的反键态（$\varepsilon_c-t_1$），分裂恒为 $2|t_1|$（注：S13 第 8 页注明 $t<0$ 时将 $\varepsilon_1,\varepsilon_2$ 符号写反，此处已订正）。轨道相位改变会改变矩阵元符号和组合写法，物理能谱不变。
+两态能量分别为 $\varepsilon_c+t_1$ 和 $\varepsilon_c-t_1$。在常用的同相 $s$ 轨道约定下 $t_1<0$，对称组合 $\psi_s$ 为较低的成键态（$\varepsilon_c+t_1 = \varepsilon_c - |t_1|$），反对称组合 $\psi_a$ 为较高的反键态（$\varepsilon_c-t_1 = \varepsilon_c + |t_1|$），分裂恒为 $2|t_1|$（对齐 S13 第 8 页的 $\varepsilon_0 \mp |t|$ 写法；第 9 页示意图将分裂简标为 $2t$，此处显式保留绝对值以避免与 $t<0$ 混淆）。轨道相位改变会改变矩阵元符号和组合写法，物理能谱不变。
 
 > **单位对照（S13）**：课件 S13 第 6 页显式写 $H_0=-\frac{\hbar^2}{2m}\nabla^2+V_{\mathrm{atom}}$，而第 8、11 页与 S10–S11 一样切为 **Rydberg 型原子单位**（$\frac{\hbar^2}{2m_e}=1$），简记作 $H=-\nabla^2+V$；由于紧束缚矩阵元直接以能量参数 $\varepsilon_c,t_1$ 表示，能带表达式在两种写法下完全相同。
 

@@ -47,7 +47,7 @@ $$
 
 因此 $\psi(\mathbf r+\mathbf R)=e^{i\mathbf k\cdot\mathbf R}\psi(\mathbf r)$，而 $|\psi|^2$ 具有晶格周期。**周期的是 $u$ 和概率密度，波函数一般只相差相位。** 简并空间内任意线性组合未必已对角化平移算符，定理保证可以选出 Bloch 基底。
 
-一维 Born–von Karman 边界条件为 $\psi(x+N_ca)=\psi(x)$，结合 Bloch 相位得
+一维 Born–von Kármán 边界条件为 $\psi(x+N_ca)=\psi(x)$，结合 Bloch 相位得
 
 $$
 k=\frac{2\pi j}{N_ca},\qquad
