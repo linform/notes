@@ -185,16 +185,16 @@ $$
 
 1. **碰撞频率**：由于电子费米速度 $v_F \sim 10^6\ \mathrm{m/s}$ 远大于声速 $v_s \sim 10^3\ \mathrm{m/s}$，相对速率近似为常数 $v_F$，因此单电子单位时间遭遇声子的几率正比于单位体积内的总声子数密度 $\bar n_p$。在三维德拜模型（1 纵 + 2 横支，有效声速满足 $3/v_s^3 = 1/v_L^3 + 2/v_T^3$）中，
 
-$$
-\bar n_p = \frac{3}{2\pi^2 v_s^3}\int_0^{\omega_D} \frac{\omega^2\,d\omega}{e^{\hbar\omega/(k_BT)}-1}
-= \frac{3}{2\pi^2 v_s^3}\left(\frac{k_BT}{\hbar}\right)^3 \int_0^{\Theta_D/T} \frac{x^2\,dx}{e^x-1}.
-$$
+    $$
+    \bar n_p = \frac{3}{2\pi^2 v_s^3}\int_0^{\omega_D} \frac{\omega^2\,d\omega}{e^{\hbar\omega/(k_BT)}-1}
+    = \frac{3}{2\pi^2 v_s^3}\left(\frac{k_BT}{\hbar}\right)^3 \int_0^{\Theta_D/T} \frac{x^2\,dx}{e^x-1}.
+    $$
 
 2. **动量衰减效率**：声子能量 $\hbar\omega \lesssim k_B\Theta_D \sim 0.03\ \mathrm{eV} \ll E_F$，故散射几乎是**弹性的**（$|\mathbf k'| \approx |\mathbf k| = k_F$），主要作用是改变电子运动方向而非大幅改变能量。设散射角为 $\theta$，动量转移 $q = |\mathbf k' - \mathbf k| = 2k_F\sin(\theta/2)$，沿原运动方向的动量相对损失因子为
 
-$$
-1 - \cos\theta = 2\sin^2\frac{\theta}{2} = \frac{q^2}{2k_F^2}.
-$$
+    $$
+    1 - \cos\theta = 2\sin^2\frac{\theta}{2} = \frac{q^2}{2k_F^2}.
+    $$
 
 小角度散射（$q \ll k_F$）对破坏电流效率极低，大角度回散射权重最大。声子的热平均波矢 $\bar q$ 由
 
@@ -356,17 +356,17 @@ $$
 
 1. **立方对称晶体**：由对称性 $\sigma_{xy}=0$ 且 $\langle v_x^2\rangle = \langle v_y^2\rangle = \langle v_z^2\rangle = \frac{1}{3}v^2$，电导率简化为标量：
 
-$$
-\sigma = \frac{e^2}{12\pi^3\hbar}\int_{S_F} \tau(\mathbf k)\,v(\mathbf k)\,dS_F.
-$$
+    $$
+    \sigma = \frac{e^2}{12\pi^3\hbar}\int_{S_F} \tau(\mathbf k)\,v(\mathbf k)\,dS_F.
+    $$
 
 2. **各向同性抛物线能带**：费米面为半径 $k_F$ 的球面（面积 $4\pi k_F^2$），$v_F = \hbar k_F/m^*$，且 $n = k_F^3/(3\pi^2)$：
 
-$$
-\sigma = \frac{e^2}{12\pi^3\hbar}\tau(E_F)\frac{\hbar k_F}{m^*}\cdot 4\pi k_F^2
-= \frac{k_F^3}{3\pi^2}\frac{e^2\tau(E_F)}{m^*}
-= \boxed{\frac{ne^2\tau(E_F)}{m^*}}.
-$$
+    $$
+    \sigma = \frac{e^2}{12\pi^3\hbar}\tau(E_F)\frac{\hbar k_F}{m^*}\cdot 4\pi k_F^2
+    = \frac{k_F^3}{3\pi^2}\frac{e^2\tau(E_F)}{m^*}
+    = \boxed{\frac{ne^2\tau(E_F)}{m^*}}.
+    $$
 
 形式上回到 Drude 公式，但核心内涵已完成彻底的量子升级：质量为能带有效质量 $m^*$，弛豫时间为**费米面处的输运弛豫时间 $\tau(E_F)$**，因而高温给出 $\sigma\propto 1/T$、低温给出 $\sigma\propto 1/T^5$。
 

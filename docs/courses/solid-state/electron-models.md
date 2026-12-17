@@ -54,23 +54,23 @@ $$
 
 1. **电子方程**（==固定核坐标 $\mathbf R$ 作为参数，先求电子态与能量面 $E_\alpha(\mathbf R)$==）：
 
-$$
-\hat H_e(\mathbf R)\Psi_\alpha(\mathbf r;\mathbf R)=E_\alpha(\mathbf R)\Psi_\alpha(\mathbf r;\mathbf R),
-$$
+    $$
+    \hat H_e(\mathbf R)\Psi_\alpha(\mathbf r;\mathbf R)=E_\alpha(\mathbf R)\Psi_\alpha(\mathbf r;\mathbf R),
+    $$
 
-其中 $\hat H_e(\mathbf R)=\sum_i\frac{\hat{\mathbf p}_i^2}{2m_e}+\frac12\sum_{i\ne j}\frac{e^2}{|\mathbf r_i-\mathbf r_j|}-\sum_{i,I}\frac{Z_Ie^2}{|\mathbf r_i-\mathbf R_I|}$。
+    其中 $\hat H_e(\mathbf R)=\sum_i\frac{\hat{\mathbf p}_i^2}{2m_e}+\frac12\sum_{i\ne j}\frac{e^2}{|\mathbf r_i-\mathbf r_j|}-\sum_{i,I}\frac{Z_Ie^2}{|\mathbf r_i-\mathbf R_I|}$。
 
 2. **原子核方程**（核在绝热势能面 $U_\alpha(\mathbf R)=E_\alpha(\mathbf R)+V_{II}(\mathbf R)$ 上运动，其中 $V_{II}=\frac12\sum_{I\ne J}\frac{Z_IZ_Je^2}{|\mathbf R_I-\mathbf R_J|}$）：
 
-$$
-\left[\sum_I\frac{\hat{\mathbf P}_I^2}{2M_I}+U_\alpha(\mathbf R)\right]\Xi_\alpha(\mathbf R)=\mathcal E\,\Xi_\alpha(\mathbf R).
-$$
+    $$
+    \left[\sum_I\frac{\hat{\mathbf P}_I^2}{2M_I}+U_\alpha(\mathbf R)\right]\Xi_\alpha(\mathbf R)=\mathcal E\,\Xi_\alpha(\mathbf R).
+    $$
 
 这一近似本身仍保留核的量子力学处理；将核运动进一步写为经典牛顿方程是额外近似，低温声子热容仍需要对核振动模式量子化。
 
 **平均场／独立电子近似**：电子间的两体库仑排斥 $\frac12\sum_{i\ne j}\frac{e^2}{|\mathbf r_i-\mathbf r_j|}$ 将 $N_e\sim 10^{23}$ 个电子耦合在一起，使多体电子方程成为不可分离的 $3N_e$ 维耦合偏微分方程。==平均场近似用单一电子坐标的有效势 $V_{\mathrm{eff}}(\mathbf r)$ 替代显式两体耦合，将问题降维为单粒子轨道方程==（有效势概括离子实吸引与其余电子的平均静电／交换关联作用，详见 4.22–4.24 节的 Hartree、Hartree–Fock 与 Kohn–Sham 理论）；同时，费米子反对称性与交换关联效应仍须在相应理论中计入。
 
-**周期场近似**：若布拉维晶格上的原子核处于静态周期平衡位置，其离子实势与自洽平均电子密度均具有晶格平移周期性，因而==有效单电子势满足晶格平移周期性 $V_{\mathrm{eff}}(\mathbf r+\mathbf R)=V_{\mathrm{eff}}(\mathbf r)$==。缺陷、表面和瞬时晶格振动会破坏这一理想周期性。
+**周期场近似**：若布拉维晶格上的原子核处于静态周期平衡位置，其离子实势与自洽平均电子密度均具有晶格平移周期性，因而==有效单电子势对任意布拉维格矢 $\mathbf R$ 满足晶格平移周期性 $V_{\mathrm{eff}}(\mathbf r+\mathbf R)=V_{\mathrm{eff}}(\mathbf r)$==。缺陷、表面和瞬时晶格振动会破坏这一理想周期性。
 
 最终得到==周期有效势中的单电子定态薛定谔方程==
 
@@ -195,7 +195,7 @@ $$
 
 先独立作答，再展开答案核对。
 
-<!-- quiz:q12 -->
+<!-- quiz:q11,q12 -->
 
 [对应练习与检查方向](review.md#q12) · [全部闭卷自测](review.md#self-test)
 

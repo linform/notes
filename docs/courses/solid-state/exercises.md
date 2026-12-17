@@ -697,7 +697,7 @@ $$
 
 **结果检查与易错点**：该势可分离为 $V_x(x)+V_y(y)$，二维能量可由一维两个谱相加，四态分裂正是两个两态分裂的组合。局部分裂不等于全局绝缘带隙；后者需比较整个 BZ 的带边及电子填充。不要漏掉 $\pm2g$ 傅里叶项、把 $2\cos$ 多除一次、把平面波索引当成固定的能量排序带号，或在四重简并处只对角化一个 $2\times2$ 块。
 
-**官方参考答案延伸思考（A1 第 25 页）**：若将势场改为乘积形式 $V(x,y) = -4U_0\cos\frac{2\pi x}{a}\cos\frac{2\pi y}{a}$，利用积化和差得 $V(x,y) = -U_0\big[e^{ig(x+y)} + e^{-ig(x+y)} + e^{ig(x-y)} + e^{-ig(x-y)}\big]$，非零非对角元变为四个对角倒格矢 $\mathbf G = (\pm g, \pm g)$，幅值均为 $-U_0$。第一布里渊区内的直接一阶开隙线变为四条斜对角线 $k_x \pm k_y = \pm \pi/a$（即连接第一 BZ 四条边中点的旋转 $45^\circ$ 正方形边界），孤立两态分裂为 $2|U_0|$。
+**官方参考答案延伸思考（A1 第 25 页）**：若将势场改为乘积形式 $V(x,y) = -4U_0\cos\frac{2\pi x}{a}\cos\frac{2\pi y}{a}$，利用积化和差得 $V(x,y) = -U_0\big[e^{ig(x+y)} + e^{-ig(x+y)} + e^{ig(x-y)} + e^{-ig(x-y)}\big]$，非零非对角元变为四个对角倒格矢 $\mathbf G = (\pm g, \pm g)$，幅值均为 $-U_0$。在原正方形第一布里渊区 $[-\pi/a,\pi/a]^2$ 内，直接一阶简并开隙线为两条主对角线 $k_x \pm k_y = 0$（耦合激发支如 $(-1,0)\leftrightarrow(0,\pm1)$）以及落于扩展区布拉格正方形 $k_x \pm k_y = \pm 2\pi/a$ 上的四个角点 $M=(\pm\pi/a,\pm\pi/a)$（反映该乘积势实际对应更小的体心原胞 $\mathbf a'_{1,2}=\frac{a}{2}(1,\pm1)$，其自身第一 BZ 为 $\lvert k_x\rvert+\lvert k_y\rvert\le 2\pi/a$），孤立两态分裂为 $2\lvert U_0\rvert$。
 
 <span id="ex-08"></span>
 
@@ -968,6 +968,7 @@ $$
 来源：S17，第 42 页「习题 1–2」。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 **题目**：
+
 1. 在 Boltzmann 方程的弛豫时间近似中，弛豫时间 $\tau$ 代表什么物理意义？
 2. 设 $f_0(\mathbf r,\mathbf v)$ 代表平衡时 $(\mathbf r,\mathbf v)$ 相空间的分布函数，$f(E)$ 为费米分布函数，求 $f_0(\mathbf r,\mathbf v)$ 与 $f(E)$ 的关系（原课件印作 $f_0(\mathbf r,\mathbf v)=\frac{2m^3}{\hbar^3}f(E)$，请核对系数）。
 
@@ -1041,11 +1042,11 @@ $$
 
 1. **核心差异**：**OMR** 源于外磁场直接施加给传导电子的经典**洛伦兹力**（不依赖材料磁性，常需数特斯拉强场）；**AMR、GMR、TMR、CMR、SMR** 均依赖材料自身的**磁化强度或自旋极化**（可在几至几十毫特斯拉弱场下切换）。
 2. **自旋相关磁阻间的细微差别**：
-   - **AMR**（$1\%\text{–}3\%$）：单层铁磁体内的**体效应**，源于自旋轨道耦合使散射截面随 $\mathbf j$ 与 $\mathbf M$ 夹角按 $\cos^2\varphi$ 变化。
-   - **GMR**（$10\%\text{–}80\%$）：FM/NM/FM 金属多层膜或自旋阀中的**界面/体自旋相关散射效应**（Mott 双电流通道并联），要求各层厚度小于平均自由程（nm 级）。
-   - **TMR**（室温 $100\%\text{–}600\%$）：FM/I/FM 磁隧道结中的**自旋守恒量子隧穿效应**（Jullière 模型 + 单晶 MgO 势垒对称性过滤），器件高阻易与 CMOS 集成。
-   - **CMR（庞磁阻）**：锰氧化物（如 $\mathrm{La_{1-x}Sr_xMnO_3}$）居里点附近由**双交换作用**诱发铁磁金属—顺磁绝缘相变，磁阻可达数个数量级，但通常需要较大磁场且温区窄。
-   - **SMR（自旋霍尔磁阻）**：重金属/磁性绝缘体界面处，重金属 DSHE 产生的自旋流被界面磁矩取向选择性吸收或反射，再经 ISHE 反馈改变纵向电阻（通常 $\sim 10^{-4}\text{–}10^{-3}$）。
+    - **AMR**（$1\%\text{–}3\%$）：单层铁磁体内的**体效应**，源于自旋轨道耦合使散射截面随 $\mathbf j$ 与 $\mathbf M$ 夹角按 $\cos^2\varphi$ 变化。
+    - **GMR**（$10\%\text{–}80\%$）：FM/NM/FM 金属多层膜或自旋阀中的**界面/体自旋相关散射效应**（Mott 双电流通道并联），要求各层厚度小于平均自由程（nm 级）。
+    - **TMR**（室温 $100\%\text{–}600\%$）：FM/I/FM 磁隧道结中的**自旋守恒量子隧穿效应**（Jullière 模型 + 单晶 MgO 势垒对称性过滤），器件高阻易与 CMOS 集成。
+    - **CMR（庞磁阻）**：锰氧化物（如 $\mathrm{La_{1-x}Sr_xMnO_3}$）居里点附近由**双交换作用**诱发铁磁金属—顺磁绝缘相变，磁阻可达数个数量级，但通常需要较大磁场且温区窄。
+    - **SMR（自旋霍尔磁阻）**：重金属/磁性绝缘体界面处，重金属 DSHE 产生的自旋流被界面磁矩取向选择性吸收或反射，再经 ISHE 反馈改变纵向电阻（通常 $\sim 10^{-4}\text{–}10^{-3}$）。
 
 <span id="ex-18"></span>
 
@@ -1058,21 +1059,21 @@ $$
 **解析**：先确定未满磁性壳层电子数（$3d$ 有 $m_l = +2,+1,0,-1,-2$ 共 5 轨道；$4f$ 有 $m_l = +3,+2,+1,0,-1,-2,-3$ 共 7 轨道），依次按洪德三法则求 $S, L, J$，再代入 $g_J = 1 + \frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$、$\mu_J = g_J\sqrt{J(J+1)}\,\mu_B$ 及纯自旋值 $\mu_S = 2\sqrt{S(S+1)}\,\mu_B$：
 
 1. **$\mathrm{Cr^{3+}}$（$Z=24$，外层组态 $3d^3$，不足半满）**：3 个电子自旋平行占据 $m_l = +2,+1,0$：
-   - $S = \frac{3}{2}$，$L = 2+1+0 = 3$，$J = |L-S| = \frac{3}{2}$；
-   - $g_J = 1 + \frac{\frac{15}{4}+\frac{15}{4}-12}{2\times\frac{15}{4}} = \frac{2}{5} = 0.4$；
-   - $\mu_J = 0.4\sqrt{\frac{15}{4}}\,\mu_B \approx 0.775\,\mu_B$；纯自旋值 $\mu_S = 2\sqrt{\frac{15}{4}}\,\mu_B \approx \mathbf{3.87\,\mu_B}$（实验值 $\approx 3.8\,\mu_B$，$3d$ 轨道淬灭）。
+    - $S = \frac{3}{2}$，$L = 2+1+0 = 3$，$J = |L-S| = \frac{3}{2}$；
+    - $g_J = 1 + \frac{\frac{15}{4}+\frac{15}{4}-12}{2\times\frac{15}{4}} = \frac{2}{5} = 0.4$；
+    - $\mu_J = 0.4\sqrt{\frac{15}{4}}\,\mu_B \approx 0.775\,\mu_B$；纯自旋值 $\mu_S = 2\sqrt{\frac{15}{4}}\,\mu_B \approx \mathbf{3.87\,\mu_B}$（实验值 $\approx 3.8\,\mu_B$，$3d$ 轨道淬灭）。
 2. **$\mathrm{Fe^{2+}}$（$Z=26$，外层组态 $3d^6$，超过半满）**：前 5 个电子自旋向上填满 5 轨道（$L=0$），第 6 个自旋向下入 $m_l = +2$：
-   - $S = \frac{5}{2} - \frac{1}{2} = 2$，$L = 2$，$J = L + S = 4$；
-   - $g_J = 1 + \frac{20 + 6 - 6}{40} = \frac{3}{2} = 1.5$；
-   - $\mu_J = 1.5\sqrt{20}\,\mu_B \approx 6.71\,\mu_B$；纯自旋值 $\mu_S = 2\sqrt{6}\,\mu_B \approx \mathbf{4.90\,\mu_B}$（实验值 $\approx 5.4\,\mu_B$，以自旋为主并含部分未完全淬灭的轨道贡献）。
+    - $S = \frac{5}{2} - \frac{1}{2} = 2$，$L = 2$，$J = L + S = 4$；
+    - $g_J = 1 + \frac{20 + 6 - 6}{40} = \frac{3}{2} = 1.5$；
+    - $\mu_J = 1.5\sqrt{20}\,\mu_B \approx 6.71\,\mu_B$；纯自旋值 $\mu_S = 2\sqrt{6}\,\mu_B \approx \mathbf{4.90\,\mu_B}$（实验值 $\approx 5.4\,\mu_B$，以自旋为主并含部分未完全淬灭的轨道贡献）。
 3. **$\mathrm{Nd^{3+}}$（$Z=60$，外层组态 $4f^3$，不足半满）**：3 个电子自旋平行占据 $m_l = +3,+2,+1$：
-   - $S = \frac{3}{2}$，$L = 3+2+1 = 6$，$J = |L-S| = \frac{9}{2}$；
-   - $g_J = 1 + \frac{\frac{99}{4}+\frac{15}{4}-42}{2\times\frac{99}{4}} = \frac{8}{11} \approx 0.7273$；
-   - $\mu_J = \frac{8}{11}\sqrt{\frac{99}{4}}\,\mu_B \approx \mathbf{3.62\,\mu_B}$（饱和投影 $g_J J = \frac{36}{11}\approx 3.27\,\mu_B$；实验值 $\approx 3.5\,\mu_B$，轨道未淬灭）。
+    - $S = \frac{3}{2}$，$L = 3+2+1 = 6$，$J = |L-S| = \frac{9}{2}$；
+    - $g_J = 1 + \frac{\frac{99}{4}+\frac{15}{4}-42}{2\times\frac{99}{4}} = \frac{8}{11} \approx 0.7273$；
+    - $\mu_J = \frac{8}{11}\sqrt{\frac{99}{4}}\,\mu_B \approx \mathbf{3.62\,\mu_B}$（饱和投影 $g_J J = \frac{36}{11}\approx 3.27\,\mu_B$；实验值 $\approx 3.5\,\mu_B$，轨道未淬灭）。
 4. **$\mathrm{Tb^{3+}}$（$Z=65$，外层组态 $4f^8$，超过半满）**：前 7 个自旋向上半满 $4f$ 壳层，第 8 个自旋向下入 $m_l = +3$：
-   - $S = \frac{7}{2} - \frac{1}{2} = 3$，$L = 3$，$J = L + S = 6$；
-   - $g_J = 1 + \frac{42 + 12 - 12}{84} = \frac{3}{2} = 1.5$；
-   - $\mu_J = 1.5\sqrt{42}\,\mu_B \approx \mathbf{9.72\,\mu_B}$（饱和投影 $g_J J = 9.0\,\mu_B$；实验值 $\approx 9.5\text{–}9.8\,\mu_B$，轨道与自旋均贡献）。
+    - $S = \frac{7}{2} - \frac{1}{2} = 3$，$L = 3$，$J = L + S = 6$；
+    - $g_J = 1 + \frac{42 + 12 - 12}{84} = \frac{3}{2} = 1.5$；
+    - $\mu_J = 1.5\sqrt{42}\,\mu_B \approx \mathbf{9.72\,\mu_B}$（饱和投影 $g_J J = 9.0\,\mu_B$；实验值 $\approx 9.5\text{–}9.8\,\mu_B$，轨道与自旋均贡献）。
 
 | 离子 | 磁性壳层 | $S$ | $L$ | $J$ | $g_J$ | 自由离子 $\mu_J/\mu_B$ | 纯自旋 $\mu_S/\mu_B$ | 实验有效磁矩 $/ \mu_B$ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1139,27 +1140,27 @@ $$
 
 1. **CGS 体积磁化率**（无量纲，常写 $\mathrm{emu/(cm^3\cdot Oe)}$）：
 
-$$
-\chi_v^{\mathrm{CGS}} = \frac{\chi_{\mathrm{mol}}^{\mathrm{CGS}}}{V_m}
-= \frac{-5.46\times 10^{-6}}{7.09} \approx -7.70\times 10^{-7}\quad\text{（用 }-5.4\text{ 得 }-7.61\times 10^{-7}\text{）}.
-$$
+    $$
+    \chi_v^{\mathrm{CGS}} = \frac{\chi_{\mathrm{mol}}^{\mathrm{CGS}}}{V_m}
+    = \frac{-5.46\times 10^{-6}}{7.09} \approx -7.70\times 10^{-7}\quad\text{（用 }-5.4\text{ 得 }-7.61\times 10^{-7}\text{）}.
+    $$
 
 2. **SI 体积磁化率**（无量纲，$\chi_{\mathrm{SI}} = 4\pi\chi_{\mathrm{CGS}}$）：
 
-$$
-\boxed{\chi_v^{\mathrm{SI}} = 4\pi\,\chi_v^{\mathrm{CGS}} \approx -9.67\times 10^{-6} \approx -9.7\times 10^{-6}}.
-$$
+    $$
+    \boxed{\chi_v^{\mathrm{SI}} = 4\pi\,\chi_v^{\mathrm{CGS}} \approx -9.67\times 10^{-6} \approx -9.7\times 10^{-6}}.
+    $$
 
-这正好对应文献数据 **（3）**；而数据 **（4）$1.0\times 10^{-5}$** 是将 SI 体积磁化率取绝对值并四舍五入至一位有效数字后的粗略量级（遗漏了抗磁负号）。
+    这正好对应文献数据 **（3）**；而数据 **（4）$1.0\times 10^{-5}$** 是将 SI 体积磁化率取绝对值并四舍五入至一位有效数字后的粗略量级（遗漏了抗磁负号）。
 
 3. **SI 质量磁化率** $\chi_m^{\mathrm{SI}} = \chi_v^{\mathrm{SI}}/\rho$：
-   - 严格 SI 单位（$\rho = 8.96\times 10^3\ \mathrm{kg\cdot m^{-3}}$）：
+    - 严格 SI 单位（$\rho = 8.96\times 10^3\ \mathrm{kg\cdot m^{-3}}$）：
 
-$$
-\boxed{\chi_m^{\mathrm{SI}} = \frac{-9.67\times 10^{-6}}{8.96\times 10^3}\ \mathrm{m^3\cdot kg^{-1}} \approx -1.08\times 10^{-9}\ \mathrm{m^3\cdot kg^{-1}}}.
-$$
+        $$
+        \boxed{\chi_m^{\mathrm{SI}} = \frac{-9.67\times 10^{-6}}{8.96\times 10^3}\ \mathrm{m^3\cdot kg^{-1}} \approx -1.08\times 10^{-9}\ \mathrm{m^3\cdot kg^{-1}}}.
+        $$
 
-   - 若换算为混合单位 $\mathrm{cm^3\cdot g^{-1}}$（$1\ \mathrm{m^3\cdot kg^{-1}} = 10^3\ \mathrm{cm^3\cdot g^{-1}}$），或计算时直接除以 $8.96\ \mathrm{g\cdot cm^{-3}}$ 而未化成 $\mathrm{kg\cdot m^{-3}}$，数值恰为 **$-1.08\times 10^{-6}\ \mathrm{cm^3\cdot g^{-1}}$**！这解释了数据 **（1）** 的由来：它实为**以 $\mathrm{cm^3\cdot g^{-1}}$（或未化 $\mathrm{kg/m^3}$）表示的 SI 约定质量磁化率**，绝不能当作无量纲 SI 体积磁化率使用。
+    - 若换算为混合单位 $\mathrm{cm^3\cdot g^{-1}}$（$1\ \mathrm{m^3\cdot kg^{-1}} = 10^3\ \mathrm{cm^3\cdot g^{-1}}$），或计算时直接除以 $8.96\ \mathrm{g\cdot cm^{-3}}$ 而未化成 $\mathrm{kg\cdot m^{-3}}$，数值恰为 **$-1.08\times 10^{-6}\ \mathrm{cm^3\cdot g^{-1}}$**！这解释了数据 **（1）** 的由来：它实为**以 $\mathrm{cm^3\cdot g^{-1}}$（或未化 $\mathrm{kg/m^3}$）表示的 SI 约定质量磁化率**，绝不能当作无量纲 SI 体积磁化率使用。
 
 | 文献数据 | 对应物理量 | 真实单位与评注 |
 | --- | --- | --- |

@@ -142,7 +142,7 @@ $$
 
 显然稳定极小值要求 ==$U''(r_0)>0\iff n>1$==（短程排斥衰减必须比 $1/r$ 库仑吸引更快）。排斥项在平衡时仅抵消吸引项绝对值的 $1/n$（约 $10\%$），但它决定了平衡间距和势阱曲率，绝不可忽略。
 
-**与中性原子参考态的衔接（Born–Haber 循环）**：孤立 Na 与 Cl 原子电离成离子需要净投入能量 $I_{\mathrm{Na}}-E_{A,\mathrm{Cl}}\approx5.14-3.61=+1.53\ \mathrm{eV}$；之所以仍能稳定形成离子晶体，正是因为晶格库仑结合能 $U(r_0)\approx-7.9\ \mathrm{eV/对}$ 远大于电荷转移代价，给出以中性原子为参考态的结合能 $E_{\mathrm{coh}}=U(r_0)+(I_{\mathrm{Na}}-E_{A,\mathrm{Cl}})\approx-6.4\ \mathrm{eV/对}$（即每原子约 $-3.2\ \mathrm{eV}$）。
+**与中性原子参考态的衔接（Born–Haber 循环）**：孤立 Na 与 Cl 原子电离成离子需要净投入能量 $I_{\mathrm{Na}}-E_{A,\mathrm{Cl}}\approx5.14-3.61=+1.53\ \mathrm{eV}$；之所以仍能稳定形成离子晶体，正是因为晶格库仑结合能 $U(r_0)\approx-7.9\ \mathrm{eV/对}$ 远大于电荷转移代价，给出以中性原子为参考态的结合能 $E_{\mathrm{coh}}=U(r_0)+(I_{\mathrm{Na}}-E_{A,\mathrm{Cl}})\approx-6.4\ \mathrm{eV/对}$，对应 2.1 节每原子结合能 $E_b = E_{\mathrm{coh}}/2 \approx -3.2\ \mathrm{eV}$。
 
 ![离子晶体结合能势能曲线与相互作用力示意](../../assets/solid-state/bonding-potential.png)
 
@@ -157,7 +157,7 @@ v=\frac{a^3}{4}=2r^3,\qquad
 \frac{dv}{dr}=6r^2.
 $$
 
-由链式法则 $p=-\frac{dU}{dv}=-\frac{dU/dr}{dv/dr}$ 逐步代入 $B=\frac A n r_0^{n-1}$ 得
+在零温静态晶格近似下，由链式法则 $p=-\frac{dU}{dv}=-\frac{dU/dr}{dv/dr}$ 逐步代入 $B=\frac A n r_0^{n-1}$ 得
 
 $$
 p(r)=-\frac{A/r^2 - nB/r^{n+1}}{6r^2}

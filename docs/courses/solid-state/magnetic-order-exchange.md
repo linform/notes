@@ -65,30 +65,30 @@ $$
 C = \frac{N M_{\mathrm{eff}}^2}{3k_B}}.
 $$
 
-（经典朗之万情形对应 $T_C = \frac{NM^2 w}{3k_B}$。）实测 Fe、Co、Ni 的 $I_s(T)/I_s(0)$ 曲线与 $J = 1/2$ 的布里渊曲线最为接近，再次印证 $3d$ 铁磁体磁矩主要来自自旋。对 BCC Fe（$N = 8.54\times 10^{28}\ \mathrm{m^{-3}}$，$M = 2.2\,M_B$）估算分子场量级可达 $H_m = wNM \sim 2.2\times 10^7\ \mathrm{Oe}$（约 $2.2\times 10^3\ \mathrm{T}$）——比经典磁偶极场大 3–4 个量级。1922 年 Dorfman 用高速 $\beta$ 射线穿透 $20\ \mu\mathrm{m}$ 镍箔未观测到强洛伦兹偏转，证实==**分子场并非真实磁场，而是静电库仑交换作用的等效内建场**==。
+（经典朗之万情形对应 $T_C = \frac{NM^2 w}{3k_B}$。）实测 Fe、Co、Ni 的 $I_s(T)/I_s(0)$ 曲线与 $J = 1/2$ 的布里渊曲线最为接近，再次印证 $3d$ 铁磁体磁矩主要来自自旋。对 BCC Fe（$N = 8.54\times 10^{28}\ \mathrm{m^{-3}}$，$M = 2.2\,M_B$）估算分子场量级可达 $H_m = wNM \sim 2.2\times 10^7\ \mathrm{Oe}$（对应等效磁感应强度 $\mu_0 H_m \approx 2.2\times 10^3\ \mathrm{T}$）——比经典磁偶极场大 3–4 个量级。1922 年 Dorfman 用高速 $\beta$ 射线穿透 $20\ \mu\mathrm{m}$ 镍箔未观测到强洛伦兹偏转，证实==**分子场并非真实磁场，而是静电库仑交换作用的等效内建场**==。
 
 ### 居里–外斯定律、Arrott 图与低温偏离
 
 1. **高温顺磁磁化率（$T > T_C$，小场 $\alpha \ll 1$）**：展开 $B_J(\alpha) \approx \frac{J+1}{3J}\alpha$ 得 $I = \frac{C}{T}(H + wI)$，解出==**居里–外斯定律（Curie–Weiss Law）**==：
 
-$$
-\boxed{\chi = \frac{I}{H} = \frac{C}{T - \Theta_f},\qquad \Theta_f = Cw = T_C\;\text{（平均场近似下）}}.
-$$
+    $$
+    \boxed{\chi = \frac{I}{H} = \frac{C}{T - \Theta_f},\qquad \Theta_f = Cw = T_C\;\text{（平均场近似下）}}.
+    $$
 
 2. **临界区与 Arrott 图**：在 $T \to T_C$ 附近，实际磁体因**短程自旋涨落**导致顺磁外推温度 $\Theta_p$ 略高于真实铁磁居里点 $T_C$（$1/\chi$ 曲线在 $T_C$ 附近略微上弯）。将 $L(\alpha)$ 展开至 $\alpha^3$ 项（$I = A_1\alpha - B_1\alpha^3$，其中 $A_1 = NM/3,\; B_1 = NM/45$），代入 $\alpha = \frac{M(H+wI)}{k_BT}$ 并在三次项中作弱外场近似 $\alpha^3 \approx \left(\frac{MwI}{k_BT}\right)^3$（等价于反演 $\alpha \approx \frac{I}{A_1} + \frac{B_1}{A_1^4}I^3$ 后在近临界区 $T\approx\Theta_f$ 将 $\Theta_f^3/T$ 替换为 $T^2$），整理得到平均场线性关系（S21 第 51–52 页）：
 
-$$
-\boxed{I^2 = \frac{k_B^3 T^2}{B_1 M^3 w^3}(\Theta_f - T) + \frac{A_1}{B_1}\frac{k_B^2 T^2}{M^2 w^3}\,\frac{H}{I}}
-\qquad\text{（推广临界指数版：}M^{1/\beta} \text{ 对 }(H/M)^{1/\gamma}\text{）}.
-$$
+    $$
+    \boxed{I^2 = \frac{k_B^3 T^2}{B_1 M^3 w^3}(\Theta_f - T) + \frac{A_1}{B_1}\frac{k_B^2 T^2}{M^2 w^3}\,\frac{H}{I}}
+    \qquad\text{（推广临界指数版：}M^{1/\beta} \text{ 对 }(H/M)^{1/\gamma}\text{）}.
+    $$
 
-等价地，由朗道自由能展开 $F(M) = \frac{a}{2}(T-T_C)M^2 + \frac{b}{4}M^4 - HM$ 求极值 $\partial F/\partial M = 0$，立即写成简洁的标度形式 $M^2 = \frac{a}{b}(T_C - T) + \frac{1}{b}\frac{H}{M}$。将不同温度的等温磁化数据画成 **$I^2$ 对 $H/I$（或 $M^2$ 对 $H/M$，Arrott plot）**：$T < T_C$ 截距为正（$I_s^2 > 0$），$T > T_C$ 截距为负，**恰好穿过原点的那条等温线对应的温度即为严格确定的居里温度 $T_C$**。在 $T \to T_C^-$ 临界行为上，平均场预言临界指数 $\beta = 1/2$（$I_s = \sqrt{\frac{k_B^3}{B_1 M^3 w^3}}\,T(\Theta_f - T)^{1/2}$），而实际三维海森堡铁磁体受涨落修正为 $\beta \approx 1/3$（约 $0.365$）。
+    等价地，由朗道自由能展开 $F(M) = \frac{a}{2}(T-T_C)M^2 + \frac{b}{4}M^4 - HM$ 求极值 $\partial F/\partial M = 0$，立即写成简洁的标度形式 $M^2 = \frac{a}{b}(T_C - T) + \frac{1}{b}\frac{H}{M}$。将不同温度的等温磁化数据画成 **$I^2$ 对 $H/I$（或 $M^2$ 对 $H/M$，Arrott plot）**：$T < T_C$ 截距为正（$I_s^2 > 0$），$T > T_C$ 截距为负，**恰好穿过原点的那条等温线对应的温度即为严格确定的居里温度 $T_C$**。在 $T \to T_C^-$ 临界行为上，平均场预言临界指数 $\beta = 1/2$（$I_s = \sqrt{\frac{k_B^3}{B_1 M^3 w^3}}\,T(\Theta_f - T)^{1/2}$），而实际三维海森堡铁磁体受涨落修正为 $\beta \approx 1/3$（约 $0.365$）。
 
 3. **低温磁化强度与自旋波（Bloch $T^{3/2}$ 律）**：分子场理论在 $T \to 0$ 时预言经典线性下降 $1 - T/(3T_C)$ 或量子指数衰减 $1 - \frac{1}{J}e^{-3T_C/[T(J+1)]}$，与实验显著不符。因为低温下主导热激发的不是孤立单自旋翻转，而是长波集体的**自旋波（磁振子，magnon）**，其色散 $\hbar\omega_q = D q^2$ 类似声子但呈二次关系。三维热激发磁振子总数为 $\Delta M \propto \int_0^\infty \frac{q^2\,dq}{e^{Dq^2/(k_BT)}-1} = \frac{1}{2}\left(\frac{k_BT}{D}\right)^{3/2}\int_0^\infty \frac{x^{1/2}\,dx}{e^x - 1} \propto T^{3/2}$（与 7.8 节中二维、一维积分的红外发散形成鲜明对比），给出著名的 **Bloch $T^{3/2}$ 定律**：
 
-$$
-\boxed{\frac{M(T)}{M(0)} = 1 - A_B T^{3/2}}.
-$$
+    $$
+    \boxed{\frac{M(T)}{M(0)} = 1 - A_B T^{3/2}}.
+    $$
 
 ## 7.6 反铁磁、亚铁磁与复杂磁序
 
@@ -111,7 +111,7 @@ $$
 $$
 
 - **低温各向异性磁化率（$T < T_N$）**：
-    - 外场**平行**于反铁磁自旋轴（$\chi_\parallel$）：$\chi_\parallel = \frac{3CL'(\alpha)}{T - \frac{3}{2}CL'(\alpha)(w_1+w_2)}$，在 $T \to T_N^-$ 时由 $L'(0)=1/3$ 严格连续衔接至 $\chi(T_N)=\frac{C}{T_N-\theta_a}=-\frac{1}{w_2}=\chi_\perp$；绝对零度下两子格完全反平行饱和锁定，外场无法改变各自大小且无横向力矩，故 $\chi_\parallel(0) = 0$；升温热扰动助推响应，$\chi_\parallel$ 单调增至 $T_N$ 处极大值；
+    - 外场**平行**于反铁磁自旋轴（$\chi_\parallel$）：$\chi_\parallel = \frac{3CL'(\alpha)}{T - \frac{3}{2}CL'(\alpha)(w_1+w_2)}$（经典朗之万模型，$L'(\alpha)=dL/d\alpha$，其中 $\alpha = \frac{m(w_1-w_2)M_0(T)}{k_B T}$ 为零场子格分子场无量纲参数），在 $T \to T_N^-$ 时由 $L'(0)=1/3$ 严格连续衔接至 $\chi(T_N)=\frac{C}{T_N-\theta_a}=-\frac{1}{w_2}=\chi_\perp$；绝对零度下两子格完全反平行饱和锁定，外场无法改变各自大小且无横向力矩，故 $\chi_\parallel(0) = 0$；升温热扰动助推响应，$\chi_\parallel$ 单调增至 $T_N$ 处极大值；
     - 外场**垂直**于自旋轴（$\chi_\perp$）：外场使两子格（各具大小 $M_0$）对称向磁场方向微倾小角 $\phi \ll 1$。由子格力矩平衡 $\mathbf M_A\times(\mathbf H + w_2\mathbf M_B) = 0$（注意同子格分子场 $w_1\mathbf M_A \parallel \mathbf M_A$ 无力矩，而 $\mathbf M_A$ 与 $\mathbf M_B$ 夹角为 $\pi - 2\phi$），得 $M_0 H\cos\phi + w_2 M_0^2\sin(2\phi) = 0 \implies H \approx -2w_2 M_0\phi$；总感应磁化强度 $M = 2M_0\sin\phi \approx 2M_0\phi = -H/w_2$，可见 $M_0(T)$ 在比值中**严格相消**，直接给出与温度无关的常数 $\boxed{\chi_\perp = -\frac{1}{w_2} = \chi(T_N)}$。各向同性多晶粉体平均满足 $\chi_{\mathrm{poly}}(T) = \frac{1}{3}\chi_\parallel(T) + \frac{2}{3}\chi_\perp$，因而在 $T \to 0$ 时趋于 $\chi_{\mathrm{poly}}(0) = \frac{2}{3}\chi(T_N)$。
 
 ### 亚铁磁性（Ferrimagnetism）
@@ -133,7 +133,7 @@ $$
 | **螺旋磁性（Helimagnetism）** | 层内铁磁、层间夹角旋转（如 $\mathrm{MnAu_2}$ 邻层夹角 $51^\circ$，重稀土 $\mathrm{Tb, Dy, Ho, Er}$） | 最近邻与次近邻交换竞争或 RKKY 振荡耦合 |
 | **手性斯格明子（Skyrmion）** | 拓扑保护的二维涡旋状非共线自旋织构（如 B20 型 $\mathrm{MnSi}$、$\mathrm{Pt/Co/W}$ 超薄膜） | 空间反演破缺下的 DMI 与交换能竞争 |
 | **自旋玻璃与混磁性** | 磁矩取向无序冻结（如稀磁合金 $\mathrm{Cu\text{-}Mn}$） | 铁磁与反铁磁作用随机竞争（阻挫），表现场冷（FC）与零场冷（ZFC）曲线分叉 |
-| **超顺磁性（Superparamagnetism）** | 尺寸小于临界值（如 Fe $\sim 12.5\ \mathrm{nm}$、HCP Co $\sim 4\ \mathrm{nm}$）的单畴纳米颗粒集团 | 热涨落能 $k_BT$ 可比拟各向异性能垒 $K_uV$，导致零场剩磁与矫顽力消失、无磁滞、不同温度磁化曲线按 $H/T$ 重合 |
+| **超顺磁性（Superparamagnetism）** | 颗粒半径小于临界值（如 Fe $\sim 12.5\ \mathrm{nm}$、HCP Co $\sim 4\ \mathrm{nm}$）的单畴纳米颗粒集团 | 热涨落能 $k_BT$ 可比拟各向异性能垒 $K_uV$，导致零场剩磁与矫顽力消失、无磁滞、不同温度磁化曲线按 $H/T$ 重合 |
 
 !!! tip "超顺磁极限与高密度磁记录技术"
     硬磁盘的每个记录位（bit）本质上是一个小铁磁晶粒群。信息需稳定保存 $\sim 10$ 年要求能垒 $K_u V / (k_BT) \gtrsim 40\text{–}60$。当比特体积 $V$ 持续缩小时，热扰动会使磁矩自发翻转（**超顺磁极限**）。为突破这一瓶颈，磁存储先后采用了**垂直磁记录**（提升至 $\sim 1\ \mathrm{Tb/in^2}$）、高各向异性材料（如 $L1_0$-FePt）以及**热辅助磁记录（HAMR）**：写入瞬间用激光局部加热介质降低矫顽场，冷却后依靠高 $K_u$ 牢固锁定数据。
@@ -252,9 +252,9 @@ $$
 
 1. **磁化率发散判据**：$m = \mu_B^2\mathcal D(E_F)(H_a + wm) \implies \chi = \frac{\mu_B^2\mathcal D(E_F)}{1 - U\mathcal D(E_F)} = \frac{U\mathcal D(E_F)}{1 - U\mathcal D(E_F)}\frac{1}{w}$。当 $U\mathcal D(E_F) \to 1$ 时磁化率发散（**Stoner 增强**，如 Pd、Pt 接近 1 而呈强顺磁）；当 $U\mathcal D(E_F) \ge 1$ 时顺磁态失稳，极微弱扰动即可触发自发磁化。
 2. **能量极小推导**：从顺磁态把费米面下宽 $\Delta E$ 内的 $\delta n = \frac{1}{2}\mathcal D(E_F)\Delta E$ 个少数自旋翻转并填充到费米面上宽 $\Delta E$ 的多数自旋空态：
-   - 动能代价：被激发电子从平均能量 $E_F - \frac{1}{2}\Delta E$ 跃迁至 $E_F + \frac{1}{2}\Delta E$，每个电子净增满额能量 $\Delta E$（故无额外 $1/2$ 因子），总代价 $\Delta E_K = \delta n \cdot \Delta E = \frac{1}{2}\mathcal D(E_F)(\Delta E)^2$；
-   - 净磁化强度：$m = 2\mu_B\delta n = \mu_B\mathcal D(E_F)\Delta E$；
-   - 分子场自能降低：为避免成对相互作用重复计数，对分子场做功积分 $-\int_0^m w m'\,dm'$，出现因子 $1/2$，得 $\Delta E_m = -\frac{1}{2} w m^2 = -\frac{1}{2}U\big[\mathcal D(E_F)\Delta E\big]^2$。
+    - 动能代价：被激发电子从平均能量 $E_F - \frac{1}{2}\Delta E$ 跃迁至 $E_F + \frac{1}{2}\Delta E$，每个电子净增满额能量 $\Delta E$（故无额外 $1/2$ 因子），总代价 $\Delta E_K = \delta n \cdot \Delta E = \frac{1}{2}\mathcal D(E_F)(\Delta E)^2$；
+    - 净磁化强度：$m = 2\mu_B\delta n = \mu_B\mathcal D(E_F)\Delta E$；
+    - 分子场自能降低：为避免成对相互作用重复计数，对分子场做功积分 $-\int_0^m w m'\,dm'$，出现因子 $1/2$，得 $\Delta E_m = -\frac{1}{2} w m^2 = -\frac{1}{2}U\big[\mathcal D(E_F)\Delta E\big]^2$。
 
 总能量变化 $\Delta E_{\mathrm{tot}} = \frac{1}{2}\mathcal D(E_F)\big[1 - U\mathcal D(E_F)\big](\Delta E)^2 < 0$，立即给出==**斯托纳判据（Stoner Criterion）**==：
 
@@ -266,7 +266,7 @@ $$
 
 这解释了为何整个周期表元素中==只有窄 $3d$ 能带且费米面恰位于高态密度峰处的 **Fe、Co、Ni** 满足铁磁自发劈裂==（$4s/4p$ 带太宽、$\mathcal D(E_F)$ 太低；Cu 的 $3d$ 带已全满，$E_F$ 落在低态密度 $4s$ 带）。
 
-**刚带模型（Rigid-Band Model）**进一步假设相近元素合金（如 $\mathrm{Ni_{1-x}Cu_x, Ni_{1-x}Fe_x}$）的能带形状不变，仅随价电子数 $n_d^{\mathrm{alloy}} = (1-x)n_d^A + x n_d^B$ 移动费米面，从而简明解释了 $\mathrm{Ni_{1-x}Cu_x}$ 随 Cu 含量增加（$x \le 0.6$）每原子平均磁矩按 $\mu(x) = (0.6 - x)\,\mu_B$ 线性下降、至 $x \approx 0.6$ 刚好填满 Ni 少数自旋 $3d$ 态的 $0.6$ 个空穴而归零，以及 Slater–Pauling 曲线规律。
+**刚带模型（Rigid-Band Model）**进一步假设相近元素合金（如 $\mathrm{Ni_{1-x}Cu_x, Ni_{1-x}Fe_x}$）的能带形状不变，仅随 $(3d+4s)$ 总价电子数 $n_v^{\mathrm{alloy}} = (1-x)n_v^A + x n_v^B$（例如从纯 Ni 的 $n_v=10$ 到纯 Cu 的 $n_v=11$，每掺入一个 Cu 原子净增加 $1$ 个价电子）移动费米面，从而简明解释了 $\mathrm{Ni_{1-x}Cu_x}$ 随 Cu 含量增加（$x \le 0.6$）每原子平均磁矩按 $\mu(x) = (0.6 - x)\,\mu_B$ 线性下降、至 $x \approx 0.6$ 刚好填满 Ni 少数自旋 $3d$ 态的 $0.6$ 个空穴而归零，以及 Slater–Pauling 曲线规律。
 
 !!! exam "考点聚焦：Stoner 判据（斯托纳判据）"
     - **物理竞争机制**：当两自旋子带相对 $E_F$ 分别发生对称移动 $\Delta E$（两子带总劈裂为 $2\Delta E$）时，存在两项能量竞争——将费米面下电子激发到费米面以上导致**费米动能增加** $\Delta E_K = \frac{1}{2}\mathcal D(E_F)(\Delta E)^2 > 0$；同时同自旋电子间库仑交换作用使**分子场自能降低** $\Delta E_m = -\frac{1}{2}U[\mathcal D(E_F)\Delta E]^2 < 0$。

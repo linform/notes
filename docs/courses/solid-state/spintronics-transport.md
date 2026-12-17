@@ -94,7 +94,7 @@ $$
 
 若把 GMR 结构中的非磁金属隔离层换成厚度仅 $1\text{–}2\ \mathrm{nm}$ 的超薄绝缘势垒层（如非晶 $\mathrm{Al_2O_3}$ 或单晶 $\mathrm{MgO}$），构成**铁磁/绝缘体/铁磁磁隧道结（MTJ）**，电子通过量子隧穿跨越势垒。
 
-按费米黄金定则并假设隧穿过程自旋守恒，每个自旋通道的隧穿电导正比于两侧铁磁电极费米面处同自旋态密度之积（**Jullière 模型**，1975；以下比值中体系体积相消）：
+按费米黄金定则并假设隧穿过程自旋守恒，每个自旋通道的隧穿电导正比于两侧铁磁电极费米面处同自旋态密度之积（**Jullière 模型**，1975；以下比值中体系体积相消，且此处下标 $\uparrow/\downarrow$ 指沿各电极自身磁化 $\mathbf M_i$ 方向的局域多数/少数自旋，与文末示意图中固定的实验室坐标系自旋标记区分）：
 
 $$
 G_{\mathrm{P}} \propto \mathcal D_{1,\uparrow} \mathcal D_{2,\uparrow} + \mathcal D_{1,\downarrow} \mathcal D_{2,\downarrow}, \qquad
@@ -157,7 +157,7 @@ $$
 
 - **纯电荷流（普通金属）**：$I_\uparrow = I_\downarrow \implies I_e \ne 0,\; I_s = 0$；
 - **自旋极化电流（铁磁金属）**：$I_\uparrow \ne I_\downarrow$ 且同向 $\implies I_e \ne 0,\; I_s \ne 0$；
-- **纯自旋流（Pure Spin Current）**：相反自旋电子沿相反方向等量运动（$I_\uparrow = -I_\downarrow$）$\implies \boxed{I_e = 0,\; I_s \ne 0}$。纯自旋流只传输自旋角动量而不伴随净电荷搬运，因而理论上**不产生焦耳热耗散**，是后摩尔时代低功耗自旋器件的重要载体。
+- **纯自旋流（Pure Spin Current）**：相反自旋电子沿相反方向等量运动（$I_\uparrow = -I_\downarrow$）$\implies \boxed{I_e = 0,\; I_s \ne 0}$。纯自旋流只传输自旋角动量而不伴随净电荷搬运，因而理论上**不产生净电荷流导致的欧姆焦耳热耗散**（扩散型纯自旋流在自旋扩散长度尺度上仍存在自旋弛豫耗散），是后摩尔时代低功耗自旋器件的重要载体。
 
 ## 6.9 自旋霍尔效应与逆自旋霍尔效应
 
@@ -172,7 +172,7 @@ $$
 \mathbf j_c = \theta_{\mathrm{SH}}\,\frac{2e}{\hbar}\,(\mathbf j_s \times \hat{\boldsymbol\sigma})},
 $$
 
-其中 $\hat{\boldsymbol\sigma}$ 为自旋极化方向单位矢量，无量纲系数 $\theta_{\mathrm{SH}} = \sigma_{\mathrm{SH}}/\sigma$ 称为**自旋霍尔角**，度量电荷流与自旋流之间的转换效率（对重金属 Pt、$\beta$-Ta、$\beta$-W，$|\theta_{\mathrm{SH}}|$ 可达 $0.05\text{–}0.4$）。从微观图像看，为何 DSHE 与 ISHE 二者采用同一形式 $\times\hat{\boldsymbol\sigma}$？在纯自旋流 $\mathbf j_s$ 中，$\uparrow$ 与 $\downarrow$ 电子既沿**相反方向**运动，又因 SOC 承受**相反手性**的横向偏转，负负得正之下两种自旋电子反而共同偏往**同一侧**样品边缘，从而净电荷在横向积累形成可测电压！上式按**角动量流密度**单位（$\mathrm{J\cdot m^{-2}}$）书写 $\mathbf j_s$，故出现转换因子 $\frac{\hbar}{2e}$；若改用“等效电荷流密度”单位（$\mathrm{A\cdot m^{-2}}$）定义 $\mathbf j_s$，则可省去 $\frac{\hbar}{2e}$ 因子（如课件 S18 第 46、68 页写法；叉乘次序与 $\theta_{\mathrm{SH}}$ 正负号约定相互配套，实验上常取 Pt 的 $\theta_{\mathrm{SH}}>0$ 为正基准）。
+其中 $\hat{\boldsymbol\sigma}$ 为自旋极化方向单位矢量，无量纲系数 $\theta_{\mathrm{SH}} = \frac{2e}{\hbar}\frac{\sigma_{\mathrm{SH}}}{\sigma}$（若 $\sigma_{\mathrm{SH}}$ 取等效电导率单位则简记为 $\sigma_{\mathrm{SH}}/\sigma$）称为**自旋霍尔角**，度量电荷流与自旋流之间的转换效率（对重金属 Pt、$\beta$-Ta、$\beta$-W，$|\theta_{\mathrm{SH}}|$ 可达 $0.05\text{–}0.4$）。从微观图像看，为何 DSHE 与 ISHE 二者采用同一形式 $\times\hat{\boldsymbol\sigma}$？在纯自旋流 $\mathbf j_s$ 中，$\uparrow$ 与 $\downarrow$ 电子既沿**相反方向**运动，又因 SOC 承受**相反手性**的横向偏转，负负得正之下两种自旋电子反而共同偏往**同一侧**样品边缘，从而净电荷在横向积累形成可测电压！上式按**角动量流密度**单位（$\mathrm{J\cdot m^{-2}}$）书写 $\mathbf j_s$，故出现转换因子 $\frac{\hbar}{2e}$；若改用“等效电荷流密度”单位（$\mathrm{A\cdot m^{-2}}$）定义 $\mathbf j_s$，则可省去 $\frac{\hbar}{2e}$ 因子（如课件 S18 第 46、68 页写法；叉乘次序与 $\theta_{\mathrm{SH}}$ 正负号约定相互配套，实验上常取 Pt 的 $\theta_{\mathrm{SH}}>0$ 为正基准）。
 
 ### 微观物理机制（与反常霍尔效应同源）与自旋霍尔磁阻（SMR）
 
@@ -222,7 +222,7 @@ $$
 \boxed{\frac{d\mathbf M}{dt} = -\gamma\mu_0\mathbf M\times\mathbf H_{\mathrm{eff}} + \frac{\alpha}{M}\left(\mathbf M\times\frac{d\mathbf M}{dt}\right)},
 $$
 
-其中 $\gamma$ 为旋磁比，$\alpha$ 为无量纲 Gilbert 阻尼系数（与 7.9 节 FMR 阻尼参数 $G$ 对应：高斯 CGS 制下 $\alpha = G/(\gamma M_s)$，标准 SI 制下对应 $\alpha = G/(\gamma\mu_0 M_s)$；上式第一项描述磁矩绕有效场 $\mathbf H_{\mathrm{eff}}$ 的保守拉莫尔进动，第二项描述使其驰豫回 $\mathbf H_{\mathrm{eff}}$ 方向的阻尼力矩，采用**【标准 SI 制】**，高斯 CGS 制等价写法见 7.9 节）。进动的铁磁磁矩跨过 FM/NM 界面垂直向上泵出纯自旋流（Tserkovnyak et al. 2002；Saitoh et al. 2006；注意此处 $\mathbf J_s$ 矢量的方向表示注入自旋的**极化方向**，而空间传输方向垂直于界面，与 6.9 节沿空间流向定义的 $\mathbf j_s$ 区分）：
+其中 $\gamma$ 为旋磁比，$\alpha$ 为无量纲 Gilbert 阻尼系数（与 7.9 节 FMR 阻尼参数 $G$ 对应：高斯 CGS 制下 $\alpha = G/(\gamma M_s)$，标准 SI 制下对应 $\alpha = G/(\gamma\mu_0 M_s)$；上式第一项描述磁矩绕有效场 $\mathbf H_{\mathrm{eff}}$ 的保守拉莫尔进动，第二项描述使其弛豫回 $\mathbf H_{\mathrm{eff}}$ 方向的阻尼力矩，采用**【标准 SI 制】**，高斯 CGS 制等价写法见 7.9 节）。进动的铁磁磁矩跨过 FM/NM 界面垂直向上泵出纯自旋流（Tserkovnyak et al. 2002；Saitoh et al. 2006；注意此处 $\mathbf J_s$ 矢量的方向表示注入自旋的**极化方向**，而空间传输方向垂直于界面，与 6.9 节沿空间流向定义的 $\mathbf j_s$ 区分）：
 
 $$
 \boxed{\mathbf J_s = \frac{\hbar g_r^{\uparrow\downarrow}}{4\pi M^2}\left(\mathbf M\times\frac{\partial\mathbf M}{\partial t}\right)},

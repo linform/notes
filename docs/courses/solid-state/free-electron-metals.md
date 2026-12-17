@@ -142,7 +142,7 @@ u(T) = u_0\left[1 + \frac{5\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right],\qquad
 c_{V,e} = \frac{\pi^2}{2}nk_B\frac{T}{T_F}.
 $$
 
-物理上只需做量纲估算即可理解这一线性热容：费米面附近仅约 $\sim T/T_F$ 比例的电子被热激发，每个电子平均获得 $\sim k_BT$ 的热能，故 $\Delta u \sim n\frac{T}{T_F}\cdot k_BT \implies c_{V,e} \sim nk_B\frac{T}{T_F}$。室温下 $T/T_F \sim 10^{-2}$，电子热容仅约经典值的百分之一量级，圆满解决了经典比热难题；极低温时晶格热容 $c_{V,\mathrm{ph}} \propto T^3$ 衰减更快，电子线性热容 $\gamma T$ 成为主导（实验上以 $C_V/T$ 对 $T^2$ 作图提取截距 $\gamma$ 与斜率 $A$）。
+物理上只需做量纲估算即可理解这一线性热容：费米面附近仅约 $\sim T/T_F$ 比例的电子被热激发，每个电子平均获得 $\sim k_BT$ 的热能，故 $\Delta u \sim n\frac{T}{T_F}\cdot k_BT \implies c_{V,e} \sim nk_B\frac{T}{T_F}$。室温下 $T/T_F \sim 10^{-2}$，电子热容仅约经典值的百分之一量级，圆满解决了经典比热难题；极低温时晶格热容 $c_{V,\mathrm{ph}} \propto T^3$ 衰减更快，电子线性热容 $\gamma T$ 成为主导（实验常以摩尔热容 $C_V/T=\gamma+AT^2$ 作图提取截距 $\gamma$ 与斜率 $A$，对应每摩尔态密度 $D_{\mathrm{mol}}(E_F)=V_m\mathcal D(E_F)$）。
 
 ![金属 Sommerfeld 展开核函数与低温热容线性诊断](../../assets/solid-state/sommerfeld-heat-capacity.png)
 

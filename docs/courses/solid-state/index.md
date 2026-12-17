@@ -66,7 +66,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[3.1 单原子链](phonons.md#31){ .notes-pill--calc } [3.3 双原子链](phonons.md#33){ .notes-pill--calc } [3.4 简正坐标](phonons.md#34){ .notes-pill--exam } [3.5 声子量子化](phonons.md#35){ .notes-pill--calc } [3.6 非简谐效应](phonons.md#36){ .notes-pill--exam } [3.7 实验测量](phonons.md#37){ .notes-pill--exam } [3.9 爱因斯坦模型](phonons.md#39){ .notes-pill--calc } [3.10 德拜态密度](phonons.md#310){ .notes-pill--calc } [3.11 德拜热容](phonons.md#311){ .notes-pill--calc }
+[3.1 单原子链](phonons.md#31){ .notes-pill--calc } [3.2 波矢与速度](phonons.md#32){ .notes-pill--calc } [3.3 双原子链](phonons.md#33){ .notes-pill--calc } [3.4 简正坐标](phonons.md#34){ .notes-pill--exam } [3.5 声子量子化](phonons.md#35){ .notes-pill--calc } [3.6 非简谐效应](phonons.md#36){ .notes-pill--exam } [3.7 实验测量](phonons.md#37){ .notes-pill--exam } [3.8 杜隆—珀蒂定律](phonons.md#38){ .notes-pill--exam } [3.9 爱因斯坦模型](phonons.md#39){ .notes-pill--calc } [3.10 德拜态密度](phonons.md#310){ .notes-pill--calc } [3.11 德拜热容](phonons.md#311){ .notes-pill--calc } [3.12 热容模型比较](phonons.md#312){ .notes-pill--exam }
 
 </div>
 
@@ -258,7 +258,7 @@ tags:
 
 以中国科学院大学「固体物理（2班）」课件为主线，按概念、物理图像、推导和应用整理。授课教师：王峙（第 1–4 章）、魏大海（第 5–7 章）。本文覆盖全部 25 份教学课件（共 1,208 页）与官方作业参考答案（28 页），更新日期：2026-12-17。
 
-**范围**：第一章晶体结构、第二章晶体结合、第三章晶格振动、第四章能带理论（一）至（六）、第五章金属电子论、第六章固体中的电子输运（含玻尔兹曼方程、磁阻与自旋输运），以及第七章固体中的磁性（含基本磁学量、原子磁矩、顺抗磁性、铁磁/反铁磁/亚铁磁、交换相互作用、Stoner 能带磁性、磁各向异性、磁畴与技术磁化）。
+**范围**：第一章晶体结构、第二章晶体结合、第三章晶格振动、第四章能带理论（一）至（五）（对应课件（1）至（6））、第五章金属电子论、第六章固体中的电子输运（含玻尔兹曼方程、磁阻与自旋输运），以及第七章固体中的磁性（含基本磁学量、原子磁矩、顺抗磁性、铁磁/反铁磁/亚铁磁、交换相互作用、Stoner 能带磁性、磁各向异性、磁畴与技术磁化）。
 
 <span id="course-sources"></span>
 
@@ -305,7 +305,7 @@ tags:
 
 | 学习目标 | 建议顺序 | 学完应能完成的任务 |
 | --- | --- | --- |
-| 掌握晶体与晶格动力学 | 1.1–3.11 → 例 1–6 | 写原胞与倒格子、算结构因子与结合能平衡、推导声子色散与德拜热容 |
+| 掌握晶体与晶格动力学 | 1.1–3.12 → 例 1–6 | 写原胞与倒格子、算结构因子与结合能平衡、推导声子色散与德拜热容 |
 | 理解能带与第一性原理 | 4.1–4.26 → 例 7–10 | 写中心方程求简并开隙、数态求电子热容与有效质量、建立 TB 与 KS-DFT 主线 |
 | 贯通金属电子与玻尔兹曼输运 | 5.1–6.5 → 例 11–14 | 区分 Drude 与 Sommerfeld 差异、推导热电子发射、电声散射 $T^5$ 律与费米面电导率张量 |
 | 掌握自旋电子输运前沿 | 6.6–6.10 → 例 15–17 | 用双电流与 Jullière 模型算 GMR/TMR、区分六类霍尔效应与 SHE/ISHE 探测方案 |
@@ -348,7 +348,7 @@ tags:
 | $\mathbf B,\mathbf H,\mathbf M,\mathbf J\,(I)$ | 磁感应强度、磁场强度、磁化强度、磁极化强度（SI：$\mathbf B=\mu_0(\mathbf H+\mathbf M)=\mu_0\mathbf H+\mathbf J$；高斯 CGS：$\mathbf B=\mathbf H+4\pi\mathbf M$；第 7 章各节按课件原单位制显式标注；注意 7.8 节 $I=2U$ 表斯托纳参数、电输运中 $I$ 表电流） |
 | $\mu_B,M_B,g_J,L(\alpha),B_J(\alpha)$ | 玻尔磁子（标准索末菲 SI $\mu_B=\frac{e\hbar}{2m_e}$，高斯 CGS $\frac{e\hbar}{2m_e c}$，肯奈利 SI $M_B=\mu_0\mu_B$）、朗德因子、朗之万函数、布里渊函数 |
 | $T_C,T_N,w,J_{ij}$ | 居里温度、奈尔温度、Weiss 分子场系数、Heisenberg 交换积分（课件有时记 $A$） |
-| $K_1,K_u,A,\delta,\gamma,H_c$ | 磁各向异性常数、交换劲度常数（第 5.2 节 $A$ 亦表低温声子热容 $T^3$ 系数）、畴壁宽度、单位面积畴壁能（第 4–5 章 $\gamma$ 亦表电子热容系数，6.10/7.9 节亦表旋磁比，按上下文区分）、矫顽力 |
+| $K_1,K_u,A,\delta,\gamma,H_c$ | 磁各向异性常数、交换劲度常数（第 2.4 节 $A$ 亦表离子库仑常数，第 3.11/5.2 节亦表低温声子热容 $T^3$ 系数）、畴壁宽度、单位面积畴壁能（第 3.11/4–5 章 $\gamma$ 亦表电子热容系数，6.10/7.9 节亦表旋磁比，按上下文区分）、矫顽力 |
 | $\theta_{\mathrm{SH}},L_{sf},\mathbf D_{ij}$ | 自旋霍尔角、自旋扩散长度、DMI 矢量 |
 
 <!-- /course:body -->

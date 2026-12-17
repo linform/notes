@@ -56,7 +56,7 @@ $$
 | 磁极化强度 | $\mathbf J$（旧书偶记 $\mathbf I$） | 单位体积磁偶极矩 $\mathbf J = \mu_0\mathbf M$ | $\mathrm{T}\;(\mathrm{Wb\cdot m^{-2}})$ |
 | 比磁化强度 | $\sigma$ | 单位质量磁矩 $\sigma = M/\rho_m$（$\rho_m$ 为质量密度） | $\mathrm{A\cdot m^2\cdot kg^{-1}}$ |
 | 体积磁化率 | $\chi$ | $\mathbf M = \chi\mathbf H$（线性介质，一般为张量），相对磁导率 $\mu_r = 1+\chi$ | 无量纲 |
-| 质量磁化率 | $\chi_m$ | $\chi_m = \chi/\rho_m$；由梯度场磁能 $U = -\frac{1}{2\mu_0}\chi_m m B^2$ 求导得受力 $F_z = -\frac{\partial U}{\partial z} = \frac{1}{\mu_0}\chi_m m B_x\frac{\partial B_x}{\partial z}$ | $\mathrm{m^3\cdot kg^{-1}}$ |
+| 质量磁化率 | $\chi_m$ | $\chi_m = \chi/\rho_m$；由梯度场磁能 $U = -\frac{1}{2\mu_0}\chi_m m B^2$ 求导得受力（磁场沿 $x$ 方向且沿 $z$ 有梯度时）$F_z = -\frac{\partial U}{\partial z} = \frac{1}{\mu_0}\chi_m m B_x\frac{\partial B_x}{\partial z}$ | $\mathrm{m^3\cdot kg^{-1}}$ |
 | 摩尔（克分子）磁化率 | $\chi_{\mathrm{mol}}$ | $\chi_{\mathrm{mol}} = M_{\mathrm{mol}}\chi_m = V_m\chi$（$V_m$ 为摩尔体积） | $\mathrm{m^3\cdot mol^{-1}}$ |
 
 ### SI 制与高斯 CGS（emu）单位换算速查
@@ -80,7 +80,7 @@ $$
 | 体积磁化率 | $\chi$ | 无量纲 | 无量纲（常写 $\mathrm{emu/(cm^3\cdot Oe)}$） | $\chi_{\mathrm{SI}} = 4\pi\,\chi_{\mathrm{CGS}}$ |
 | 质量磁化率 | $\chi_m$ | $\mathrm{m^3\cdot kg^{-1}}$ | $\mathrm{emu/(g\cdot Oe)}$ | $\chi_{m,\mathrm{SI}} = 4\pi\times 10^{-3}\,\chi_{m,\mathrm{CGS}}$ |
 | 摩尔磁化率 | $\chi_{\mathrm{mol}}$ | $\mathrm{m^3\cdot mol^{-1}}$ | $\mathrm{emu/(mol\cdot Oe)}$ | $\chi_{\mathrm{mol,SI}} = 4\pi\times 10^{-6}\,\chi_{\mathrm{mol,CGS}}$ |
-| 能量密度 | $E/V$ | $\mathrm{J\cdot m^{-3}}$ | $\mathrm{erg\cdot cm^{-3}}$ | $1\ \mathrm{J\cdot m^{-3}} = 10\ \mathrm{erg\cdot cm^{-3}}$ |
+| 能量密度 | $E/V$ | $\mathrm{J\cdot m^{-3}}$ | $\mathrm{erg\cdot cm^{-3}}$ | $1\ \mathrm{erg\cdot cm^{-3}} = 0.1\ \mathrm{J\cdot m^{-3}}$ |
 | 相对磁导率 | $\mu_r$ | 无量纲 | 无量纲 | $\mu_{r,\mathrm{SI}} = \mu_{\mathrm{CGS}}$ |
 
 其中 $\chi_{\mathrm{SI}} = 4\pi\,\chi_{\mathrm{CGS}}$ 可由 $M,H$ 换算直接验证：因 $1\ \mathrm{emu/cm^3} = 10^3\ \mathrm{A/m}$ 而 $1\ \mathrm{Oe} = \frac{10^3}{4\pi}\ \mathrm{A/m}$，故
@@ -100,7 +100,7 @@ $$
 
 ### 轨道磁矩、自旋磁矩与角动量耦合
 
-经典环流磁矩 $\mu = IA = (-e/T)(\pi r^2) = -\frac{e}{2m_e}L$（利用 $L = 2\pi m_e r^2/T$），由此给出==单电子轨道旋磁比 $\boldsymbol\mu_l = -\frac{e}{2m_e}\mathbf L = -g_l \mu_B \mathbf l$（$g_l = 1$）；而电子自旋具有反常旋磁比 $g_s \approx 2$==（Dirac 相对论方程给出精确值 2，QED 修正至 $2.0023$）：
+经典环流磁矩 $\mu = IA = (-e/T)(\pi r^2) = -\frac{e}{2m_e}L$（利用 $L = 2\pi m_e r^2/T$），由此给出==单电子轨道磁矩 $\boldsymbol\mu_l = -\frac{e}{2m_e}\mathbf l = -g_l \mu_B \frac{\mathbf l}{\hbar}$（轨道 $g$ 因子 $g_l = 1$）；而电子自旋具有反常自旋 $g$ 因子 $g_s \approx 2$==（Dirac 相对论方程给出精确值 2，QED 修正至 $2.0023$）：
 
 $$
 \boldsymbol\mu_L = -\mu_B \frac{\mathbf L}{\hbar},\qquad
@@ -120,9 +120,9 @@ $$
 1. ==**最大自旋法则**：在泡利不相容原理允许范围内，使总自旋量子数 $S$ 取**最大值**==（电子尽量分占不同轨道且自旋平行，电子云空间反对称、互距最远，降低库仑排斥能）。
 2. ==**最大轨道角动量法则**：在满足法则 1 的前提下，使总轨道角动量量子数 $L$ 取**最大值**==（电子同向绕核运动，减少迎面相遇概率，进一步降低库仑排斥）。
 3. **总角动量耦合方向法则**（源于自旋轨道耦合 $\hat H_{\mathrm{so}} = \lambda\,\mathbf L\cdot\mathbf S$）：
-   - 壳层电子数**不超过半满**时，单电子耦合常数 $\xi > 0$ 使 $\lambda > 0$，要求 $\mathbf L$ 与 $\mathbf S$ 反平行以降低能量，故 ==$J = |L - S|$==（如 $\mathrm{Nd^{3+}}\;4f^3$：$S=3/2, L=6 \implies J = 9/2$）；
-   - 壳层电子数**超过半满**时，按正空穴等效导致有效 $\lambda < 0$，倾向平行耦合，故 ==$J = L + S$==（如 $\mathrm{Fe^{2+}}\;3d^6$：$S=2, L=2 \implies J = 4$）；
-   - 恰好半满时 $L = 0$，故 $J = S$。
+    - 壳层电子数**不超过半满**时，单电子耦合常数 $\xi > 0$ 使 $\lambda > 0$，要求 $\mathbf L$ 与 $\mathbf S$ 反平行以降低能量，故 ==$J = |L - S|$==（如 $\mathrm{Nd^{3+}}\;4f^3$：$S=3/2, L=6 \implies J = 9/2$）；
+    - 壳层电子数**超过半满**时，按正空穴等效导致有效 $\lambda < 0$，倾向平行耦合，故 ==$J = L + S$==（如 $\mathrm{Fe^{2+}}\;3d^6$：$S=2, L=2 \implies J = 4$）；
+    - 恰好半满时 $L = 0$，故 $J = S$。
 
 ### 朗德 g 因子（Landé g-factor）推导
 
@@ -158,7 +158,7 @@ $$
 
 ![原子磁矩 L–S 耦合朗德因子、3d 轨道淬灭与朗道能级管凝聚](../../assets/solid-state/ls-coupling-landau.png)
 
-*图：朗德因子几何投影与 $3d$ 实驻波轨道角动量淬灭机理（左，7.2 节），以及外磁场下三维传导电子凝聚为一维朗道能级管的态密度重组图像（右，7.4 节）。*
+*图：朗德因子几何投影与 $3d$ 实驻波轨道角动量淬灭机理（左、中，7.2 节），以及外磁场下三维传导电子在垂直平面凝聚为同心朗道圆环（朗道能级管截面，右，7.4 节）。*
 
 !!! exam "考点聚焦：原子/离子磁矩、角动量与朗德 g 因子"
     - **三步算磁矩**：① 写未满支壳层电子排布 $\to$ ② 由**洪德三法则**定基态 $(S, L, J)$（最大 $S$ $\to$ 最大 $L$ $\to$ 不超半满取 $J=|L-S|$、超半满取 $J=L+S$、半满 $L=0\Rightarrow J=S$）$\to$ ③ 当 $J>0$ 时，代入**朗德 $g$ 因子** $g_J = 1 + \frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$，得有效磁矩 $\mu_{\mathrm{eff}} = g_J\sqrt{J(J+1)}\,\mu_B$。
@@ -194,44 +194,44 @@ $$
 
 ### 局域磁矩顺磁性：朗之万经典理论与布里渊量子理论
 
-> 单位约定：**【肯奈利（Kennelly）SI / 高斯 CGS 同构记法】**（对齐 S21 第 27–31 页：记磁极化强度 $I = \mu_0 M$、玻尔磁子 $M_B = \mu_0\mu_B = 1.1654\times 10^{-29}\ \mathrm{Wb\cdot m}$、原子磁矩 $M$，公式不显含 $\mu_0$；在高斯 CGS 制下令 $\mu_0=1$ 并将 $I\to M_{\mathrm{CGS}},\, M_B\to\mu_B^{\mathrm{CGS}}$，公式形式完全一致）。
+> 单位约定：**【肯奈利（Kennelly）SI / 高斯 CGS 同构记法】**（对齐 S21 第 27–31 页：记磁极化强度 $I = \mu_0 M_{\mathrm{SI}}$、玻尔磁子 $M_B = \mu_0\mu_B = 1.1654\times 10^{-29}\ \mathrm{Wb\cdot m}$，并以 $M$ 记单个原子的磁偶极矩，避免与宏观磁化强度 $M_{\mathrm{SI}}$ 混淆，公式不显含 $\mu_0$；在高斯 CGS 制下令 $\mu_0=1$ 并将 $I\to M_{\mathrm{CGS}},\, M_B\to\mu_B^{\mathrm{CGS}}$，公式形式完全一致）。
 
 设单位体积有 $N$ 个彼此无相互作用的永久磁矩。
 
 1. **经典朗之万理论（取向连续）**：单磁矩大小为 $M$，与外场夹角 $\theta$ 处势能 $U = -M H\cos\theta$。令无量纲参数 $\alpha = \frac{M H}{k_BT}$，单磁矩配分函数 $Z = \int_0^\pi e^{\alpha\cos\theta}\sin\theta\,d\theta = \frac{2\sinh\alpha}{\alpha}$，利用 $\langle\cos\theta\rangle = \frac{d\ln Z}{d\alpha}$ 得：
 
-$$
-I = N M\langle\cos\theta\rangle = N M\frac{d\ln Z}{d\alpha} = N M\,L(\alpha),
-$$
+    $$
+    I = N M\langle\cos\theta\rangle = N M\frac{d\ln Z}{d\alpha} = N M\,L(\alpha),
+    $$
 
-其中**朗之万函数** $L(\alpha) = \coth\alpha - \frac{1}{\alpha}$。在常规实验条件下（如 $T=300\ \mathrm{K}, H=1\ \mathrm{MA/m}$），$\alpha \approx 0.003 \ll 1$，展开 $L(\alpha) = \frac{\alpha}{3} - \frac{\alpha^3}{45} + \cdots$，立即导出==**居里定律（Curie's Law）**==：
+    其中**朗之万函数** $L(\alpha) = \coth\alpha - \frac{1}{\alpha}$。在常规实验条件下（如 $T=300\ \mathrm{K}, H=1\ \mathrm{MA/m}$），$\alpha \approx 0.003 \ll 1$，展开 $L(\alpha) = \frac{\alpha}{3} - \frac{\alpha^3}{45} + \cdots$，立即导出==**居里定律（Curie's Law）**==：
 
-$$
-\boxed{\chi = \frac{I}{H} = \frac{N M^2}{3k_BT} = \frac{C}{T}}.
-$$
+    $$
+    \boxed{\chi = \frac{I}{H} = \frac{N M^2}{3k_BT} = \frac{C}{T}}.
+    $$
 
 2. **量子布里渊理论（角动量空间量子化）**：总角动量沿外场投影仅允许取 $2J+1$ 个分立值 $J_z = J, J-1, \dots, -J$，势能 $U(J_z) = -g_J M_B J_z H$。定义 $\alpha = \frac{g_J J M_B H}{k_BT}$，将积分换为等比求和得量子配分函数
 
-$$
-Z_J = \sum_{J_z=-J}^{J} e^{\alpha J_z/J} = \frac{\sinh\!\left(\frac{2J+1}{2J}\alpha\right)}{\sinh\!\left(\frac{\alpha}{2J}\right)},
-$$
+    $$
+    Z_J = \sum_{J_z=-J}^{J} e^{\alpha J_z/J} = \frac{\sinh\!\left(\frac{2J+1}{2J}\alpha\right)}{\sinh\!\left(\frac{\alpha}{2J}\right)},
+    $$
 
-对 $\ln Z_J$ 关于 $\alpha$ 求导即导出 $\langle J_z/J\rangle = \frac{d\ln Z_J}{d\alpha} = B_J(\alpha)$，即**布里渊函数（Brillouin function）**：
+    对 $\ln Z_J$ 关于 $\alpha$ 求导即导出 $\langle J_z/J\rangle = \frac{d\ln Z_J}{d\alpha} = B_J(\alpha)$，即**布里渊函数（Brillouin function）**：
 
-$$
-I = N g_J J M_B\,B_J(\alpha),\qquad
-\boxed{B_J(\alpha) = \frac{2J+1}{2J}\coth\!\left(\frac{2J+1}{2J}\alpha\right) - \frac{1}{2J}\coth\!\left(\frac{\alpha}{2J}\right)}.
-$$
+    $$
+    I = N g_J J M_B\,B_J(\alpha),\qquad
+    \boxed{B_J(\alpha) = \frac{2J+1}{2J}\coth\!\left(\frac{2J+1}{2J}\alpha\right) - \frac{1}{2J}\coth\!\left(\frac{\alpha}{2J}\right)}.
+    $$
 
-- **极限验证**：当 $J \to \infty$ 时，分立取向趋于连续，$B_\infty(\alpha) = L(\alpha)$；当 $J = 1/2$ 时，$B_{1/2}(\alpha) = \tanh\alpha$。
-- **高温弱场展开**（$\alpha \ll 1$）：利用 $\coth u \approx \frac{1}{u} + \frac{u}{3}$ 展开得 $B_J(\alpha) \approx \frac{(2J+1)^2-1}{12J^2}\alpha = \frac{J+1}{3J}\alpha$，给出量子居里定律：
+    - **极限验证**：当 $J \to \infty$ 时，分立取向趋于连续，$B_\infty(\alpha) = L(\alpha)$；当 $J = 1/2$ 时，$B_{1/2}(\alpha) = \tanh\alpha$。
+    - **高温弱场展开**（$\alpha \ll 1$）：利用 $\coth u \approx \frac{1}{u} + \frac{u}{3}$ 展开得 $B_J(\alpha) \approx \frac{(2J+1)^2-1}{12J^2}\alpha = \frac{J+1}{3J}\alpha$，给出量子居里定律：
 
-$$
-\boxed{\chi = \frac{N g_J^2 J(J+1) M_B^2}{3k_BT} = \frac{N M_{\mathrm{eff}}^2}{3k_BT} = \frac{C}{T}},\qquad M_{\mathrm{eff}} = g_J\sqrt{J(J+1)}\,M_B.
-$$
+        $$
+        \boxed{\chi = \frac{N g_J^2 J(J+1) M_B^2}{3k_BT} = \frac{N M_{\mathrm{eff}}^2}{3k_BT} = \frac{C}{T}},\qquad M_{\mathrm{eff}} = g_J\sqrt{J(J+1)}\,M_B.
+        $$
 
-- **单位制换算提醒**：按肯奈利 SI 约定，$I/H = \mu_0 M_{\mathrm{SI}}/H$ 的量纲为 $\mathrm{H\cdot m^{-1}}$；换回标准 SI 无量纲体积磁化率时，除以 $\mu_0$ 并代入 $M_B = \mu_0\mu_B$，立得 $\chi_{\mathrm{SI}} = \frac{N\mu_0 g_J^2 J(J+1)\mu_B^2}{3k_BT}$（$\alpha = \frac{\mu_0 g_J J\mu_B H}{k_BT}$）。
-- **低温强场饱和**（$\alpha \gg 1$，如液氦温区与强磁场）：$B_J(\alpha) \to 1$，$I \to N g_J J M_B$，钾铬矾（$J=3/2$）、铁铵矾（$J=5/2$）、硫酸钆（$J=7/2$）的实验数据以 $H/T$ 为横坐标与对应 $B_J(\alpha)$ 曲线高度吻合。
+    - **单位制换算提醒**：按肯奈利 SI 约定，$I/H = \mu_0 M_{\mathrm{SI}}/H$ 的量纲为 $\mathrm{H\cdot m^{-1}}$；换回标准 SI 无量纲体积磁化率时，除以 $\mu_0$ 并代入 $M_B = \mu_0\mu_B$，立得 $\chi_{\mathrm{SI}} = \frac{N\mu_0 g_J^2 J(J+1)\mu_B^2}{3k_BT}$（$\alpha = \frac{\mu_0 g_J J\mu_B H}{k_BT}$）。
+    - **低温强场饱和**（$\alpha \gg 1$，如液氦温区与强磁场）：$B_J(\alpha) \to 1$，$I \to N g_J J M_B$，钾铬矾（$J=3/2$）、铁铵矾（$J=5/2$）、硫酸钆（$J=7/2$）的实验数据以 $H/T$ 为横坐标与对应 $B_J(\alpha)$ 曲线高度吻合。
 
 ## 7.4 传导电子磁性：泡利顺磁与朗道抗磁
 
@@ -256,7 +256,7 @@ $$
 \boxed{\chi_P = \frac{M}{H} = \mu_0\mu_B^2\mathcal D(E_F) = \frac{3 n \mu_0\mu_B^2}{2 E_F}}.
 $$
 
-与 $S=1/2,\,g=2$ 孤立电子气的经典居里磁化率 $\chi_{\mathrm{Curie}} = \frac{n\mu_0 g^2 S(S+1)\mu_B^2}{3k_BT} = \frac{n\mu_0\mu_B^2}{k_BT}$ 相比，泡利顺磁率被压缩了 $\frac{3}{2}\frac{T}{T_F} \sim 10^{-2}$ 倍且几乎不随温度变化（根源与电子热容相同：==仅费米面附近电子可翻转自旋，深层电子被泡利不相容原理锁死==）。
+与 $S=1/2,\,g=2$ 孤立电子气的非简并（玻尔兹曼统计）居里磁化率 $\chi_{\mathrm{Curie}} = \frac{n\mu_0 g^2 S(S+1)\mu_B^2}{3k_BT} = \frac{n\mu_0\mu_B^2}{k_BT}$ 相比，泡利顺磁率被压缩了 $\frac{3}{2}\frac{T}{T_F} \sim 10^{-2}$ 倍且几乎不随温度变化（根源与电子热容相同：==仅费米面附近电子可翻转自旋，深层电子被泡利不相容原理锁死==）。
 
 ### 朗道轨道抗磁性（Landau Diamagnetism）
 

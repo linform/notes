@@ -174,7 +174,7 @@ $$
 
 ![Bloch 波函数调制图像与能带三种布里渊区图示](../../assets/solid-state/bloch-zone-folding.png)
 
-左图展示 Bloch 波函数 $\psi_{n\mathbf k}(x)=e^{ikx}u_{n\mathbf k}(x)$ 的平面波包络与晶格周期调制结构；右图对比空晶格抛物线折叠后的扩展区、简约区与重复区三种等价表示。
+左图展示 Bloch 波函数 $\psi_{n\mathbf k}(x)=e^{ikx}u_{n\mathbf k}(x)$ 的平面波包络与晶格周期调制结构；右图对比空晶格抛物线折叠并引入弱周期势开隙后的扩展区、简约区与重复区三种等价表示。
 
 ==**折叠本身不会开带隙。**== 只有引入能够耦合交叉态的周期势分量后，才可能出现反交叉。三维高对称路径上的一条曲线只取样整个布里渊区的很小部分，不能仅凭路径上看见间隔就断言存在全局禁带。
 
@@ -237,11 +237,11 @@ $$
 
 这正是第一章 1.10 节中的 **Bragg / Laue 衍射条件**：令入射波矢 $\mathbf k'=\mathbf k+\mathbf G_1$、散射倒格矢 $\mathbf G=\mathbf G_2-\mathbf G_1$，上式即化为 $|\mathbf k'|^2=|\mathbf k'+\mathbf G|^2\iff 2\mathbf k'\cdot\mathbf G+G^2=0$，说明==能量简并面与布里渊区边界的 Bragg 反射面完全重合==。一维给出 $k=-(G_1+G_2)/2$，再筛选第一布里渊区内的解：$G_1=0,G_2=-g$ 对应布里渊区边界 $k=g/2=\pi/a$（恰好满足一维 Bragg 条件 $\lambda=2\pi/|k|=2a$）；$G_1=g,G_2=-g$ 对应 $k=0$ 的**高能分支**交叉，并不是说最低自由电子分支在 $\Gamma$ 点必然简并。
 
-在一维区边界 $k=g/2=\pi/a$ 处，$\varepsilon_1^{(0)}=\varepsilon_2^{(0)}=\varepsilon_0=\frac{\hbar^2(\pi/a)^2}{2m_e}$；对实势分量 $V_g$ 直接对角化 $H_2=\begin{pmatrix}\varepsilon_0&V_g\\V_g&\varepsilon_0\end{pmatrix}$，得本征矢 $\frac1{\sqrt 2}(1,\pm 1)^T$，对应两个正交驻波：
+在一维区边界 $k=g/2=\pi/a$ 处，$\varepsilon_1^{(0)}=\varepsilon_2^{(0)}=\varepsilon_0=\frac{\hbar^2(\pi/a)^2}{2m_e}$；对实势分量 $V_g$ 直接对角化 $H_2=\begin{pmatrix}\varepsilon_0&V_g\\V_g&\varepsilon_0\end{pmatrix}$，得本征矢 $\frac1{\sqrt 2}(1,\pm 1)^T$，对应在长度为 $L=N_ca$ 的一维链上归一化的两个正交驻波：
 
 $$
-\psi_+(x)=\sqrt{\frac2{\mathcal V}}\cos\left(\frac{\pi x}{a}\right),\qquad
-\psi_-(x)=\sqrt{\frac2{\mathcal V}}\sin\left(\frac{\pi x}{a}\right).
+\psi_+(x)=\sqrt{\frac2L}\cos\left(\frac{\pi x}{a}\right),\qquad
+\psi_-(x)=\sqrt{\frac2L}\sin\left(\frac{\pi x}{a}\right).
 $$
 
 若取离子实位于 $x=na$ 处的吸引势 $V(x)=-2|V_g|\cos(gx)$（即 $V_g=-|V_g|<0$），则 ==$|\psi_+(x)|^2\propto\cos^2(\pi x/a)$ 将电子概率密度聚集在正离子核上、势能较低；$|\psi_-(x)|^2\propto\sin^2(\pi x/a)$ 把电子推向离子间隙、势能较高==，从而打开一级带隙 $\Delta_1=2|V_g|$（若 $V_g>0$ 则二者能量上下互换，分裂大小仍为 $2|V_g|$）。

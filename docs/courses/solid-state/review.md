@@ -23,7 +23,7 @@ tags:
 
     - <span class="notes-badge notes-badge--exam">期末重点</span> 老师明确列出的核心概念、物理图像与必会结论。
     - <span class="notes-badge notes-badge--calc">计算重点</span> 高频推导与定量计算方向（尤其声子、能带及结构/结合/磁矩典型计算）。
-    - <span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> [4.5 DFT](dft.md)、[第五章大部](free-electron-metals.md)（其中 5.2/5.3 与第 4/6 章衔接）、[6.6–6.10 自旋输运](spintronics-transport.md)、[7.9–7.12 磁各向异性与磁畴](anisotropy-domains.md) 保留全部正文，考前可先聚焦下方清单。
+    - <span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> [4.22–4.26 DFT](dft.md)、[第五章大部](free-electron-metals.md)（其中 5.2/5.3 与第 4/6 章衔接）、[6.6–6.10 自旋输运](spintronics-transport.md)、[7.9–7.12 磁各向异性与磁畴](anisotropy-domains.md) 保留全部正文，考前可先聚焦下方清单。
     - 下方复选框支持直接勾选，进度自动保存在当前浏览器本地；可按「全部 / 未掌握 / 计算重点」快速筛选。
 
 <div class="notes-exam-checklist" data-checklist-id="solid-state-2026" markdown="1">
@@ -131,7 +131,7 @@ tags:
 <div class="notes-exam-group" markdown="1">
 
 - [ ] <span data-exam-id="calc-01"></span>**【声子计算】一维单/双原子链色散、声速、光学支频率与频隙** <span class="notes-badge notes-badge--calc">计算重点</span> — 列运动方程求 $\omega(q)$、检验长波/短波极限、数清声学/光学支个数 · [3.1–3.3](phonons.md#31) · [计算套路](#calc-patterns)
-- [ ] <span data-exam-id="calc-02"></span>**【声子计算】德拜/爱因斯坦声子态密度、截止频率与高低温热容** <span class="notes-badge notes-badge--calc">计算重点</span> — 尤其一维/二维/三维德拜模型的 $\omega_D$、$T_D$、低温幂次与高温经典极限 · [3.9–3.11](phonons.md#310) · [例 6（一维德拜热容）](exercises.md#ex-06) · [计算套路](#calc-patterns)
+- [ ] <span data-exam-id="calc-02"></span>**【声子计算】德拜/爱因斯坦声子态密度、截止频率与高低温热容** <span class="notes-badge notes-badge--calc">计算重点</span> — 尤其一维/二维/三维德拜模型的 $\omega_D$、$T_D$、低温幂次与高温经典极限 · [3.9–3.11](phonons.md#39) · [例 6（一维德拜热容）](exercises.md#ex-06) · [计算套路](#calc-patterns)
 - [ ] <span data-exam-id="calc-03"></span>**【能带计算】近自由电子中心方程、非对角元与简并微扰开隙** <span class="notes-badge notes-badge--calc">计算重点</span> — 傅里叶分解找非零 $V_{\mathbf G}$、判定简并度、对角化求能隙与驻波 · [4.8–4.11](bloch.md#48) · [例 7（二维周期势开隙）](exercises.md#ex-07) · [计算套路](#calc-patterns)
 - [ ] <span data-exam-id="calc-04"></span>**【能带计算】紧束缚最近邻能带、带宽、群速度与有效质量** <span class="notes-badge notes-badge--calc">计算重点</span> — 写结构相位和、算一维/简单立方 $s,p$ 带或石墨烯色散，求一阶导群速度、二阶导逆有效质量张量 $(m^{*-1})_{ij}$（求逆得 $m^*$）与布洛赫振荡位移 · [4.16](electron-statistics.md#416) · [4.19–4.21](tight-binding.md#419-s) · [例 8](exercises.md#ex-08) · [例 10](exercises.md#ex-10)
 - [ ] <span data-exam-id="calc-05"></span>**【能带/统计计算】不同维度电子态密度、费米能 $E_F$ 与电子热容** <span class="notes-badge notes-badge--calc">计算重点</span> — 1D/2D/3D 态密度 $D(\varepsilon)$、由电子密度求 $k_F,E_F,T_F$ 及低温 $C_{V,e}=\frac{\pi^2}{3}D(E_F)k_B^2T$ · [4.12–4.14](electron-statistics.md#412) · [例 9](exercises.md#ex-09) · [例 11](exercises.md#ex-11) · [例 12](exercises.md#ex-12)
@@ -173,16 +173,16 @@ tags:
 
 | 题型模块 | 核心公式骨架 | 标准解题步骤 | 高频失分点 |
 | --- | --- | --- | --- |
-| **一维单/双原子链色散** | 单原子：$\omega=2\sqrt{\beta/m}\left|\sin\frac{qa}{2}\right|$<br>双原子：$\omega_\pm^2=\beta\left(\frac{1}{m}+\frac{1}{M}\right)\pm\beta\sqrt{\left(\frac{1}{m}+\frac{1}{M}\right)^2-\frac{4\sin^2(qa)}{mM}}$ | 1. 明确原胞长度（最近邻距 $a$ 的双原子链原胞长为 $2a$）与质量约定（取 $M>m$、约化质量 $\mu=\frac{mM}{m+M}$）<br>2. 代入格波试探解写 $2\times2$ 久期方程<br>3. 检查长波极限（$q\to0$：声学支 $\omega=v_s|q|$，光学支 $\omega_O=\sqrt{2\beta/\mu}$）与区边界（$q=\pi/(2a)$：声学支 $\sqrt{2\beta/M}$、光学支 $\sqrt{2\beta/m}$） | 把双原子链原胞误当成 $a$；区边界写成 $\pi/a$；忘记支数公式 $d$ 声学 + $d(s-1)$ 光学 |
+| **一维单/双原子链色散** | 单原子：$\omega=2\sqrt{\beta/m}\left\lvert\sin\frac{qa}{2}\right\rvert$<br>双原子：$\omega_\pm^2=\beta\left(\frac{1}{m}+\frac{1}{M}\right)\pm\beta\sqrt{\left(\frac{1}{m}+\frac{1}{M}\right)^2-\frac{4\sin^2(qa)}{mM}}$ | 1. 明确原胞长度（最近邻距 $a$ 的双原子链原胞长为 $2a$）与质量约定（取 $M>m$、约化质量 $\mu=\frac{mM}{m+M}$）<br>2. 代入格波试探解写 $2\times2$ 久期方程<br>3. 检查长波极限（$q\to0$：声学支 $\omega=v_s\lvert q\rvert$，光学支 $\omega_O=\sqrt{2\beta/\mu}$）与区边界（$q=\pi/(2a)$：声学支 $\sqrt{2\beta/M}$、光学支 $\sqrt{2\beta/m}$） | 把双原子链原胞误当成 $a$；区边界写成 $\pi/a$；忘记支数公式 $d$ 声学 + $d(s-1)$ 光学 |
 | **德拜态密度与热容** | 归一：$\int_0^{\omega_D}g(\omega)\,d\omega=d\cdot N_{\mathrm{at}}$<br>热容：$C_V=\frac{\partial}{\partial T}\int_0^{\omega_D}\frac{\hbar\omega\,g(\omega)}{e^{\hbar\omega/k_BT}-1}\,d\omega$ | 1. 由 $\omega=v_s q$ 与 $d$ 维波矢空间体积求 $g(\omega)\propto\omega^{d-1}$<br>2. 由总模式数定截止频率 $\omega_D$ 与德拜温度 $\Theta_D=\hbar\omega_D/k_B$<br>3. 换元 $x=\hbar\omega/(k_BT)$：高温 $x\ll1$ 展开得经典值，低温上限取 $\infty$ 得 $C_V\propto T^d$ | 漏算偏振支数（三维 3 支、一维 1 支）；忘记先做态密度归一化；误把零点能对 $T$ 求导 |
-| **近自由电子微扰与带隙** | 中心方程：$\sum_{\mathbf G'}\left[(\varepsilon_{\mathbf k+\mathbf G}^{(0)}-\varepsilon)\delta_{\mathbf G\mathbf G'}+V_{\mathbf G-\mathbf G'}\right]C_{n\mathbf k}(\mathbf G')=0$<br>孤立二能级开隙：$\Delta E=2|V_{\mathbf G}|$ | 1. 势能写为傅里叶级数 $\sum V_{\mathbf Q}e^{i\mathbf Q\cdot\mathbf r}$ 读出全部非零 $V_{\mathbf Q}$<br>2. 找满足 $|\mathbf k+\mathbf G_1|^2=|\mathbf k+\mathbf G_2|^2$ 且 $\mathbf G_1-\mathbf G_2=\mathbf Q$ 的简并平面波 $\mathbf k+\mathbf G_1,\mathbf k+\mathbf G_2$<br>3. 写简并子空间矩阵求本征值与带隙 | 把 $2v\cos(gx)=v(e^{igx}+e^{-igx})$ 的系数 $v$ 误当成 $2v$；多重简并硬套 $2\times2$ 矩阵 |
+| **近自由电子微扰与带隙** | 中心方程：$\sum_{\mathbf G'}\left[(\varepsilon_{\mathbf k+\mathbf G}^{(0)}-\varepsilon)\delta_{\mathbf G\mathbf G'}+V_{\mathbf G-\mathbf G'}\right]C_{n\mathbf k}(\mathbf G')=0$<br>孤立二能级开隙：$\Delta E=2\lvert V_{\mathbf G}\rvert$ | 1. 势能写为傅里叶级数 $\sum V_{\mathbf Q}e^{i\mathbf Q\cdot\mathbf r}$ 读出全部非零 $V_{\mathbf Q}$<br>2. 找满足 $\lvert\mathbf k+\mathbf G_1\rvert^2=\lvert\mathbf k+\mathbf G_2\rvert^2$ 且 $\mathbf G_1-\mathbf G_2=\mathbf Q$ 的简并平面波 $\mathbf k+\mathbf G_1,\mathbf k+\mathbf G_2$<br>3. 写简并子空间矩阵求本征值与带隙 | 把 $2v\cos(gx)=v(e^{igx}+e^{-igx})$ 的系数 $v$ 误当成 $2v$；多重简并硬套 $2\times2$ 矩阵 |
 | **紧束缚能带与动力学** | $\varepsilon(\mathbf k)=\varepsilon_c+\sum_{\boldsymbol\delta}t(\boldsymbol\delta)e^{i\mathbf k\cdot\boldsymbol\delta}$（$\varepsilon_c=\varepsilon_{\mathrm{at}}+t_0$；$s$ 带 $t_1<0$，$p$ 带 $t_\sigma>0,t_\pi<0$）<br>$\mathbf v_g=\frac1\hbar\nabla_{\mathbf k}\varepsilon$，$(m^{*-1})_{ij}=\frac{1}{\hbar^2}\frac{\partial^2\varepsilon}{\partial k_i\partial k_j}$ | 1. 列出全部最近邻矢量 $\boldsymbol\delta$ 与带符号跃迁积分<br>2. 求和合并为余弦项，读出带顶、带底与总带宽 $W$<br>3. 求一阶导得群速度、二阶导得逆有效质量张量并求逆，高对称点判简并顺序 | 遗漏 $p$ 轨道方向依赖导致 $t_\sigma,t_\pi$ 异号；对有效质量张量逐元素取倒数而非矩阵求逆；混淆跃迁能 $t$ 与时间 $t$ |
 | **不同维度电子态密度与热容** | 抛物线自由电子：1D $D\propto\varepsilon^{-1/2}$；2D $D=\text{常数}$；3D $D\propto\varepsilon^{1/2}$<br>低温电子热容：$C_{V,e}=\frac{\pi^2}{3}D(E_F)k_B^2T$ | 1. 先声明计入自旋简并 2 及总量/单位体积口径<br>2. 由 $N_e=\int_0^{E_F}D(\varepsilon)\,d\varepsilon$ 反解 $k_F,E_F,T_F$<br>3. 低温电子热容直接套 Sommerfeld 公式，三维金属总热容写 $C_V/T=\gamma+AT^2$ | 自旋因子 2 漏计或重复计；混淆总 DOS $D$ 与单位体积 DOS $\mathcal D$ |
 | **晶体/结合/磁矩常考小算** | $\mathbf b_i=\frac{2\pi}{\Omega}(\mathbf a_j\times\mathbf a_k)$；$S_{hkl}=\sum_\kappa f_\kappa e^{-i2\pi(hx_\kappa+ky_\kappa+lz_\kappa)}$<br>$U'(r_0)=0$；$g_J=1+\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$（$J>0$） | 1. 倒格子用叉乘验算正交与体积互逆<br>2. 离子平衡先消去 $B$ 再求 $U(r_0),p,K_0$<br>3. 磁矩先按洪德三法则定 $S,L,J$，再区分 $3d$（轨道淬灭）与 $4f$（用 $g_J\sqrt{J(J+1)}$；注意 $J=0$ 边界） | XRD 把 $2\theta$ 当 $\theta$；结合能混用每原子与每离子对；$3d$ 离子忘记轨道淬灭 |
 
 ## 磁有序分类与磁化率 $\chi(T)$ 关系总表 {#magnetism-chi-summary}
 
-> 下表磁化率公式均采用**标准索末菲 SI 制**（换至高斯 CGS 制时去掉 $\mu_0$ 并注意 $\chi_{\mathrm{SI}}=4\pi\chi_{\mathrm{CGS}}$）；$N$ 表示单位体积原子/离子数，$\mathcal D(E_F)$ 表示包含双自旋的单位体积总顺磁态密度。
+> 下表磁化率公式均采用**标准索末菲 SI 制**（换至高斯 CGS 制时，含 $\mu_B/\mu_{\mathrm{eff}}$ 的式子去掉 $\mu_0$ 并采用 $\mu_B=\frac{e\hbar}{2m_e c}$，朗之万抗磁式须将 $\mu_0$ 换为 $1/c^2$，数值满足 $\chi_{\mathrm{SI}}=4\pi\chi_{\mathrm{CGS}}$）；$N$ 表示单位体积原子/离子数，$\mathcal D(E_F)$ 表示包含双自旋的单位体积总顺磁态密度。
 
 | 磁性类别 | 微观起源与自旋排布 | 特征温度 | 磁化率 $\chi(T)$ 规律 | $1/\chi - T$ 曲线与典型判别特征 |
 | --- | --- | --- | --- | --- |

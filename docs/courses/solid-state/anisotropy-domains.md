@@ -58,11 +58,11 @@ Heisenberg 交换作用 $-2J\,\mathbf S_i\cdot\mathbf S_j$ 只取决于相邻自
 
 1. **单离子模型（适用于 $3d$ 过渡金属）**：晶体场将 $d$ 轨道电子云锚定在特定晶向，当自旋试图转动时，SOC（$\hat H_{\mathrm{so}} = \xi\,\mathbf s\cdot\mathbf l$）拖拽轨道随之改变而付出能量代价。**Bruno 模型**给出各向异性能与轨道磁矩各向异性的定量联系：
 
-$$
-\Delta E_{\mathrm{so}} = \frac{\xi}{4\mu_B}\big(m_O^{\mathrm{easy}} - m_O^{\mathrm{hard}}\big) > 0,
-$$
+    $$
+    \Delta E_{\mathrm{so}} = \frac{\xi}{4\mu_B}\big(m_O^{\mathrm{easy}} - m_O^{\mathrm{hard}}\big) > 0,
+    $$
 
-即**易磁化轴对应较大的轨道磁矩方向**（例如超薄 Co/Au(111) 中垂直轨道磁矩增强导致垂直各向异性）。
+    即**易磁化轴对应较大的轨道磁矩方向**（例如超薄 Co/Au(111) 中垂直轨道磁矩增强导致垂直各向异性）。
 
 2. **双离子模型与 Néel 自旋对模型**：在 $4f$ 稀土中 SOC 强于晶体场，自旋转动带动整个 $4f$ 非球对称电荷云刚性旋转，改变与周围离子的静电势，产生极巨的磁晶各向异性（稀土永磁 $\mathrm{SmCo_5, Nd_2Fe_{14}B}$ 的基石）。Néel 将成对原子的耦合能按磁矩与键向夹角 $\psi$ 作勒让德多项式展开 $\omega(r,\psi) = g(r) + l(r)(\cos^2\psi - \frac{1}{3}) + q(r)(\cos^4\psi - \frac{6}{7}\cos^2\psi + \frac{3}{35}) + \cdots$：在体心/面心立方体材料中偶极阶 $l(r)$ 对三正交轴求和消去，首项贡献来自四次项 $q(r)$（立方各向异性）；而在**表面/界面**因缺少一侧近邻，$l(r)$ 项不再抵消，直接解释了强大的表面垂直磁各向异性！
 
@@ -220,36 +220,36 @@ $$
 
 1. **Stoner–Wohlfarth 单畴一致转动模型（【标准 SI 制】，对齐 S25 第 18 页）**：设单畴粒子易轴与磁场夹角为 $\theta_0$，磁化强度 $\mathbf M_s$ 与磁场夹角为 $\theta$，单位体积自由能为：
 
-$$
-E(\theta) = -K_u\cos^2(\theta - \theta_0) - \mu_0 H M_s\cos\theta.
-$$
+    $$
+    E(\theta) = -K_u\cos^2(\theta - \theta_0) - \mu_0 H M_s\cos\theta.
+    $$
 
-引入各向异性场 $H_K = \frac{2K_u}{\mu_0 M_s}$ 与折合场 $h = H/H_K$，平衡与稳定条件为：
+    引入各向异性场 $H_K = \frac{2K_u}{\mu_0 M_s}$ 与折合场 $h = H/H_K$，平衡与稳定条件为：
 
-$$
-\boxed{\frac{\partial E}{\partial\theta} = 0 \iff \sin[2(\theta - \theta_0)] + 2h\sin\theta = 0,\qquad \frac{\partial^2 E}{\partial\theta^2} \ge 0}.
-$$
+    $$
+    \boxed{\frac{\partial E}{\partial\theta} = 0 \iff \sin[2(\theta - \theta_0)] + 2h\sin\theta = 0,\qquad \frac{\partial^2 E}{\partial\theta^2} \ge 0}.
+    $$
 
-为求不可逆跳变边界（**Stoner–Wohlfarth 星形线**），令 $\psi = \theta_0 - \theta$（磁矩自易轴向磁场一侧偏转的夹角，故 $\theta = \theta_0 - \psi$），将折合磁场分解为平行与垂直易轴分量 $(h_\parallel, h_\perp) = (h\cos\theta_0, h\sin\theta_0)$，则无量纲自由能 $e = E/(2K_u) = -\frac{1}{2}\cos^2\psi - h_\parallel\cos\psi - h_\perp\sin\psi$。联立临界条件 $\partial e/\partial\psi = 0$ 与失稳拐点条件 $\partial^2 e/\partial\psi^2 = 0$：
+    为求不可逆跳变边界（**Stoner–Wohlfarth 星形线**），令 $\psi = \theta_0 - \theta$（磁矩自易轴向磁场一侧偏转的夹角，故 $\theta = \theta_0 - \psi$），将折合磁场分解为平行与垂直易轴分量 $(h_\parallel, h_\perp) = (h\cos\theta_0, h\sin\theta_0)$，则无量纲自由能 $e = E/(2K_u) = -\frac{1}{2}\cos^2\psi - h_\parallel\cos\psi - h_\perp\sin\psi$。联立临界条件 $\partial e/\partial\psi = 0$ 与失稳拐点条件 $\partial^2 e/\partial\psi^2 = 0$：
 
-$$
-\sin\psi\cos\psi + h_\parallel\sin\psi - h_\perp\cos\psi = 0,\qquad
-\cos 2\psi + h_\parallel\cos\psi + h_\perp\sin\psi = 0,
-$$
+    $$
+    \sin\psi\cos\psi + h_\parallel\sin\psi - h_\perp\cos\psi = 0,\qquad
+    \cos 2\psi + h_\parallel\cos\psi + h_\perp\sin\psi = 0,
+    $$
 
-解该线性方程组得参数方程 $h_\parallel = -\cos^3\psi,\; h_\perp = \sin^3\psi$，消参即得星形线方程与不可逆翻转场：
+    解该线性方程组得参数方程 $h_\parallel = -\cos^3\psi,\; h_\perp = \sin^3\psi$，消参即得星形线方程与不可逆翻转场：
 
-$$
-\boxed{h_\parallel^{2/3} + h_\perp^{2/3} = 1 \implies H_{\mathrm{sw}}(\theta_0) = H_K(\sin^{2/3}\theta_0 + \cos^{2/3}\theta_0)^{-3/2}}.
-$$
+    $$
+    \boxed{h_\parallel^{2/3} + h_\perp^{2/3} = 1 \implies H_{\mathrm{sw}}(\theta_0) = H_K(\sin^{2/3}\theta_0 + \cos^{2/3}\theta_0)^{-3/2}}.
+    $$
 
-当 $\theta_0 = 0$（沿易轴加场）时磁滞回线呈完美矩形，$H_{\mathrm{sw}} = H_c = H_K$；随着 $\theta_0$ 增大，$H_{\mathrm{sw}}(\theta_0)$ 在 $\theta_0 = 45^\circ$ 处取极小值 $H_K/2$；而当 $45^\circ < \theta_0 \le 90^\circ$ 时，磁化投影在到达星形线发生不可逆跳变前已可逆通过 $M = 0$（即 $\theta = \pi/2$），将 $\theta = \pi/2,\; h = -H_c/H_K$ 代入平衡方程 $\sin[2(\pi/2-\theta_0)] + 2h = 0$ 即得实际矫顽场 $H_c = H_K\sin\theta_0\cos\theta_0 < H_{\mathrm{sw}}$（$\theta_0 = 90^\circ$ 沿难轴时无磁滞、线性可逆饱和）。
+    当 $\theta_0 = 0$（沿易轴加场）时磁滞回线呈完美矩形，$H_{\mathrm{sw}} = H_c = H_K$；随着 $\theta_0$ 增大，$H_{\mathrm{sw}}(\theta_0)$ 在 $\theta_0 = 45^\circ$ 处取极小值 $H_K/2$；而当 $45^\circ < \theta_0 \le 90^\circ$ 时，磁化投影在到达星形线发生不可逆跳变前已可逆通过 $M = 0$（即 $\theta = \angle(\mathbf M_s, \mathbf H) = \pi/2$），将 $\theta = \pi/2,\; h = -H_c/H_K$ 代入平衡方程 $\sin[2(\pi/2-\theta_0)] + 2h = 0$ 即得实际矫顽场 $H_c = H_K\sin\theta_0\cos\theta_0 < H_{\mathrm{sw}}$（$\theta_0 = 90^\circ$ 沿难轴时无磁滞、线性可逆饱和）。
 
-![铁磁体初始磁化四阶段、磁滞回线与 Stoner-Wohlfarth 一致转动](../../assets/solid-state/hysteresis-sw.png)
+    ![铁磁体初始磁化四阶段、磁滞回线与 Stoner-Wohlfarth 一致转动](../../assets/solid-state/hysteresis-sw.png)
 
-![单轴磁晶各向异性相图与 Stoner–Wohlfarth 星形线及翻转场演化](../../assets/solid-state/anisotropy-sw-astroid.png)
+    ![单轴磁晶各向异性相图与 Stoner–Wohlfarth 星形线及翻转场演化](../../assets/solid-state/anisotropy-sw-astroid.png)
 
-*图：单轴 $(K_1, K_2)$ 磁晶各向异性易轴/易面/易锥相图（左，对应 7.9 节判据），以及 Stoner–Wohlfarth 星形线与不可逆翻转场 $H_{\mathrm{sw}}(\theta_0)$、可逆矫顽场 $H_c(\theta_0)$ 随加场角度的演化（右，对应 7.12 节推导）。*
+    *图：单轴 $(K_1, K_2)$ 磁晶各向异性易轴/易面/易锥相图（左，对应 7.9 节判据），以及 Stoner–Wohlfarth 星形线与不可逆翻转场 $H_{\mathrm{sw}}(\theta_0)$、可逆矫顽场 $H_c(\theta_0)$ 随加场角度的演化（右，对应 7.12 节推导）。*
 
 2. **反磁畴成核与畴壁钉扎**：绝大多数宏观磁体的实际矫顽力远低于理论一致转动极限 $H_K$（**Brown 佯谬**），因为实际反磁化通过局部缺陷处**反磁畴形核（nucleation）**及随后**畴壁推移（propagation）**完成。晶体内的位错、晶界、第二相夹杂使畴壁能量随空间位置起伏，形成势垒将畴壁**钉扎（pinning）**：低场下畴壁在势阱内可逆弹性弯曲，当外场超过临界脱钉场时，畴壁突然跃过势垒触发不可逆的**巴克豪森跳跃**，导致能量耗散（磁滞损耗）与矫顽力增大。
 
