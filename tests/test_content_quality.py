@@ -224,6 +224,34 @@ class ContentQualityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             scaffold_course(self.root, 'bad slug', '量子力学')
 
+    def test_chapter_jump_injects_exam_and_calc_tags_without_changing_anchors(self):
+        try:
+            import markdown  # noqa: F401
+        except ImportError:
+            self.skipTest('Markdown is only installed in the build environment')
+        from hooks.content_quality import _inject_chapter_jump
+
+        source = (
+            '# 第一章\n\n'
+            '<!-- course:body -->\n\n'
+            '## 1.1 晶格与基元\n\n'
+            '来源：S1 · <span class="notes-badge notes-badge--exam">期末重点</span>\n\n'
+            '## 1.2 倒格子\n\n'
+            '来源：S3 · <span class="notes-badge notes-badge--exam">期末重点</span> '
+            '<span class="notes-badge notes-badge--calc">计算重点</span>\n\n'
+            '## 1.3 拓展内容\n\n'
+            '来源：S4。\n\n'
+            '<!-- /course:body -->\n'
+        )
+        rendered = _inject_chapter_jump(source)
+        self.assertIn('href="#11"', rendered)
+        self.assertIn('href="#12"', rendered)
+        self.assertIn('href="#13"', rendered)
+        self.assertIn('notes-chapter-jump__item--exam', rendered)
+        self.assertIn('notes-jump-tag--exam">重点</span>', rendered)
+        self.assertIn('notes-jump-tag--calc">计算</span>', rendered)
+        self.assertNotIn('1.3 拓展内容</span><span class="notes-jump-tags">', rendered)
+
 
 if __name__ == '__main__':
     unittest.main()

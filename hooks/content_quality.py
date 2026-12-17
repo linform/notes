@@ -67,6 +67,31 @@ def on_pre_build(config):
     log.info('Checked navigation, home entries and metadata for %d pages.', len(pages))
 
 
+def _section_exam_badges(mid):
+    """Return {section_num: (has_exam, has_calc)} based on badges right under each numbered ## heading."""
+    badges = {}
+    lines = mid.splitlines()
+    for index, line in enumerate(lines):
+        match = re.match(r'^##\s+(\d+\.\d+)\b', line)
+        if not match:
+            continue
+        sec_num = match[1]
+        lookahead = []
+        for probe in lines[index + 1:]:
+            if re.match(r'^##\s+', probe):
+                break
+            if probe.strip():
+                lookahead.append(probe)
+                if len(lookahead) >= 4:
+                    break
+        snippet = '\n'.join(lookahead)
+        badges[sec_num] = (
+            'notes-badge--exam' in snippet,
+            'notes-badge--calc' in snippet,
+        )
+    return badges
+
+
 def _inject_chapter_jump(markdown):
     """Insert a compact section jump grid before <!-- course:body --> when numbered ## sections exist."""
     if '<!-- course:body -->' not in markdown or 'notes-chapter-jump' in markdown:
@@ -75,13 +100,28 @@ def _inject_chapter_jump(markdown):
     mid, _ = rest.split('<!-- /course:body -->', 1)
     if not re.search(r'^##\s+\d+\.\d+\s+', mid, flags=re.M):
         return markdown
+    section_badges = _section_exam_badges(mid)
     parser = md_lib.Markdown(extensions=['toc', 'attr_list'])
     parser.convert(markdown)
     items = []
     for token in parser.toc_tokens:
         for child in ([token] if token['level'] == 2 else []) + [c for c in token.get('children', []) if c['level'] == 2]:
-            if re.match(r'^\d+\.\d+\s+', child['name']):
-                items.append(f'<a class="notes-chapter-jump__item" href="#{child["id"]}">{child["name"]}</a>')
+            num_match = re.match(r'^(\d+\.\d+)\s+', child['name'])
+            if num_match:
+                has_exam, has_calc = section_badges.get(num_match[1], (False, False))
+                classes = ['notes-chapter-jump__item']
+                tags = []
+                if has_exam:
+                    classes.append('notes-chapter-jump__item--exam')
+                    tags.append('<span class="notes-jump-tag notes-jump-tag--exam">重点</span>')
+                if has_calc:
+                    classes.append('notes-chapter-jump__item--calc')
+                    tags.append('<span class="notes-jump-tag notes-jump-tag--calc">计算</span>')
+                tag_html = f'<span class="notes-jump-tags">{"".join(tags)}</span>' if tags else ''
+                items.append(
+                    f'<a class="{" ".join(classes)}" href="#{child["id"]}">'
+                    f'<span class="notes-chapter-jump__label">{child["name"]}</span>{tag_html}</a>'
+                )
     if not items:
         return markdown
     nav_html = (
