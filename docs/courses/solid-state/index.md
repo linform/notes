@@ -14,17 +14,19 @@ tags:
 
 <div class="notes-section-jump" markdown="1">
 
-**快速入口**：[课件作业与解析（例 1–20）](exercises.md#homework-index) · [复习速查与闭卷自测（58 题）](review.md#self-test) · [课件索引（S1–S25 + A1）](#course-sources) · [符号约定](#symbols) · [参考书与订正](references.md#reading-library) · [完整阅读版](../../固体物理.md) · <a href="../../downloads/solid-state.md" download="固体物理.md">下载 Markdown</a> · <a href="../../downloads/solid-state-anki.csv" download="固体物理-Anki自测卡.csv">下载 Anki 卡</a>
+**快速入口**：[**期末考点地图与进度清单**](review.md#exam-map) · [声子/能带计算套路](review.md#calc-patterns) · [磁序与磁化率总表](review.md#magnetism-chi-summary) · [课件作业与解析（例 1–20）](exercises.md#homework-index) · [闭卷自测（64 题）](review.md#self-test) · [课件索引（S1–S25 + A1）](#course-sources) · [符号约定](#symbols) · [完整阅读版](../../固体物理.md) · <a href="../../downloads/solid-state.md" download="固体物理.md">下载 Markdown</a> · <a href="../../downloads/solid-state-anki.csv" download="固体物理-Anki自测卡.csv">下载 Anki 卡</a>
 
 </div>
 
 ## 分章与小节直达
 
+> 卡片角标与彩色小节胶囊对应老师给出的复习要点：<span class="notes-badge notes-badge--exam">期末重点</span> 核心概念与结论，<span class="notes-badge notes-badge--calc">计算重点</span> 高频推导与定量计算，<span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> 正文完整保留供拓展查阅。
+
 <div class="notes-unit-grid" markdown="1">
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第一章 · S1–S4（199 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第一章 · S1–S4（199 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">计算重点</span></span></div>
 
 ### [晶体结构](structure.md)
 
@@ -32,7 +34,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[1.1 晶格与基元](structure.md#11) [1.2 原胞与单胞](structure.md#12) [1.4 密勒指数](structure.md#14) [1.5 点群与空间群](structure.md#15) [1.8 倒格子](structure.md#18) [1.9 第一布里渊区](structure.md#19) [1.10 Bragg 与 Ewald 球](structure.md#110-bragg-laue-ewald) [1.11 结构因子与消光](structure.md#111)
+[1.1 晶格与基元](structure.md#11){ .notes-pill--exam } [1.2 原胞与单胞](structure.md#12){ .notes-pill--exam } [1.3 三种立方](structure.md#13){ .notes-pill--calc } [1.4 密勒指数](structure.md#14){ .notes-pill--calc } [1.6 七晶系十四格子](structure.md#16){ .notes-pill--exam } [1.7 典型晶体结构](structure.md#17){ .notes-pill--calc } [1.8 倒格子](structure.md#18){ .notes-pill--calc } [1.9 第一布里渊区](structure.md#19){ .notes-pill--exam } [1.10 Bragg 与 Ewald 球](structure.md#110-bragg-laue-ewald){ .notes-pill--calc } [1.11 结构因子与消光](structure.md#111){ .notes-pill--calc }
 
 </div>
 
@@ -40,7 +42,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第二章 · S5（44 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第二章 · S5（44 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">计算重点</span></span></div>
 
 ### [晶体结合](bonding.md)
 
@@ -48,7 +50,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[2.1 结合能与约定](bonding.md#21) [2.2 电离能与电负性](bonding.md#22) [2.3 成键类型](bonding.md#23) [2.4 马德隆常数](bonding.md#24) [2.5 压力与体积模量](bonding.md#25)
+[2.1 结合能与约定](bonding.md#21){ .notes-pill--exam } [2.2 电离能与电负性](bonding.md#22){ .notes-pill--exam } [2.3 强键与 vdW](bonding.md#23){ .notes-pill--exam } [2.4 马德隆常数](bonding.md#24){ .notes-pill--calc } [2.5 压力与体积模量](bonding.md#25){ .notes-pill--calc }
 
 </div>
 
@@ -56,7 +58,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第三章 · S6–S8（131 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第三章 · S6–S8（131 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">声子计算</span></span></div>
 
 ### [晶格振动](phonons.md)
 
@@ -64,7 +66,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[3.1 一维单原子链](phonons.md#31) [3.3 一维双原子链](phonons.md#33) [3.4 动力学矩阵](phonons.md#34) [3.5 声子量子化](phonons.md#35) [3.9 爱因斯坦模型](phonons.md#39) [3.10 德拜态密度](phonons.md#310) [3.11 德拜热容极限](phonons.md#311)
+[3.1 单原子链](phonons.md#31){ .notes-pill--calc } [3.3 双原子链](phonons.md#33){ .notes-pill--calc } [3.4 简正坐标](phonons.md#34){ .notes-pill--exam } [3.5 声子量子化](phonons.md#35){ .notes-pill--calc } [3.6 非简谐效应](phonons.md#36){ .notes-pill--exam } [3.7 实验测量](phonons.md#37){ .notes-pill--exam } [3.9 爱因斯坦模型](phonons.md#39){ .notes-pill--calc } [3.10 德拜态密度](phonons.md#310){ .notes-pill--calc } [3.11 德拜热容](phonons.md#311){ .notes-pill--calc }
 
 </div>
 
@@ -72,7 +74,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第四章（一） · S9（31 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第四章（一） · S9（31 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">部分重点</span></span></div>
 
 ### [单电子模型](electron-models.md)
 
@@ -80,7 +82,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[4.1 三种近似](electron-models.md#41) [4.2 自由电子与归一化](electron-models.md#42) [4.3 无限深势阱](electron-models.md#43) [4.4 有限深势阱](electron-models.md#44) [4.5 走向周期晶体](electron-models.md#45)
+[4.1 三种近似](electron-models.md#41){ .notes-pill--exam } [4.2 自由电子与归一化](electron-models.md#42) [4.3 无限深势阱](electron-models.md#43) [4.4 有限深势阱](electron-models.md#44) [4.5 走向周期晶体](electron-models.md#45)
 
 </div>
 
@@ -88,7 +90,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第四章（二） · S10–S11（55 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第四章（二） · S10–S11（55 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">能带计算</span></span></div>
 
 ### [周期势与带隙](bloch.md)
 
@@ -96,7 +98,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[4.6 Bloch 定理](bloch.md#46-bloch) [4.7 化为原胞问题](bloch.md#47) [4.8 中心方程](bloch.md#48) [4.9 空晶格折叠](bloch.md#49) [4.10 非简并微扰](bloch.md#410) [4.11 简并微扰与带隙](bloch.md#411)
+[4.6 Bloch 定理](bloch.md#46-bloch){ .notes-pill--exam } [4.7 化为原胞问题](bloch.md#47){ .notes-pill--exam } [4.8 中心方程](bloch.md#48){ .notes-pill--calc } [4.9 空晶格折叠](bloch.md#49){ .notes-pill--exam } [4.10 非简并微扰](bloch.md#410){ .notes-pill--calc } [4.11 简并微扰与带隙](bloch.md#411){ .notes-pill--calc }
 
 </div>
 
@@ -104,7 +106,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第四章（三） · S12（31 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第四章（三） · S12（31 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">能带计算</span></span></div>
 
 ### [电子统计与运动](electron-statistics.md)
 
@@ -112,7 +114,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[4.12 电子态密度](electron-statistics.md#412) [4.13 费米面与化学势](electron-statistics.md#413) [4.14 Sommerfeld 展开](electron-statistics.md#414-sommerfeld) [4.15 填充与导电性](electron-statistics.md#415) [4.16 半经典运动与有效质量](electron-statistics.md#416) [4.17 Bloch 振荡](electron-statistics.md#417-bloch)
+[4.12 电子态密度](electron-statistics.md#412){ .notes-pill--calc } [4.13 费米面与化学势](electron-statistics.md#413){ .notes-pill--calc } [4.14 电子热容](electron-statistics.md#414-sommerfeld){ .notes-pill--calc } [4.15 填充与导电性](electron-statistics.md#415){ .notes-pill--exam } [4.16 半经典运动与有效质量](electron-statistics.md#416){ .notes-pill--calc } [4.17 Bloch 振荡](electron-statistics.md#417-bloch){ .notes-pill--calc }
 
 </div>
 
@@ -120,7 +122,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第四章（四） · S13（27 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第四章（四） · S13（27 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">能带计算</span></span></div>
 
 ### [紧束缚与石墨烯](tight-binding.md)
 
@@ -128,15 +130,15 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[4.18 局域轨道到能带](tight-binding.md#418) [4.19 一维链与立方 s 带](tight-binding.md#419-s) [4.20 立方 p 轨道跃迁](tight-binding.md#420-p) [4.21 石墨烯与 Dirac 锥](tight-binding.md#421-dirac)
+[4.18 局域轨道与两种近似对比](tight-binding.md#418){ .notes-pill--calc } [4.19 一维链与立方 s 带](tight-binding.md#419-s){ .notes-pill--calc } [4.20 立方 p 轨道跃迁](tight-binding.md#420-p){ .notes-pill--calc } [4.21 石墨烯与 Dirac 锥](tight-binding.md#421-dirac){ .notes-pill--calc }
 
 </div>
 
 </div>
 
-<div class="notes-unit-card" markdown="1">
+<div class="notes-unit-card notes-unit-card--ext" markdown="1">
 
-<span class="notes-unit-card__meta">第四章（五） · S14（33 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第四章（五） · S14（33 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span></span></div>
 
 ### [密度泛函与自洽计算](dft.md)
 
@@ -150,9 +152,9 @@ tags:
 
 </div>
 
-<div class="notes-unit-card" markdown="1">
+<div class="notes-unit-card notes-unit-card--ext" markdown="1">
 
-<span class="notes-unit-card__meta">第五章 · S15（64 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第五章 · S15（64 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--ext">拓展 · 衔接要点</span></span></div>
 
 ### [金属电子论](free-electron-metals.md)
 
@@ -168,7 +170,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第六章（一） · S16–S17（107 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第六章（一） · S16–S17（107 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">部分重点</span></span></div>
 
 ### [电子输运与玻尔兹曼方程](transport-boltzmann.md)
 
@@ -176,15 +178,15 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[6.1 准经典与磁电导](transport-boltzmann.md#61) [6.2 马西森定则与 RRR](transport-boltzmann.md#62) [6.3 电声散射与 $T^5$ 律](transport-boltzmann.md#63) [6.4 玻尔兹曼方程](transport-boltzmann.md#64) [6.5 电导率张量](transport-boltzmann.md#65)
+[6.1 准经典与磁电导](transport-boltzmann.md#61) [6.2 马西森定则与剩余电阻](transport-boltzmann.md#62){ .notes-pill--exam } [6.3 电声散射与 $T^5$ 律](transport-boltzmann.md#63) [6.4 玻尔兹曼与弛豫时间](transport-boltzmann.md#64){ .notes-pill--exam } [6.5 电导率张量](transport-boltzmann.md#65)
 
 </div>
 
 </div>
 
-<div class="notes-unit-card" markdown="1">
+<div class="notes-unit-card notes-unit-card--ext" markdown="1">
 
-<span class="notes-unit-card__meta">第六章（二） · S18（86 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第六章（二） · S18（86 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span></span></div>
 
 ### [磁阻效应与自旋输运](spintronics-transport.md)
 
@@ -200,7 +202,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第七章（一） · S19–S21前半（约 131 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第七章（一） · S19–S21前半（约 131 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span><span class="notes-badge notes-badge--calc">磁矩计算</span></span></div>
 
 ### [磁学量与顺抗磁性](magnetism-basics.md)
 
@@ -208,7 +210,7 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[7.1 基本磁学量与换算](magnetism-basics.md#71) [7.2 洪德法则与朗德因子](magnetism-basics.md#72-g) [7.3 抗磁与局域顺磁](magnetism-basics.md#73) [7.4 泡利顺磁与朗道抗磁](magnetism-basics.md#74)
+[7.1 基本磁学量与换算](magnetism-basics.md#71) [7.2 洪德法则与朗德 g 因子](magnetism-basics.md#72-g){ .notes-pill--calc } [7.3 抗磁与局域顺磁](magnetism-basics.md#73){ .notes-pill--exam } [7.4 泡利顺磁与朗道抗磁](magnetism-basics.md#74){ .notes-pill--exam }
 
 </div>
 
@@ -216,7 +218,7 @@ tags:
 
 <div class="notes-unit-card" markdown="1">
 
-<span class="notes-unit-card__meta">第七章（二） · S21后半–S23前半（约 138 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第七章（二） · S21后半–S23前半（约 138 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--exam">期末重点</span></span></div>
 
 ### [磁有序与交换相互作用](magnetic-order-exchange.md)
 
@@ -224,15 +226,15 @@ tags:
 
 <div class="notes-unit-card__sections" markdown="1">
 
-[7.5 铁磁分子场与 Arrott 图](magnetic-order-exchange.md#75) [7.6 反铁磁与亚铁磁](magnetic-order-exchange.md#76) [7.7 交换作用与 DMI/RKKY](magnetic-order-exchange.md#77) [7.8 Stoner 判据与低维磁序](magnetic-order-exchange.md#78)
+[7.5 铁磁分子场与 χ(T)](magnetic-order-exchange.md#75){ .notes-pill--exam } [7.6 反铁磁/亚铁磁与磁序](magnetic-order-exchange.md#76){ .notes-pill--exam } [7.7 交换作用与 DMI/RKKY](magnetic-order-exchange.md#77) [7.8 Stoner 判据](magnetic-order-exchange.md#78){ .notes-pill--exam }
 
 </div>
 
 </div>
 
-<div class="notes-unit-card" markdown="1">
+<div class="notes-unit-card notes-unit-card--ext" markdown="1">
 
-<span class="notes-unit-card__meta">第七章（三） · S23后半–S25（约 131 页）</span>
+<div class="notes-unit-card__head"><span class="notes-unit-card__meta">第七章（三） · S23后半–S25（约 131 页）</span><span class="notes-unit-card__badges"><span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span></span></div>
 
 ### [磁各向异性与磁畴](anisotropy-domains.md)
 

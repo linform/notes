@@ -23,7 +23,9 @@ tags:
 
     **对照阅读**：半经典输运与玻尔兹曼方程：Ashcroft & Mermin 第 12–13、16 章；黄昆《固体物理学》第 8 章；陆栋、蒋平《固体物理学》。
 
-    [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
+    **期末考查重点**：本单元重点集中在 **6.2 节（马西森定则与剩余电阻）** 与 **6.4 节（玻尔兹曼方程与弛豫时间概念）**；其余小节为配套物理脉络。
+
+    [期末考点地图](review.md#exam-map) · [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
 
 <!-- course:body -->
 
@@ -136,9 +138,9 @@ $$
 
 ## 6.2 马西森定则与剩余电阻比
 
-来源：S16，第 34–45 页。
+来源：S16，第 34–45 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
-若杂质/缺陷散射与晶格声子散射相互独立，总散射率近似为各通道散射率之和：
+若杂质/缺陷散射与晶格声子散射相互独立，==总散射率近似为各通道散射率之和==：
 
 $$
 \frac{1}{\tau_{\mathrm{tot}}} = \frac{1}{\tau_{\mathrm{imp}}} + \frac{1}{\tau_{\mathrm{ph}}(T)}
@@ -146,16 +148,16 @@ $$
 \boxed{\rho(T) = \rho_0 + \rho_l(T)}.
 $$
 
-这就是经验性的**马西森定则（Matthiessen's rule）**。严格而言，当不同散射机制的弛豫时间 $\tau_1(\mathbf k),\,\tau_2(\mathbf k)$ 具有不同的 $\mathbf k$ 空间或能量依赖性时，由费米面平均不等式 $\langle(\tau_1^{-1}+\tau_2^{-1})^{-1}\rangle^{-1} \ge \langle\tau_1\rangle^{-1} + \langle\tau_2\rangle^{-1}$ 可知实际总电阻率往往略高于简单叠加值（马西森定则正偏离）：
+这就是经验性的==**马西森定则（Matthiessen's rule）**==。严格而言，当不同散射机制的弛豫时间 $\tau_1(\mathbf k),\,\tau_2(\mathbf k)$ 具有不同的 $\mathbf k$ 空间或能量依赖性时，由费米面平均不等式 $\langle(\tau_1^{-1}+\tau_2^{-1})^{-1}\rangle^{-1} \ge \langle\tau_1\rangle^{-1} + \langle\tau_2\rangle^{-1}$ 可知实际总电阻率往往略高于简单叠加值（马西森定则正偏离）：
 
-- **剩余电阻率 $\rho_0$**：源于杂质、空位、位错等静态周期破缺，不随温度变化，在液氦温区（$\sim 4\ \mathrm{K}$）占主导。对二元无序固溶体合金 $\mathrm{A}_{1-x}\mathrm{B}_x$，无序散射强度源于随机占位相对平均虚拟晶势的涨落方差，故散射几率正比于 $x(1-x)$，即 Nordheim 经验规律 $\rho_0 \propto x(1-x)$，在 $x=0.5$ 处达到极大。
+- ==**剩余电阻率 $\rho_0$**：源于杂质、空位、位错等静态周期破缺，不随温度变化==，在液氦温区（$\sim 4\ \mathrm{K}$）占主导。对二元无序固溶体合金 $\mathrm{A}_{1-x}\mathrm{B}_x$，无序散射强度源于随机占位相对平均虚拟晶势的涨落方差，故散射几率正比于 $x(1-x)$，即 Nordheim 经验规律 $\rho_0 \propto x(1-x)$，在 $x=0.5$ 处达到极大。
 - **本征电阻率 $\rho_l(T)$**：源于声子散射，随温度降低趋于零，在室温下对高纯金属占主导。
 
 1911 年 Kamerlingh Onnes 试图检验极纯金属低温下 $\rho$ 是趋于有限剩余值还是零，选用多次蒸馏提纯的液态汞降温至 $4.2\ \mathrm{K}$，意外发现了电阻率突变为零的**超导现象**。
 
 ![金属电阻率温度依赖与剩余电阻比示意](../../assets/solid-state/matthiessen-resistivity.png)
 
-工程与科研中常用**剩余电阻比（RRR, Residual-Resistance Ratio）**定量衡量金属单晶纯度与缺陷水平：
+工程与科研中常用==**剩余电阻比（RRR, Residual-Resistance Ratio）**定量衡量金属单晶纯度与缺陷水平==：
 
 $$
 \boxed{\mathrm{RRR} = \frac{\rho(300\ \mathrm{K})}{\rho(4.2\ \mathrm{K})} \approx \frac{\rho_0 + \rho_l(300\ \mathrm{K})}{\rho_0} > 1}.
@@ -166,6 +168,12 @@ $$
 | 非晶合金（金属玻璃） | $\sim 1$ | 结构无序导致的剩余电阻占绝对主导 |
 | 工业高纯铜导线 | $\sim 50$ | 少量晶界与杂质 |
 | 极高纯单晶金属 | $> 10^3$（甚至 $>10^4$） | 杂质极少，室温本征电阻远大于低温剩余电阻 |
+
+!!! exam "考点聚焦：马西森定则与剩余电阻"
+    - **核心公式**：$\rho(T) = \rho_0 + \rho_{\mathrm{ph}}(T)$（正文记作 $\rho_l(T)$），源于各独立散射通道的散射率可加性 $\tau_{\mathrm{tot}}^{-1} = \tau_{\mathrm{imp}}^{-1} + \tau_{\mathrm{ph}}^{-1}(T)$。
+    - **剩余电阻 $\rho_0$**：来自杂质、空位、位错等破坏晶格周期性的静态缺陷；不随温度变化，$T \to 0$ 时 $\rho_{\mathrm{ph}}(T) \to 0$，电阻率趋于有限平台 $\rho_0$。
+    - **纯度判据 RRR**：$\mathrm{RRR} = \rho(300\ \mathrm{K})/\rho(4.2\ \mathrm{K}) \approx 1 + \rho_{\mathrm{ph}}(300\ \mathrm{K})/\rho_0$；$\rho_0$ 越小、RRR 越大，说明金属纯度越高、晶体缺陷越少。
+    - **成立条件与偏离**：要求杂质散射与声子散射彼此独立且具有相同的 $\mathbf k$/能量各向同性依赖；当 $\tau_1(\mathbf k)$ 与 $\tau_2(\mathbf k)$ 依赖不同（或存在能带多带效应、合金散射改变电子结构）时，实际电阻率高于简单相加（正偏离）。
 
 ## 6.3 电子–声子散射与电阻率的温度标度
 
@@ -242,7 +250,7 @@ $$
 
 ## 6.4 非平衡分布函数与玻尔兹曼输运方程
 
-来源：S17，第 5–32 页。
+来源：S17，第 5–32 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 为了超越均匀单速度的简单 Drude 图像、处理任意能带结构与空间/温度梯度下的输运问题，引入半经典相空间分布函数 $f(\mathbf r,\mathbf k,t)$，表示 $t$ 时刻在 $(\mathbf r,\mathbf k)$ 附近相空间态被电子占据的概率，于是相空间体积元 $d^3r\,d^3k$ 内的电子数为 $2 f(\mathbf r,\mathbf k,t)\frac{d^3r\,d^3k}{(2\pi)^3}$。
 
@@ -263,13 +271,13 @@ f(\mathbf r,\mathbf k,t) = f(\mathbf r-\dot{\mathbf r}\,dt,\;\mathbf k-\dot{\mat
 + \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} dt.
 $$
 
-对右侧作一阶泰勒展开 $f(\mathbf r-\dot{\mathbf r}\,dt,\;\mathbf k-\dot{\mathbf k}\,dt,\;t-dt) = f(\mathbf r,\mathbf k,t) - \left(\frac{\partial f}{\partial t} + \dot{\mathbf r}\cdot\nabla_{\mathbf r} f + \dot{\mathbf k}\cdot\nabla_{\mathbf k} f\right)dt + O(dt^2)$ 并消去 $f(\mathbf r,\mathbf k,t)$，即得**玻尔兹曼输运方程（Boltzmann Transport Equation）**：
+对右侧作一阶泰勒展开 $f(\mathbf r-\dot{\mathbf r}\,dt,\;\mathbf k-\dot{\mathbf k}\,dt,\;t-dt) = f(\mathbf r,\mathbf k,t) - \left(\frac{\partial f}{\partial t} + \dot{\mathbf r}\cdot\nabla_{\mathbf r} f + \dot{\mathbf k}\cdot\nabla_{\mathbf k} f\right)dt + O(dt^2)$ 并消去 $f(\mathbf r,\mathbf k,t)$，即得==**玻尔兹曼输运方程（Boltzmann Transport Equation）**==：
 
 $$
 \boxed{\frac{\partial f}{\partial t} + \dot{\mathbf r}\cdot\nabla_{\mathbf r} f + \dot{\mathbf k}\cdot\nabla_{\mathbf k} f = \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}}},
 $$
 
-其中半经典运动方程给出 $\dot{\mathbf r} = \mathbf v(\mathbf k) = \frac{1}{\hbar}\nabla_{\mathbf k}\varepsilon(\mathbf k)$，$\hbar\dot{\mathbf k} = -e(\mathbf E + \mathbf v\times\mathbf B)$。方程左侧描述两次碰撞之间可逆的相空间**漂移**，右侧描述不可逆的**散射弛豫**。在稳态下（$\partial f/\partial t = 0$）：
+其中半经典运动方程给出 $\dot{\mathbf r} = \mathbf v(\mathbf k) = \frac{1}{\hbar}\nabla_{\mathbf k}\varepsilon(\mathbf k)$，$\hbar\dot{\mathbf k} = -e(\mathbf E + \mathbf v\times\mathbf B)$。方程==左侧描述两次碰撞之间可逆的相空间**漂移**，右侧描述不可逆的**散射弛豫**==。在稳态下（$\partial f/\partial t = 0$）：
 
 $$
 \mathbf v\cdot\nabla_{\mathbf r} f - \frac{e}{\hbar}(\mathbf E + \mathbf v\times\mathbf B)\cdot\nabla_{\mathbf k} f = \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}}.
@@ -292,7 +300,7 @@ $$
 = -f_1(\mathbf k)\sum_{\mathbf k'} \Theta_{\mathbf k',\mathbf k}\left[1 - \frac{f_1(\mathbf k')}{f_1(\mathbf k)}\right].
 $$
 
-对照**弛豫时间近似（RTA）** $\left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} = -\frac{f - f_0}{\tau(\mathbf k)} = -\frac{f_1(\mathbf k)}{\tau(\mathbf k)}$（撤去外场后偏离以 $f_1(t)=f_1(0)e^{-t/\tau}$ 指数衰减恢复平衡），考察球形费米面上的各向同性弹性散射（$\Theta_{\mathbf k',\mathbf k}$ 仅依赖于散射角 $\theta$），并取电场沿 $z$ 轴使 $f_1(\mathbf k) = \varphi(\varepsilon)k_z = \varphi(\varepsilon)k\cos\alpha$。设 $\mathbf k'$ 与 $z$ 轴夹角为 $\alpha'$、绕 $\mathbf k$ 轴的方位角为 $\phi$，由球面三角余弦公式
+对照==**弛豫时间近似（RTA）** $\left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} = -\frac{f - f_0}{\tau(\mathbf k)} = -\frac{f_1(\mathbf k)}{\tau(\mathbf k)}$==（撤去外场后偏离以 $f_1(t)=f_1(0)e^{-t/\tau}$ 指数衰减恢复平衡），考察球形费米面上的各向同性弹性散射（$\Theta_{\mathbf k',\mathbf k}$ 仅依赖于散射角 $\theta$），并取电场沿 $z$ 轴使 $f_1(\mathbf k) = \varphi(\varepsilon)k_z = \varphi(\varepsilon)k\cos\alpha$。设 $\mathbf k'$ 与 $z$ 轴夹角为 $\alpha'$、绕 $\mathbf k$ 轴的方位角为 $\phi$，由球面三角余弦公式
 
 $$
 \cos\alpha' = \cos\alpha\cos\theta + \sin\alpha\sin\theta\cos\phi,
@@ -305,11 +313,15 @@ $$
 = \frac{\mathcal V}{(2\pi)^3}\int \Theta_{\mathbf k',\mathbf k}(1 - \cos\theta)\,d^3k'}.
 $$
 
-这一公式从微观散射矩阵严格证明了 [6.3 节](#63) 引入的几何权重因子 $(1-\cos\theta)$，说明大角度散射对电阻起主导作用。
+这一公式从微观散射矩阵严格证明了 [6.3 节](#63) 引入的几何权重因子 $(1-\cos\theta)$，说明==大角度散射对电阻起主导作用==。
 
 ![单带零磁阻 vs 双带正磁阻物理图像与费米球散射几何](../../assets/solid-state/transport-scattering-geometry.png)
 
 *图：单带与双带体系在霍尔开路下的横向电流抵消/残留与正磁阻机制（左），以及球形费米面弹性散射的球面三角投影几何与 $(1-\cos\theta)$ 动量弛豫权重来源（右）。*
+
+!!! exam "考点聚焦：玻尔兹曼方程中的弛豫时间概念"
+    - **物理意义**：弛豫时间近似 $\left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} = -\frac{f - f_0}{\tau}$ 表明，$\tau$ 是撤去外场后非平衡偏离 $f - f_0$ 按 $e^{-t/\tau}$ 指数衰减恢复至局域热平衡态的**特征时间**，在输运中也是两次有效动量散射之间的**平均自由时间**（电子在 $dt$ 内发生有效散射的概率为 $dt/\tau$）。
+    - **适用前提**：严格等价于碰撞积分需满足**弱场线性偏离**（$|f_1|\ll 1$，外场在一个平均自由程上做的功远小于热能或费米能）、**弹性散射**（$\varepsilon(\mathbf k') = \varepsilon(\mathbf k)$，使 $\Theta_{\mathbf k',\mathbf k}=\Theta_{\mathbf k,\mathbf k'}$ 且 $f_0$ 项消去）以及**球形等能面与中心势弹性散射**（跃迁几率 $\Theta_{\mathbf k',\mathbf k}$ 仅依赖能量与散射角 $\theta$）；输运弛豫率 $\tau^{-1}(\mathbf k) = \sum_{\mathbf k'}\Theta_{\mathbf k',\mathbf k}(1-\cos\theta)$ 中的权重 $(1-\cos\theta)$ 表明前向小角度散射几乎不弛豫电流、大角度背散射主导电阻。
 
 ## 6.5 由玻尔兹曼方程导出电导率张量
 
@@ -371,7 +383,7 @@ $$
 
 先独立作答，再展开答案核对。
 
-<!-- quiz:q39,q40,q41,q42 -->
+<!-- quiz:q39,q40,q41,q42,q63 -->
 
 [本章课件习题（弛豫时间统计与相空间平衡分布）](exercises.md#ex-13) · [全部闭卷自测](review.md#self-test)
 

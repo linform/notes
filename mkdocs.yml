@@ -152,8 +152,9 @@ extra:
 
 extra_javascript:
   - javascripts/toc-toggle.js?v=20261201-sidebar
+  - javascripts/study-focus.js?v=20261217-focus-r3
   - javascripts/mathjax.js?v=20261020-instant
   - javascripts/vendor/mathjax/tex-chtml.js
 
 extra_css:
-  - stylesheets/extra.css?v=20261201-sidebar
+  - stylesheets/extra.css?v=20261217-focus-r3

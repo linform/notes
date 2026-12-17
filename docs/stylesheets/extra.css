@@ -144,6 +144,22 @@ body[data-md-color-scheme="default"] .md-search-result mark,
 body[data-md-color-scheme="default"] .md-typeset mark {
   background-color: #ffe7ce;
   color: var(--flexoki-ink);
+  border-radius: .2rem;
+  padding: .04em .18em;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset mark {
+  background-color: rgba(245, 158, 11, 0.24);
+  color: #fef3c7;
+  border-radius: .2rem;
+  padding: .04em .18em;
+}
+
+/* Clean reading mode: hide inline study highlights without affecting search highlights */
+body.notes-hide-marks .md-typeset mark {
+  background-color: transparent !important;
+  color: inherit !important;
+  padding: 0 !important;
 }
 
 /* 4. Code blocks, inline code and copy toolbar */
@@ -358,7 +374,10 @@ body[data-md-color-scheme="default"] ::selection {
 }
 
 .md-typeset .notes-chapter-jump__item {
-  display: block;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .35rem;
   padding: .3rem .55rem;
   border-radius: .3rem;
   background: var(--md-default-bg-color);
@@ -367,7 +386,51 @@ body[data-md-color-scheme="default"] ::selection {
   font-size: .7rem;
   line-height: 1.45;
   text-decoration: none;
-  transition: border-color .15s, color .15s;
+  transition: border-color .15s, color .15s, background-color .15s;
+}
+
+.md-typeset .notes-chapter-jump__label {
+  min-width: 0;
+}
+
+.md-typeset .notes-chapter-jump__item--exam {
+  border-left: 3px solid var(--md-accent-fg-color);
+}
+
+.md-typeset .notes-jump-tags {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: .2rem;
+}
+
+.md-typeset .notes-jump-tag {
+  display: inline-block;
+  padding: .02rem .3rem;
+  border-radius: .22rem;
+  font-size: .54rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.md-typeset .notes-jump-tag--exam {
+  background: rgba(188, 82, 21, 0.12);
+  color: #9d4310;
+}
+
+.md-typeset .notes-jump-tag--calc {
+  background: rgba(32, 94, 166, 0.12);
+  color: #205ea6;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-jump-tag--exam {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-jump-tag--calc {
+  background: rgba(96, 165, 250, 0.18);
+  color: #93c5fd;
 }
 
 .md-typeset .notes-chapter-jump__item:hover,
@@ -733,9 +796,421 @@ body[data-md-color-scheme="slate"] .notes-home {
   mask-image: var(--md-status--todo);
 }
 
+/* Exam focus badges, custom exam admonition, overview pills, and interactive study controls */
+.md-typeset .notes-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .2rem;
+  padding: .06rem .42rem;
+  border-radius: 999px;
+  font-size: .62rem;
+  font-weight: 600;
+  line-height: 1.5;
+  vertical-align: middle;
+  white-space: nowrap;
+  letter-spacing: .02em;
+}
+
+.md-typeset .notes-badge--exam {
+  background: #fff0e2;
+  color: #9d4310;
+  border: 1px solid #e7bc96;
+}
+
+.md-typeset .notes-badge--calc {
+  background: #e8f1fb;
+  color: #205ea6;
+  border: 1px solid #b3cde8;
+}
+
+.md-typeset .notes-badge--ext {
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-badge--exam {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.36);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-badge--calc {
+  background: rgba(96, 165, 250, 0.16);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.36);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-badge--ext {
+  background: rgba(148, 163, 184, 0.12);
+  color: #94a3b8;
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+/* Custom admonition: !!! exam "考点聚焦" */
+:root {
+  --md-admonition-icon--exam: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2m0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8m0-14a6 6 0 1 0 6 6 6 6 0 0 0-6-6m0 10a4 4 0 1 1 4-4 4 4 0 0 1-4 4m0-6a2 2 0 1 0 2 2 2 2 0 0 0-2-2"/></svg>');
+}
+
+.md-typeset .admonition.exam,
+.md-typeset details.exam {
+  border-color: #bc5215;
+}
+
+.md-typeset .exam > .admonition-title,
+.md-typeset .exam > summary {
+  background-color: rgba(188, 82, 21, 0.09);
+}
+
+.md-typeset .exam > .admonition-title::before,
+.md-typeset .exam > summary::before {
+  background-color: #bc5215;
+  -webkit-mask-image: var(--md-admonition-icon--exam);
+  mask-image: var(--md-admonition-icon--exam);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .admonition.exam,
+body[data-md-color-scheme="slate"] .md-typeset details.exam {
+  border-color: #f59e0b;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .exam > .admonition-title,
+body[data-md-color-scheme="slate"] .md-typeset .exam > summary {
+  background-color: rgba(245, 158, 11, 0.14);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .exam > .admonition-title::before,
+body[data-md-color-scheme="slate"] .md-typeset .exam > summary::before {
+  background-color: #f59e0b;
+}
+
+/* Course overview card header badges and highlighted section pills */
+.md-typeset .notes-unit-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem;
+}
+
+.md-typeset .notes-unit-card__badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .25rem;
+}
+
+.md-typeset .notes-unit-card--ext {
+  border-style: dashed;
+}
+
+.md-typeset .notes-unit-card__sections a.notes-pill--exam {
+  border-color: #e7bc96;
+  background: #fff6ec;
+  color: #9d4310;
+  font-weight: 500;
+}
+
+.md-typeset .notes-unit-card__sections a.notes-pill--calc {
+  border-color: #b3cde8;
+  background: #eef5fc;
+  color: #205ea6;
+  font-weight: 500;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-unit-card__sections a.notes-pill--exam {
+  border-color: rgba(245, 158, 11, 0.42);
+  background: rgba(245, 158, 11, 0.13);
+  color: #fcd34d;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-unit-card__sections a.notes-pill--calc {
+  border-color: rgba(96, 165, 250, 0.42);
+  background: rgba(96, 165, 250, 0.13);
+  color: #93c5fd;
+}
+
+/* Home page 14-unit grid exam dot cue */
+.md-typeset .notes-home__unit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .3rem;
+}
+
+.md-typeset .notes-home__unit-tag {
+  font-size: .54rem;
+  font-weight: 600;
+  padding: .02rem .32rem;
+  border-radius: 999px;
+  line-height: 1.4;
+}
+
+.md-typeset .notes-home__unit-tag--exam {
+  background: #fff0e2;
+  color: #9d4310;
+}
+
+.md-typeset .notes-home__unit-tag--calc {
+  background: #e8f1fb;
+  color: #205ea6;
+}
+
+.md-typeset .notes-home__unit-tag--ext {
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color--light);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-home__unit-tag--exam {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-home__unit-tag--calc {
+  background: rgba(96, 165, 250, 0.18);
+  color: #93c5fd;
+}
+
+/* Chapter highlight toggle toolbar */
+.md-typeset .notes-focus-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem .8rem;
+  margin: .7rem 0 1.2rem;
+  padding: .48rem .78rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .45rem;
+  background: var(--md-code-bg-color);
+  font-size: .68rem;
+}
+
+.md-typeset .notes-focus-toolbar__info {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .notes-focus-toolbar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem;
+}
+
+.md-typeset .notes-focus-toolbar__link {
+  display: inline-flex;
+  align-items: center;
+  padding: .22rem .55rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 999px;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color--light);
+  font-size: .64rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color .15s, color .15s;
+}
+
+.md-typeset .notes-focus-toolbar__link:hover {
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .notes-mark-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  padding: .24rem .62rem;
+  border: 1px solid #e7bc96;
+  border-radius: 999px;
+  background: #fff0e2;
+  color: #9d4310;
+  font: inherit;
+  font-size: .65rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+
+.md-typeset .notes-mark-toggle__dot {
+  width: .45rem;
+  height: .45rem;
+  border-radius: 50%;
+  background: #bc5215;
+}
+
+.md-typeset .notes-mark-toggle--off {
+  border-color: var(--md-default-fg-color--lightest);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .notes-mark-toggle--off .notes-mark-toggle__dot {
+  background: var(--md-default-fg-color--lighter);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-mark-toggle {
+  border-color: rgba(245, 158, 11, 0.4);
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-mark-toggle__dot {
+  background: #f59e0b;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .notes-mark-toggle--off {
+  border-color: var(--md-default-fg-color--lightest);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+
+/* Interactive exam checklist progress bar & filter controls (review.md) */
+.md-typeset .notes-exam-progress {
+  margin: .8rem 0 1.2rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .5rem;
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .notes-exam-progress__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem .8rem;
+  margin-bottom: .55rem;
+}
+
+.md-typeset .notes-exam-progress__summary {
+  font-size: .74rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .notes-exam-progress__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem;
+}
+
+.md-typeset .notes-exam-filter {
+  display: inline-flex;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .35rem;
+  overflow: hidden;
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .notes-exam-filter__btn {
+  padding: .2rem .52rem;
+  border: 0;
+  border-right: 1px solid var(--md-default-fg-color--lightest);
+  background: transparent;
+  color: var(--md-default-fg-color--light);
+  font: inherit;
+  font-size: .64rem;
+  cursor: pointer;
+}
+
+.md-typeset .notes-exam-filter__btn:last-child {
+  border-right: 0;
+}
+
+.md-typeset .notes-exam-filter__btn.is-active {
+  background: var(--md-accent-fg-color);
+  color: var(--md-accent-bg-color);
+  font-weight: 600;
+}
+
+.md-typeset .notes-exam-reset {
+  padding: .2rem .52rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .35rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color--light);
+  font: inherit;
+  font-size: .64rem;
+  cursor: pointer;
+}
+
+.md-typeset .notes-exam-reset:hover {
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .notes-exam-progress__track {
+  height: .42rem;
+  border-radius: 999px;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  overflow: hidden;
+}
+
+.md-typeset .notes-exam-progress__fill {
+  height: 100%;
+  width: 0;
+  background: var(--md-accent-fg-color);
+  border-radius: 999px;
+  transition: width .22s ease;
+}
+
+.md-typeset .notes-exam-checklist .task-list-item {
+  padding: .18rem 0;
+}
+
+.md-typeset .notes-exam-checklist .task-list-item[hidden],
+.md-typeset .notes-exam-checklist .notes-exam-group[hidden],
+.md-typeset .notes-exam-checklist .notes-exam-part[hidden],
+.md-typeset .notes-exam-empty[hidden] {
+  display: none !important;
+}
+
+.md-typeset .notes-exam-empty {
+  margin: .6rem 0 1rem;
+  padding: .75rem 1rem;
+  border: 1px dashed var(--md-default-fg-color--lightest);
+  border-radius: .45rem;
+  color: var(--md-default-fg-color--light);
+  font-size: .72rem;
+  text-align: center;
+}
+
+.md-typeset .notes-exam-checklist .task-list-control,
+.md-typeset .notes-exam-checklist .task-list-indicator,
+.md-typeset .notes-exam-checklist .task-list-control input[type="checkbox"] {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.md-typeset .notes-exam-checklist .task-list-control input[type="checkbox"]:checked + .task-list-indicator::before {
+  background-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .notes-exam-checklist .task-list-item.notes-exam-item--done {
+  opacity: .66;
+}
+
+.md-typeset .notes-exam-checklist .task-list-item.notes-exam-item--done strong {
+  text-decoration: line-through;
+  text-decoration-color: var(--md-default-fg-color--lighter);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .notes-focus-toolbar,
+  .md-typeset .notes-exam-progress__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 @media print {
   .notes-toc-toggle,
   .notes-nav-toggle,
+  .notes-focus-toolbar,
+  .notes-exam-progress__controls,
   .md-content__button {
     display: none !important;
   }

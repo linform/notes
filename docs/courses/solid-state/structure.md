@@ -16,19 +16,21 @@ tags:
 !!! abstract "学习导读与配套资料"
     **学习目标**：区分晶格、基元、原胞和惯用胞；建立倒格子与第一布里渊区，区分衍射条件和结构因子。
 
+    **期末考查重点**：晶格／基元与布拉维格子、复式晶格原胞基矢与原子分数坐标、原胞／Wigner–Seitz 原胞／惯用单胞、三种立方格子基矢与致密度、晶向／晶面密勒指数记法、七大晶系与 14 种布拉维格子、Bragg 条件与 Laue 方程等价性、倒格子基矢求法、第一布里渊区、Ewald 球与 Laue／Weissenberg 法原理、结构因子与 SC／BCC／FCC／金刚石消光条件。
+
     **前置知识**：向量点乘与叉乘、复指数；先读本页的晶格和基元。
 
     **原始 PPTX**：[S1 · 45 页 · 9.0 MiB](../../assets/solid-state/slides/s01.pptx){ download="固体物理（2班）1.晶体结构（1） (1).pptx" }；[S2 · 58 页 · 15.3 MiB](../../assets/solid-state/slides/s02.pptx){ download="固体物理（2班）1.晶体结构（2） (1).pptx" }；[S3 · 38 页 · 10.2 MiB](../../assets/solid-state/slides/s03.pptx){ download="固体物理（2班）1.晶体结构（3） (1).pptx" }；[S4 · 58 页 · 10.7 MiB](../../assets/solid-state/slides/s04.pptx){ download="固体物理（2班）1.晶体结构（4） (1).pptx" }。
 
     **对照阅读**：晶格、倒格子与衍射：Tong 第 2 章；对称操作：IUCr 教学册。
 
-    [Tong 全文与分章 PDF](references.md#tong) · [IUCr 对称性教学册](references.md#iucr) · [全部课件](index.md#course-sources)
+    [期末考点地图](review.md#exam-map) · [Tong 全文与分章 PDF](references.md#tong) · [IUCr 对称性教学册](references.md#iucr) · [全部课件](index.md#course-sources)
 
 <!-- course:body -->
 
 ## 1.1 晶格与基元
 
-来源：S1，第 7–17、38–39 页。
+来源：S1，第 7–17、38–39 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 周期晶体具有长程周期性。非晶体可以保留近邻配位等短程有序，但缺乏长程平移周期；准晶具有长程有序，却没有普通三维周期晶格的平移周期。
 
@@ -46,9 +48,9 @@ $$
 \mathbf r_{\mathbf R\kappa}=\mathbf R+\vec{\tau}_\kappa.
 $$
 
-$\vec{\tau}_\kappa$ 给出基元内第 $\kappa$ 个原子的位置，原子种类也必须注明。「一个格点」与「一个原子」只有在单原子基元时才可等同。
+$\vec{\tau}_\kappa$ 给出基元内第 $\kappa$ 个原子的位置，原子种类也必须注明。==「一个格点」与「一个原子」只有在单原子基元时才可等同==。
 
-**石墨烯**：蜂窝排列不能视为单原子布拉维格子——每个碳原子有三条互成 $120^\circ$ 的共价键，但沿键长 $d$ 从 $A$ 原子纯平移到最近邻 $B$ 原子后，三条键的朝向恰好反向 $180^\circ$，周围环境无法通过纯平移重合。因此必须把平移等价的 $A$ 原子抽出来构成**二维三角布拉维格子**，再在每个格点放置含 $(A,B)$ 两个碳原子的基元。
+**石墨烯**：蜂窝排列不能视为单原子布拉维格子——每个碳原子有三条互成 $120^\circ$ 的共价键，但沿键长 $d$ 从 $A$ 原子纯平移到最近邻 $B$ 原子后，三条键的朝向恰好反向 $180^\circ$，周围环境无法通过纯平移重合。因此必须==把平移等价的 $A$ 原子抽出来构成二维三角布拉维格子，再在每个格点放置含 $(A,B)$ 两个碳原子的基元==。
 
 **石墨烯原胞基矢与分数坐标的几何取法**：以某 $A$ 原子为原点 $(0,0)$、水平键方向为 $+\hat{\mathbf x}$（最近邻 C—C 键长记作 $d$；课件 S1 第 16–17 页记作 $a$，本文为与晶格常数 $a=\sqrt3d$ 区分而记为 $d$）：
 
@@ -77,9 +79,9 @@ $$
 
 ## 1.2 原胞、惯用单胞与超胞
 
-来源：S1，第 18–20、33–40 页。
+来源：S1，第 18–20、33–40 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
-原胞含一个布拉维格点，体积
+==原胞含一个布拉维格点==，体积
 
 $$
 \Omega=\left|\mathbf a_1\cdot(\mathbf a_2\times\mathbf a_3)\right|.
@@ -93,7 +95,7 @@ $$
 2. **选不共面的最短格矢**：从任一格点 $O$ 出发，连向邻近格点取三个不共面（二维取两个不共线）的格矢 $\mathbf a_1,\mathbf a_2,\mathbf a_3$，保证所张平行六面体内部及面、棱上**不再包含其他布拉维格点**（存在多种选法时，优先选能体现晶格旋转对称性的对称基矢）。
 3. **体积与整数坐标双重验算**：核算原胞体积 $|\mathbf a_1\cdot(\mathbf a_2\times\mathbf a_3)|=V_{\mathrm{conv}}/Z_{\mathrm{conv}}$（$Z_{\mathrm{conv}}$ 为惯用胞内格点数），确认惯用胞中所有格点都能写成 $\mathbf a_i$ 的**整数**线性组合，最后写出基元内各原子的分数坐标 $\vec{\tau}_\kappa$。
 
-Wigner–Seitz（WS）原胞的构造：选一个格点，连接周围格点，作连线的垂直平分面，取最靠近中心格点的封闭区域。等价地，它就是**空间中离中心格点比离其他任何格点都更近的点的集合（Voronoi 胞）**，天然满足无缝铺满全空间、只含 1 个格点且体积为 $\Omega$，并完整保留晶格点群对称性。必要时须计入次近邻格点才能把边界截完整——例如三维 FCC 仅靠 12 个最近邻就围成完整的菱形十二面体，而 BCC 的 8 个最近邻只围成八面体，必须再引入 6 个次近邻 $(\pm a,0,0),(0,\pm a,0),(0,0,\pm a)$ 截去六个尖角，才得到截角八面体。
+Wigner–Seitz（WS）原胞的构造：选一个格点，连接周围格点，作连线的垂直平分面，取最靠近中心格点的封闭区域。等价地，它就是==空间中离中心格点比离其他任何格点都更近的点的集合（Voronoi 胞）==，天然满足无缝铺满全空间、只含 1 个格点且体积为 $\Omega$，并完整保留晶格点群对称性。必要时须计入次近邻格点才能把边界截完整——例如三维 FCC 仅靠 12 个最近邻就围成完整的菱形十二面体，而 BCC 的 8 个最近邻只围成八面体，必须再引入 6 个次近邻 $(\pm a,0,0),(0,\pm a,0),(0,0,\pm a)$ 截去六个尖角，才得到截角八面体。
 
 惯用单胞突出晶格对称性，可能含多个格点。超胞由原胞或惯用单胞作整数倍扩展，便于描述缺陷、掺杂和计算模型。
 
@@ -103,7 +105,7 @@ Wigner–Seitz（WS）原胞的构造：选一个格点，连接周围格点，�
 
 ## 1.3 三种立方布拉维格子
 
-来源：S1，第 21–32 页。
+来源：S1，第 21–32 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 下表的 $a$ 均为惯用立方单胞的边长，且讨论单原子基元。
 
@@ -113,7 +115,7 @@ Wigner–Seitz（WS）原胞的构造：选一个格点，连接周围格点，�
 | BCC | 2 | $a^3/2$ | $\sqrt3a/2$（半体对角线） | 8 | $\sqrt3\pi/8\approx68.0\%$ | 截角八面体 |
 | FCC | 4 | $a^3/4$ | $a/\sqrt2$（半面对角线） | 12 | $\pi/(3\sqrt2)\approx74.0\%$ | 菱形十二面体 |
 
-其中硬球致密度按最近邻相切（球半径 $R=d_{\mathrm{NN}}/2$）计算：$\eta=Z\cdot\frac43\pi(d_{\mathrm{NN}}/2)^3/a^3$。配位数可直接从几何读出：SC 沿 $\pm x,\pm y,\pm z$ 共 6 个；BCC 体心连向立方体 8 个顶角；FCC 顶角在 $xy,yz,zx$ 三个坐标面内各有 4 个最近邻面心，共 $3\times4=12$ 个。
+其中硬球致密度按最近邻相切（球半径 $R=d_{\mathrm{NN}}/2$）计算：==$\eta=Z\cdot\frac43\pi(d_{\mathrm{NN}}/2)^3/a^3$==。配位数可直接从几何读出：SC 沿 $\pm x,\pm y,\pm z$ 共 6 个；BCC 体心连向立方体 8 个顶角；FCC 顶角在 $xy,yz,zx$ 三个坐标面内各有 4 个最近邻面心，共 $3\times4=12$ 个。
 
 **三种立方布拉维格子的原胞基矢到底怎么取？**（对照 S1 第 23、25、30 页）
 
@@ -129,11 +131,11 @@ $$
 $$
 
 - **SC（简立方）**：惯用胞仅含 $Z=1$ 个格点，本身就是原胞，直接沿立方体三条正交棱边取 $\mathbf a_1,\mathbf a_2,\mathbf a_3$，夹角 $90^\circ$，体积 $\Omega=a^3$。
-- **BCC（体心立方）**：惯用胞含 $Z=2$ 个格点（顶角 $8\times\frac18$ + 体心 $1$），故原胞体积必须为 $a^3/2$。
+- **BCC（体心立方）**：惯用胞含 $Z=2$ 个格点（顶角 $8\times\frac18$ + 体心 $1$），故==原胞体积必须为 $a^3/2$==。
     - **对称取法（最常用）**：把原点 $O$ 放在某立方体的**体心** $(\frac a2,\frac a2,\frac a2)$，向该立方体的三个顶点 $(0,a,a),(a,0,a),(a,a,0)$ 引矢量（完全等价地，把 $O$ 放在顶角 $(0,0,0)$，指向三个相邻立方体的体心 $(-\frac a2,\frac a2,\frac a2),(\frac a2,-\frac a2,\frac a2),(\frac a2,\frac a2,-\frac a2)$）。三基矢等长 $|\mathbf a_i|=\frac{\sqrt3}{2}a$（恰好等于最近邻距），两两夹角 $\arccos(-1/3)\approx109.47^\circ$，围成一个沿 $[111]$ 保持三重旋转对称的菱面体。
     - **体积与整数覆盖验算**：$\Omega=|\det[\mathbf a_1,\mathbf a_2,\mathbf a_3]|=\left(\frac a2\right)^3\cdot 4=\frac{a^3}{2}$；且三条惯用棱边恰为整数和 $\mathbf a_2+\mathbf a_3=a\hat{\mathbf x},\;\mathbf a_3+\mathbf a_1=a\hat{\mathbf y},\;\mathbf a_1+\mathbf a_2=a\hat{\mathbf z}$，原胞对顶角 $\mathbf a_1+\mathbf a_2+\mathbf a_3=\frac a2(1,1,1)$（对应 $O$ 取在 $(0,0,0)$ 时惯用胞的体心格点；若 $O$ 取在体心，则加上该矢量恰达立方体对顶角 $(a,a,a)$），表明所有 BCC 格点均可写成整系数线性组合。
     - **等价的非对称取法**：也可以取两条棱边加一条体心矢量 $\mathbf a'_1=a(1,0,0),\;\mathbf a'_2=a(0,1,0),\;\mathbf a'_3=\frac a2(1,1,1)$，其体积同样为 $a^3/2$，但破坏了三基矢的等价对称性；教材与课件采用对称取法，后续求 BCC 倒格子时只需一次循环置换即可立得 FCC。
-- **FCC（面心立方）**：惯用胞含 $Z=4$ 个格点（顶角 $8\times\frac18$ + 面心 $6\times\frac12$），故原胞体积必须为 $a^3/4$。
+- **FCC（面心立方）**：惯用胞含 $Z=4$ 个格点（顶角 $8\times\frac18$ + 面心 $6\times\frac12$），故==原胞体积必须为 $a^3/4$==。
     - **几何取法**：把原点 $O$ 放在惯用立方体的顶角 $(0,0,0)$，直接连向与该顶角共面的**三个最近邻面心**——$yz$ 面心 $(0,\frac a2,\frac a2)$、$xz$ 面心 $(\frac a2,0,\frac a2)$、$xy$ 面心 $(\frac a2,\frac a2,0)$。三基矢等长 $|\mathbf a_i|=a/\sqrt2$（最近邻距），两两夹角 $\arccos(1/2)=60^\circ$。
     - **体积与顶点验算**：$\Omega=\left(\frac a2\right)^3\cdot 2=\frac{a^3}{4}$；该菱面体原胞的 8 个顶点**全部落在单个惯用立方体上**——除 $O$ 与上述 3 个面心外，$\mathbf a_1+\mathbf a_2=(\frac a2,\frac a2,a)$、$\mathbf a_2+\mathbf a_3=(a,\frac a2,\frac a2)$、$\mathbf a_3+\mathbf a_1=(\frac a2,a,\frac a2)$ 恰好是其余 3 个面心，$\mathbf a_1+\mathbf a_2+\mathbf a_3=(a,a,a)$ 恰好是对顶角，胞内与棱面上不再含任何多余格点。
 
@@ -145,15 +147,15 @@ $$
 
 ## 1.4 晶向、晶面和密勒指数
 
-来源：S2，第 3–12 页。
+来源：S2，第 3–12 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 晶向 $[uvw]$ 表示与 $u\mathbf a+v\mathbf b+w\mathbf c$ 平行的方向，通常采用惯用单胞基矢并约成最小整数比。负指数用上横线，如 $[\bar110]$。
 
 晶面指数 $(hkl)$ 的截距法：
 
 1. 用所选晶胞的轴长为单位写出三个截距。
-2. 取倒数，平行于某轴时该项为 0。
-3. 化为最小整数比；通过原点的面先平移到同族另一平面。
+2. ==取倒数，平行于某轴时该项为 0==。
+3. ==化为最小整数比；通过原点的面先平移到同族另一平面==。
 
 截距 $(1,2,3)$ 取倒数得 $(1,\frac12,\frac13)$，通分去分母给出 $(632)$；截距 $(3,\infty,1)$ 取倒数得 $(\frac13,0,1)$，化简给出 $(103)$。若晶面过原点（如经过 $(0,0,0),(1,1,0),(0,0,1)$），可将其沿 $+\hat{\mathbf y}$ 平移一个单位，新截距为 $(-1,1,\infty)$，得 $(\bar110)$。
 
@@ -228,7 +230,7 @@ $$
 
 ## 1.6 七个晶系与十四种布拉维格子
 
-来源：S2，第 35–41 页。
+来源：S2，第 35–41 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 晶系按晶体点群分类；晶格系统按布拉维格子的对称性分类。「三方晶系」和「菱方格子」处在不同分类层次。
 
@@ -242,13 +244,13 @@ $$
 | 六方 | 一条六重轴或六重反演轴 | $a=b$，$\alpha=\beta=90^\circ,\gamma=120^\circ$ | 六方 P |
 | 立方 | 四条三重轴 | $a=b=c$，三轴互相垂直 | P、I、F |
 
-十四类的计数应按**晶格系统**进行：三斜 1、单斜 2、正交 4、四方 2、菱方 1、六方 1、立方 3，总数 14。**为何不是 $7\times4=28$ 种？** 因为许多中心化操作要么与已有格子等价、要么破坏晶系对称性：例如四方底心（C）把底面旋转 $45^\circ$ 取新轴后仍是更小的四方简单（P）格子，四方面心（F）旋转 $45^\circ$ 后等价于四方体心（I）；而立方仅在一对面上加底心（C）会破坏立方晶系必需的四条三重轴，直接退化为四方格子。晶胞参数的数值相等可能是偶然的，晶系最终由对称性决定。
+十四类的计数应按**晶格系统**进行：==三斜 1、单斜 2、正交 4、四方 2、菱方 1、六方 1、立方 3，总数 14==。**为何不是 $7\times4=28$ 种？** 因为许多中心化操作要么与已有格子等价、要么破坏晶系对称性：例如四方底心（C）把底面旋转 $45^\circ$ 取新轴后仍是更小的四方简单（P）格子，四方面心（F）旋转 $45^\circ$ 后等价于四方体心（I）；而立方仅在一对面上加底心（C）会破坏立方晶系必需的四条三重轴，直接退化为四方格子。晶胞参数的数值相等可能是偶然的，晶系最终由对称性决定。
 
 **课件例子订正**：S2 第 38 页将两个例子的格子类型对调了。α 石英属于三方晶系，具有六方 P 格子（常见空间群 $P3_121$ 或其手性伙伴 $P3_221$）；刚玉属于三方晶系，具有菱方 R 格子，空间群 $R\bar3c$。刚玉可以用六方轴描述惯用胞，这不把它的 R 格子变成 P 格子。核对来源：[AFLOW α 石英](https://aflow.org/prototype-encyclopedia/A2B_hP9_152_c_a-001/)与[AFLOW 刚玉](https://aflow.org/prototype-encyclopedia/A2B3_hR10_167_c_e-001/)；分类层次参考 [IUCr 命名说明](https://www.iucr.org/who-we-are/commissions/commission-on-crystallographic-nomenclature/published-reports/bravais)。
 
 ## 1.7 典型晶体结构
 
-来源：S1，第 36–39 页；S2，第 45–55 页。
+来源：S1，第 36–39 页；S2，第 45–55 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 下表的分数坐标以对应惯用胞为基准。「基元代表」表示在每个布拉维格点放置的原子组合。
 
@@ -267,7 +269,7 @@ CsCl 的体心位置与顶角位置原子不同，沿 $\frac a2(1,1,1)$ 平移�
 
 ![四种典型复式晶体结构对比：金刚石、岩盐、氯化铯与钙钛矿](../../assets/solid-state/typical-crystal-structures.png)
 
-**补充：密堆积与 HCP 原胞基矢**。等径硬球三维最密堆积有两种典型序列：FCC 沿 $[111]$ 为 ABCABC，六方密排（HCP）沿 $[0001]$ 为 ABAB，二者配位数都是 12，理想致密度均为 $\pi/(3\sqrt2)\approx74.05\%$。HCP 是**六方 P 布拉维格子加双原子基元**（不是第十五种布拉维格子，因为从 A 层平移到 B 层后近邻三角形取向相差 $60^\circ$，不能仅靠纯平移重合）：
+**补充：密堆积与 HCP 原胞基矢**。等径硬球三维最密堆积有两种典型序列：FCC 沿 $[111]$ 为 ABCABC，六方密排（HCP）沿 $[0001]$ 为 ABAB，二者配位数都是 12，理想致密度均为 $\pi/(3\sqrt2)\approx74.05\%$。HCP 是==**六方 P 布拉维格子加双原子基元**==（不是第十五种布拉维格子，因为从 A 层平移到 B 层后近邻三角形取向相差 $60^\circ$，不能仅靠纯平移重合）：
 
 - **原胞基矢**：取夹角 $120^\circ$ 的底面基矢与垂直 $c$ 轴，
 
@@ -282,7 +284,7 @@ CsCl 的体心位置与顶角位置原子不同，沿 $\frac a2(1,1,1)$ 平移�
 
 ## 1.8 倒格子
 
-来源：S3，第 15–25、34–35 页。
+来源：S3，第 15–25、34–35 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 **物理动机与定义**：晶体中的电子密度、静电势等周期物理量满足 $\rho(\mathbf r+\mathbf R)=\rho(\mathbf r)$。将其作三维平面波傅里叶展开 $\rho(\mathbf r)=\sum_{\mathbf G}\rho_{\mathbf G}e^{i\mathbf G\cdot\mathbf r}$，平移不变性要求每个允许波矢 $\mathbf G$ 满足
 
@@ -291,7 +293,7 @@ e^{i\mathbf G\cdot\mathbf R}=1\quad\text{对所有 }\mathbf R,
 \qquad\mathbf G=h\mathbf b_1+k\mathbf b_2+l\mathbf b_3\quad(h,k,l\in\mathbb Z).
 $$
 
-所有这些波矢的端点在波矢空间（倒易空间）也构成一个布拉维格子，称为**倒格子**。令 $\mathbf R=n_1\mathbf a_1+n_2\mathbf a_2+n_3\mathbf a_3$，上式对任意整数 $n_j$ 成立等价于倒易基矢满足对偶正交关系：
+所有这些波矢的端点在波矢空间（倒易空间）也构成一个布拉维格子，称为**倒格子**。令 $\mathbf R=n_1\mathbf a_1+n_2\mathbf a_2+n_3\mathbf a_3$，上式对任意整数 $n_j$ 成立等价于==倒易基矢满足对偶正交关系 $\mathbf b_i\cdot\mathbf a_j=2\pi\delta_{ij}$==：
 
 $$
 \mathbf b_i\cdot\mathbf a_j=2\pi\delta_{ij}.
@@ -316,7 +318,7 @@ $$
 \mathbf G_{hkl}\cdot\mathbf v_1=(h\mathbf b_1+k\mathbf b_2+l\mathbf b_3)\cdot\left(\frac{\mathbf a_1}{h}-\frac{\mathbf a_2}{k}\right)=2\pi-2\pi=0,\qquad \mathbf G_{hkl}\cdot\mathbf v_2=0,
 $$
 
-从而严格证明 $\mathbf G_{hkl}\perp(hkl)$。进一步，原点到该晶面的垂直距离即为任一截距矢量在单位法矢 $\hat{\mathbf n}=\mathbf G_{hkl}/|\mathbf G_{hkl}|$ 上的投影：
+从而严格证明 ==$\mathbf G_{hkl}\perp(hkl)$==。进一步，原点到该晶面的垂直距离即为任一截距矢量在单位法矢 $\hat{\mathbf n}=\mathbf G_{hkl}/|\mathbf G_{hkl}|$ 上的投影：
 
 $$
 d_{hkl}=\frac{\mathbf a_1}{h}\cdot\frac{\mathbf G_{hkl}}{|\mathbf G_{hkl}|}=\frac{2\pi}{|\mathbf G_{hkl}|}.
@@ -336,7 +338,7 @@ $$
 
 ## 1.9 立方格子的倒格子与第一布里渊区
 
-来源：S3，第 26–33、36–37 页。
+来源：S3，第 26–33、36–37 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 将 1.3 节的原始基矢代入叉乘公式。以 BCC 的 $\mathbf b_1$ 为例：$\mathbf a_2\times\mathbf a_3=\frac{a^2}{4}(1,-1,1)\times(1,1,-1)=\frac{a^2}{4}(0,2,2)=\frac{a^2}{2}(0,1,1)$，除以原胞体积 $\Omega=a^3/2$ 并乘 $2\pi$，立得
 
@@ -361,7 +363,7 @@ $$
 | BCC | FCC | $4\pi/a$ | 菱形十二面体 | $\Gamma(0,0,0),\;H(0,1,0),\;N(\frac12,\frac12,0),\;P(\frac12,\frac12,\frac12)$ |
 | FCC | BCC | $4\pi/a$ | 截角八面体 | $\Gamma(0,0,0),\;X(0,1,0),\;L(\frac12,\frac12,\frac12),\;W(\frac12,1,0),\;K(\frac34,\frac34,0),\;U(\frac14,1,\frac14)$ |
 
-第一布里渊区是倒格子中以原点 $\Gamma$ 为中心的 WS 原胞（各边界面即垂直平分倒格矢的布拉格平面 $2\mathbf k\cdot\mathbf G+G^2=0$），体积为 $(2\pi)^3/\Omega$。例如 FCC 的倒格子是边长 $4\pi/a$ 的 BCC：8 个最近邻倒格矢 $\frac{2\pi}{a}(\pm1,\pm1,\pm1)$ 的垂直平分面围成正八面体（对应 8 个六边形面，面心为 $L$），再被 6 个次近邻倒格矢 $\frac{2\pi}{a}(\pm2,0,0)$ 等截去 6 个尖角（对应 6 个正方形面，面心为 $X$），即得截角八面体。正格子 WS 原胞和第一布里渊区位于不同空间，BCC/FCC 两行的形状恰好互换，极易混淆。
+==第一布里渊区是倒格子中以原点 $\Gamma$ 为中心的 WS 原胞==（各边界面即垂直平分倒格矢的布拉格平面 $2\mathbf k\cdot\mathbf G+G^2=0$），体积为 $(2\pi)^3/\Omega$。例如 FCC 的倒格子是边长 $4\pi/a$ 的 BCC：8 个最近邻倒格矢 $\frac{2\pi}{a}(\pm1,\pm1,\pm1)$ 的垂直平分面围成正八面体（对应 8 个六边形面，面心为 $L$），再被 6 个次近邻倒格矢 $\frac{2\pi}{a}(\pm2,0,0)$ 等截去 6 个尖角（对应 6 个正方形面，面心为 $X$），即得截角八面体。正格子 WS 原胞和第一布里渊区位于不同空间，BCC/FCC 两行的形状恰好互换，极易混淆。
 
 ![立方晶系第一布里渊区三维构型与高对称点对比](../../assets/solid-state/fcc-bz.png)
 
@@ -369,7 +371,7 @@ $$
 
 ## 1.10 Bragg 条件、Laue 条件与 Ewald 球
 
-来源：S3，第 3–14 页；S4，第 4–19 页。
+来源：S3，第 3–14 页；S4，第 4–19 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 晶面的相邻散射波光程差为 $2d\sin\theta$，相长干涉要求
 
@@ -394,9 +396,9 @@ $$
 2\mathbf k\cdot\mathbf G+G^2=0\iff \mathbf k\cdot\left(-\frac{\mathbf G}{2}\right)=\left(\frac G2\right)^2.
 $$
 
-这表明若以原点 $O$ 为起点作波矢 $\mathbf k$，其终点必落在 $-\mathbf G$ 的垂直平分面（Bragg 面）上；等价地，在以 $C=-\mathbf k$ 为起点、$O$ 为终点的 Ewald 球构造中，球心 $C$ 必落在倒格矢 $+\mathbf G$ 的垂直平分面上。在等腰三角形 $\Delta COP$（两腰 $|\mathbf k|=|\mathbf k'|=2\pi/\lambda$、顶角为偏转角 $2\theta$）中，底边 $|\mathbf G|=2|\mathbf k|\sin\theta$；代入 $|\mathbf G|=2\pi n/d_{hkl}$（将 $n$ 级反射归入 $\mathbf G=n\mathbf G_{\min}$）即严格恢复 $2d_{hkl}\sin\theta=n\lambda$。
+这表明若以原点 $O$ 为起点作波矢 $\mathbf k$，其终点必落在 $-\mathbf G$ 的垂直平分面（Bragg 面）上；等价地，在以 $C=-\mathbf k$ 为起点、$O$ 为终点的 Ewald 球构造中，球心 $C$ 必落在倒格矢 $+\mathbf G$ 的垂直平分面上。在等腰三角形 $\Delta COP$（两腰 $|\mathbf k|=|\mathbf k'|=2\pi/\lambda$、顶角为偏转角 $2\theta$）中，==底边 $|\mathbf G|=2|\mathbf k|\sin\theta$ 与 $|\mathbf G|=2\pi n/d_{hkl}$ 联立即严格恢复 $2d_{hkl}\sin\theta=n\lambda$==。
 
-在倒易空间，Ewald 球中心位于 $C=-\mathbf k$、半径 $2\pi/\lambda$，且经过倒格子原点 $O$。固定入射方向时，落在球面上的倒格点满足衍射几何条件；还需结构因子非零。
+在倒易空间，==Ewald 球中心位于 $C=-\mathbf k$、半径 $2\pi/\lambda$，且经过倒格子原点 $O$==。固定入射方向时，落在球面上的倒格点满足衍射几何条件；还需结构因子非零。
 
 允许改变晶体取向时，可达倒格矢满足 $G\le4\pi/\lambda$，形成限域球。波长变短时，两种球的半径变大，但某一固定取向下实际亮斑数还取决于几何、探测范围和峰强。
 
@@ -408,9 +410,13 @@ $$
 | 转晶法／Weissenberg 法 | 单色 | 转动 | 让不同倒格点依次经过球面 |
 | 粉末法（补充） | 通常单色 | 大量随机取向晶粒 | 同一面间距的反射形成圆锥或环 |
 
+!!! exam "考点聚焦：Laue 法 vs Weissenberg 法的原理与对比"
+    - **Laue 法（劳厄法）**：使用**连续波长白光 X 射线**（$\lambda_{\min}\sim\lambda_{\max}$）照射**固定单晶**；在倒空间对应在原点 $O$ 处**内切**的两个极限 Ewald 球（半径分别为 $2\pi/\lambda_{\max}$ 与 $2\pi/\lambda_{\min}$）所夹区域，凡落入该区域内的倒格点均满足衍射条件；无需转动晶体，最适合快速测定**单晶取向与晶体对称性**（透射／背反射劳厄斑点），但因各斑点对应波长未知，难以直接精测晶格常数。
+    - **Weissenberg 法（魏森堡法，转晶法改进）**：使用**单色 X 射线**（固定单半径 Ewald 球）照射**匀速绕某晶轴转动的单晶**，使不同倒格点依次穿过 Ewald 球面；为避免普通转晶法中同一层线斑点重叠，采用金属狭缝屏蔽其它层线，并使圆柱底片与晶体转动**同步平移**，从而把二维倒易层点一一展开记录，可精确标定指标并测定**未知单晶结构与晶格参数**。
+
 ## 1.11 结构因子与消光
 
-来源：S4，第 20–27 页。
+来源：S4，第 20–27 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 将晶体电子密度写成各原子密度之和 $\rho(\mathbf r)=\sum_{\mathbf R,j}\rho_j(\mathbf r-\mathbf R-\vec{\tau}_j)$，作平移换元 $\mathbf r'=\mathbf r-\mathbf R-\vec{\tau}_j$ 后，总散射振幅严格分解为晶格求和与胞内原子求和的乘积：
 
@@ -429,7 +435,7 @@ e^{-2\pi i(hx_j+ky_j+lz_j)},\qquad
 I_{hkl}\propto|S_{hkl}|^2.
 $$
 
-**为何单原子 BCC / FCC 会出现「消光」？** 如果用**原胞**基矢指标化，单原子 BCC/FCC 原胞内只有 1 个原子（$S=f$ 恒不为零）。但实验上习惯按**惯用立方胞**指标化，这相当于把 BCC/FCC 看成「SC 格子 + 2 原子/4 原子基元」；其惯用倒格子网格点比真正的 FCC/BCC 倒格子多出 2 倍或 4 倍，而**中心化消光正是精确消掉那些不属于真正倒格子的多余网格点**！将惯用胞内原子坐标分别代入：
+**为何单原子 BCC / FCC 会出现「消光」？** 如果用**原胞**基矢指标化，单原子 BCC/FCC 原胞内只有 1 个原子（$S=f$ 恒不为零）。但实验上习惯按**惯用立方胞**指标化，这相当于把 BCC/FCC 看成「SC 格子 + 2 原子/4 原子基元」；其惯用倒格子网格点比真正的 FCC/BCC 倒格子多出 2 倍或 4 倍，而==**中心化消光正是精确消掉那些不属于真正倒格子的多余网格点**==！将惯用胞内原子坐标分别代入：
 
 - SC：$(0,0,0)$；
 - BCC：$(0,0,0),(\frac12,\frac12,\frac12)$；
@@ -469,6 +475,13 @@ $$
 
 全偶强度正比于 $16|f_{\mathrm{Na}}+f_{\mathrm{Cl}}|^2$，全奇正比于 $16|f_{\mathrm{Na}}-f_{\mathrm{Cl}}|^2$。不同原子的散射因子通常不同，因此全奇峰并不普遍消失；但对于等电子离子晶体 **KCl**（$\mathrm K^+$ 与 $\mathrm{Cl}^-$ 均含 18 个电子，$f_{\mathrm K^+}\approx f_{\mathrm{Cl}^-}$），全奇峰（如 $(111)$）在 XRD 中几乎完全消失，图谱外观酷似简单立方（晶格常数减半为 $a/2$）。
 
+!!! exam "考点聚焦：常见结构消光判据速记（按惯用立方胞指标）"
+    - **单原子 SC**：无中心化消光，==全部非零 $(hkl)$ 均允许==（$S=f$）。
+    - **单原子 BCC**：==$h+k+l$ 为偶数允许，奇数消光==（$S=2f$ 或 $0$）。
+    - **单原子 FCC**：==$h,k,l$ 全奇或全偶允许，奇偶混合消光==（$S=4f$ 或 $0$）。
+    - **金刚石（FCC + $(1/4,1/4,1/4)$ 双原子基元）**：先满足 FCC 全奇／全偶，再乘 $[1+e^{-i\pi(h+k+l)/2}]$——全奇允许（$|S|^2=32f^2$）；全偶且 $h+k+l=4n$ 允许（$|S|^2=64f^2$）；全偶且 $h+k+l=4n+2$ 消光（如 $(200)$ 消光）。
+    - **NaCl 型（FCC + $(1/2,0,0)$ 异种双原子基元）**：先满足 FCC 全奇／全偶，全偶峰 $I\propto 16|f_++f_-|^2$，全奇峰 $I\propto 16|f_+-f_-|^2$（等电子晶体如 KCl 因 $f_{\mathrm K^+}\approx f_{\mathrm{Cl}^-}$ 致全奇峰近乎消失）。
+
 ## 1.12 晶体结构的实验研究方法
 
 来源：S4，第 28–56 页。
@@ -495,7 +508,7 @@ STM 的距离敏感性可写为 $I\propto e^{-2\kappa z}$，其中 $z$ 为针尖
 
 先独立作答，再展开答案核对。
 
-<!-- quiz:q01,q02,q03,q04,q05 -->
+<!-- quiz:q01,q02,q03,q04,q05,q59 -->
 
 [对应练习与检查方向](exercises.md#ex-01) · [全部闭卷自测](review.md#self-test)
 

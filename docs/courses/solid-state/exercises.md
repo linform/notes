@@ -8,11 +8,11 @@ tags:
 
 # 习题与解析
 
-[返回课程概览](index.md) · [复习速查](review.md) · [原始课件索引](index.md#course-sources)
+[返回课程概览](index.md) · [**期末考点地图**](review.md#exam-map) · [声子/能带计算套路](review.md#calc-patterns) · [原始课件索引](index.md#course-sources)
 
 <div class="notes-section-jump" markdown="1">
 
-**按章定位**：[题目索引](#homework-index) · [第一章（例 1–3）](#ex-01) · [第二章（例 4–5）](#ex-04) · [第三章（例 6）](#ex-06) · [第四章（例 7–8）](#ex-07) · [第五章（例 11–12）](#ex-11) · [第六章（例 13–17）](#ex-13) · [第七章（例 18–20）](#ex-18) · [预习与课堂练习](#preparation-tasks) · [补充练习（例 9–10）](#extra-practice)
+**按章定位**：[题目索引](#homework-index) · [第一章（例 1–3）](#ex-01) · [第二章（例 4–5）](#ex-04) · [第三章 · 声子计算（例 6）](#ex-06) · [第四章 · 能带计算（例 7–8）](#ex-07) · [补充能带/统计计算（例 9–10）](#extra-practice) · [第五章（例 11–12）](#ex-11) · [第六章（例 13–17）](#ex-13) · [第七章 · 磁矩计算（例 18–20）](#ex-18) · [预习与课堂练习](#preparation-tasks)
 
 </div>
 
@@ -26,20 +26,21 @@ tags:
 
 逐页核对全部 S1–S25 课件（1,208 页）及官方《作业参考答案》（A1，28 页）中的明确作业与课后习题。第一至四章的 7 组作业（**例 1–8**）已逐题与官方参考答案核对一致；第五至七章新增的需上交作业与课后习题依次整理为**例 11–20**（保留原补充练习 **例 9–10** 的稳定编号与锚点）。以下页码均为幻灯片序号。
 
-| 课件与页码 | 原课件标注 | 本页题目与覆盖内容 |
+| 课件与页码 | 原课件标注 | 本页题目、考点标签与覆盖内容 |
 | --- | --- | --- |
 | [S2，第 34 页](../../assets/solid-state/slides/s02.pptx) · A1 第 1–3 页 | 课后作业，需上交（已核对官方答案） | [例 1](#ex-01)：晶体学限制、准晶五重对称、正四面体群的全部操作 |
-| [S3，第 14 页](../../assets/solid-state/slides/s03.pptx) · A1 第 4–5 页 | 作业，需要上交（已核对官方答案） | [例 2](#ex-02)：Al 面间距、Fe 晶格常数 |
-| [S3，第 33 页](../../assets/solid-state/slides/s03.pptx) · A1 第 6–8 页 | 作业，需要上交（已核对官方答案） | [例 3](#ex-03)：FCC／BCC 倒格子及正倒晶格常数关系 |
-| [S5，第 27 页](../../assets/solid-state/slides/s05.pptx) · A1 第 9–12 页 | 作业，需要上交（已核对官方答案） | [例 4](#ex-04)：一维马德隆常数；[例 5](#ex-05)：KCl 压缩压力 |
-| [S8，第 43 页](../../assets/solid-state/slides/s08.pptx) · A1 第 13–18 页 | 作业，需要上交（已核对官方答案） | [例 6](#ex-06)：群速度、德拜态密度与截止、平均能量、热容及高低温极限 |
-| [S10，第 29 页](../../assets/solid-state/slides/s10.pptx)；[S11，第 19 页](../../assets/solid-state/slides/s11.pptx) · A1 第 19–25 页 | 作业，同题重复（已核对官方答案及变式） | [例 7](#ex-07)：中心方程全部非零非对角元、开隙原因、位置、分支与大小 |
-| [S13，第 20 页](../../assets/solid-state/slides/s13.pptx) · A1 第 26–28 页 | 作业（已核对官方答案） | [例 8](#ex-08)：三个 p 轨道色散及 Γ、X、M 点的能量顺序和简并 |
-| S15，第 62 页（本地课件） | 作业（需要上交） | [例 11](#ex-11)：液体 $^3\mathrm{He}$ 费米能与费米温度；[例 12](#ex-12)：二维正方形电子态密度与费米能 |
+| [S3，第 14 页](../../assets/solid-state/slides/s03.pptx) · A1 第 4–5 页 | 作业，需要上交（已核对官方答案） | [例 2](#ex-02) <span class="notes-badge notes-badge--calc">计算重点</span>：Al 面间距、Fe 晶格常数（布拉格定律 + 立方消光） |
+| [S3，第 33 页](../../assets/solid-state/slides/s03.pptx) · A1 第 6–8 页 | 作业，需要上交（已核对官方答案） | [例 3](#ex-03) <span class="notes-badge notes-badge--calc">计算重点</span>：FCC／BCC 倒格子及正倒晶格常数关系 |
+| [S5，第 27 页](../../assets/solid-state/slides/s05.pptx) · A1 第 9–12 页 | 作业，需要上交（已核对官方答案） | [例 4](#ex-04) <span class="notes-badge notes-badge--calc">计算重点</span>：一维马德隆常数；[例 5](#ex-05) <span class="notes-badge notes-badge--calc">计算重点</span>：KCl 压缩压力与平衡条件 |
+| [S8，第 43 页](../../assets/solid-state/slides/s08.pptx) · A1 第 13–18 页 | 作业，需要上交（已核对官方答案） | [例 6](#ex-06) <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">声子计算</span>：群速度、德拜态密度与截止、平均能量、热容及高低温极限 |
+| [S10，第 29 页](../../assets/solid-state/slides/s10.pptx)；[S11，第 19 页](../../assets/solid-state/slides/s11.pptx) · A1 第 19–25 页 | 作业，同题重复（已核对官方答案及变式） | [例 7](#ex-07) <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">能带计算</span>：中心方程全部非零非对角元、开隙原因、位置、分支与大小 |
+| [S13，第 20 页](../../assets/solid-state/slides/s13.pptx) · A1 第 26–28 页 | 作业（已核对官方答案） | [例 8](#ex-08) <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">能带计算</span>：紧束缚三个 p 轨道色散及 Γ、X、M 点的能量顺序和简并 |
+| 第四章补充计算（配套 S12–S13） | 补充能带与统计计算题 | [例 9](#ex-09) <span class="notes-badge notes-badge--calc">能带计算</span>：由电子密度估算费米温度与电子热容；[例 10](#ex-10) <span class="notes-badge notes-badge--calc">能带计算</span>：紧束缚链带宽、有效质量与布洛赫振荡 |
+| S15，第 62 页（本地课件） | 作业（需要上交） | [例 11](#ex-11) <span class="notes-badge notes-badge--calc">统计计算</span>：液体 $^3\mathrm{He}$ 费米能与费米温度；[例 12](#ex-12) <span class="notes-badge notes-badge--calc">能带计算</span>：二维正方形电子态密度与费米能 |
 | S16，第 60 页（本地课件） | 习题：弛豫时间 $\tau$ | [例 13](#ex-13)：Drude 模型无碰撞几率、碰撞间隔分布与平均时间证明 |
-| S17，第 42 页（本地课件） | 习题 1–2 | [例 14](#ex-14)：玻尔兹曼弛豫时间意义与相空间平衡分布 $f_0(\mathbf r,\mathbf v)$（含课件笔误订正） |
-| S18，第 85 页（本地课件） | 习题 1–3 | [例 15](#ex-15)：霍尔效应家族；[例 16](#ex-16)：SHE/ISHE 实验探测；[例 17](#ex-17)：磁阻效应总结 |
-| S20，第 39 页（本地课件） | 习题 1.1–1.2 | [例 18](#ex-18)：洪德法则算 $\mathrm{Cr^{3+}, Fe^{2+}, Nd^{3+}, Tb^{3+}}$ 磁矩；[例 19](#ex-19)：推导朗德 $g$ 因子（选做） |
+| S17，第 42 页（本地课件） | 习题 1–2 | [例 14](#ex-14) <span class="notes-badge notes-badge--exam">期末重点</span>：玻尔兹曼弛豫时间物理意义与相空间平衡分布 $f_0(\mathbf r,\mathbf v)$ |
+| S18，第 85 页（本地课件） | 习题 1–3 | [例 15](#ex-15)：霍尔效应家族；[例 16](#ex-16)：SHE/ISHE 探测；[例 17](#ex-17)：磁阻效应总结 <span class="notes-badge notes-badge--ext">拓展</span> |
+| S20，第 39 页（本地课件） | 习题 1.1–1.2 | [例 18](#ex-18) <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">磁矩计算</span>：洪德法则算 $\mathrm{Cr^{3+}, Fe^{2+}, Nd^{3+}, Tb^{3+}}$ 磁矩；[例 19](#ex-19) <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">磁矩计算</span>：推导朗德 $g$ 因子 |
 | S21，第 24 页（本地课件） | 习题 3.1 | [例 20](#ex-20)：金属 Cu 四种抗磁磁化率文献数据的物理意义与单位制换算 |
 
 例 1–8 的主要推导和数值答案已与官方《作业参考答案》（A1）核对无误；例 11–20 的解析为本笔记独立推导与数值验算。作业中用到的模型前提、单位制与参数符号均在各题说明。
@@ -160,7 +161,7 @@ $$
 
 ## 例 2　由衍射角求面间距与晶格常数
 
-来源：[S3](../../assets/solid-state/slides/s03.pptx)，第 14 页「作业（需要上交）」第 1 题。
+来源：[S3](../../assets/solid-state/slides/s03.pptx)，第 14 页「作业（需要上交）」第 1 题。 · <span class="notes-badge notes-badge--calc">计算重点</span>
 
 **题目**
 
@@ -224,7 +225,7 @@ $$
 
 ## 例 3　证明 FCC 的倒格子是 BCC
 
-来源：[S3](../../assets/solid-state/slides/s03.pptx)，第 33 页「作业（需要上交）」第 2 题。
+来源：[S3](../../assets/solid-state/slides/s03.pptx)，第 33 页「作业（需要上交）」第 2 题。 · <span class="notes-badge notes-badge--calc">计算重点</span>
 
 **题目**
 
@@ -331,7 +332,7 @@ $$
 
 ## 例 4　一维交替离子链的马德隆常数
 
-来源：[S5，第 27 页第 1 题](../../assets/solid-state/slides/s05.pptx)（需要上交）。
+来源：[S5，第 27 页第 1 题](../../assets/solid-state/slides/s05.pptx)（需要上交）。 · <span class="notes-badge notes-badge--calc">计算重点</span>
 
 **题目**：证明一价正、负离子等间距交替排列的一维晶格，其马德隆常数为 $2\ln2$。
 
@@ -358,7 +359,7 @@ $$
 
 ## 例 5　压缩 KCl 晶格常数 1% 需要的压力
 
-来源：[S5，第 27 页第 2 题](../../assets/solid-state/slides/s05.pptx)（需要上交）；模型见该课件第 23–25 页。
+来源：[S5，第 27 页第 2 题](../../assets/solid-state/slides/s05.pptx)（需要上交）；模型见该课件第 23–25 页。 · <span class="notes-badge notes-badge--calc">计算重点</span>
 
 **题目**：挤压 KCl 晶体，多大压强可使其晶格常数减小 $1\%$？已知平衡时最近邻 K、Cl 离子距离 $r_0=0.314\ \mathrm{nm}$，马德隆常数 $M=1.75$，重叠排斥能指数 $n=9$。使用课件的离子晶体结合能模型，并由 FCC 原胞体积与 $r$ 的关系求导。
 
@@ -426,7 +427,7 @@ $$
 
 ## 例 6　一维单原子链的德拜热容
 
-来源：[S8](../../assets/solid-state/slides/s08.pptx)，第 43 页，「作业（需要上交）」。最近邻链的模型约定见 S6，第 7–10 页及 S7，第 3 页。
+来源：[S8](../../assets/solid-state/slides/s08.pptx)，第 43 页，「作业（需要上交）」。最近邻链的模型约定见 S6，第 7–10 页及 S7，第 3 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">声子计算</span>
 
 **题目**：一维简单晶格的晶格常数为 $a$，原子质量为 $m$，原子数为 $N$，原子间两体势为
 
@@ -568,7 +569,7 @@ $$
 
 ## 例 7　二维周期势：找耦合、找简并、再求分裂
 
-来源：[S10](../../assets/solid-state/slides/s10.pptx)，第 29 页；[S11](../../assets/solid-state/slides/s11.pptx)，第 19 页。两页为同一道作业，合并解析。
+来源：[S10](../../assets/solid-state/slides/s10.pptx)，第 29 页；[S11](../../assets/solid-state/slides/s11.pptx)，第 19 页。两页为同一道作业，合并解析。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">能带计算</span>
 
 **题目**：晶格常数为 $a$ 的二维正方晶格具有周期势
 
@@ -702,7 +703,7 @@ $$
 
 ## 例 8　简单立方三个 p 轨道的能量顺序
 
-来源：[S13](../../assets/solid-state/slides/s13.pptx)，第 20 页，「作业：简单立方格子的 p 轨道能带」；跃迁符号见第 19 页。
+来源：[S13](../../assets/solid-state/slides/s13.pptx)，第 20 页，「作业：简单立方格子的 p 轨道能带」；跃迁符号见第 19 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">能带计算</span>
 
 **题目**：晶格常数为 $a$ 的简单立方晶格，每格点有 $p_x,p_y,p_z$ 三个轨道。在位修正 $t_0=0$，沿轨道轴向的最近邻跃迁为 $t_1$，垂直方向为 $t_2$。推导三条能带，讨论 $\Gamma=(0,0,0)$、$X=(\pi/a,0,0)$、$M=(\pi/a,\pi/a,0)$ 的能量顺序与简并性。
 
@@ -860,7 +861,7 @@ $$
 
 ## 例 11　液体 ³He 的费米能量与费米温度
 
-来源：S15，第 62 页「作业（需要上交）」第 1 题。
+来源：S15，第 62 页「作业（需要上交）」第 1 题。 · <span class="notes-badge notes-badge--calc">统计计算</span>
 
 **题目**：$^3\mathrm{He}$ 是自旋为 $1/2$ 的费米子。在绝对零度附近，液体 $^3\mathrm{He}$ 的密度为 $0.081\ \mathrm{g/cm^3}$。计算其费米能量以及费米温度。
 
@@ -894,7 +895,7 @@ $$
 
 ## 例 12　二维正方形电子气的态密度与费米能
 
-来源：S15，第 62 页「作业（需要上交）」第 2 题。
+来源：S15，第 62 页「作业（需要上交）」第 2 题。 · <span class="notes-badge notes-badge--calc">能带计算</span>
 
 **题目**：边长为 $L$ 的二维正方形中有 $N$ 个电子，电子能量满足 $E = \frac{\hbar^2}{2m}(k_x^2 + k_y^2)$。求：（1）电子态密度（考虑自旋）；（2）该系统的费米能（只考虑绝对零度）。
 
@@ -964,7 +965,7 @@ $$
 
 ## 例 14　玻尔兹曼弛豫时间的物理意义与相空间平衡分布
 
-来源：S17，第 42 页「习题 1–2」。
+来源：S17，第 42 页「习题 1–2」。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 **题目**：
 1. 在 Boltzmann 方程的弛豫时间近似中，弛豫时间 $\tau$ 代表什么物理意义？
@@ -1050,7 +1051,7 @@ $$
 
 ## 例 18　按洪德法则计算 Cr³⁺、Fe²⁺、Nd³⁺、Tb³⁺ 离子磁矩
 
-来源：S20，第 39 页「习题 1.1」。
+来源：S20，第 39 页「习题 1.1」。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">磁矩计算</span>
 
 **题目**：按照洪德法则计算 $\mathrm{Cr^{3+}}$、$\mathrm{Fe^{2+}}$、$\mathrm{Nd^{3+}}$、$\mathrm{Tb^{3+}}$ 四种离子的基态量子数 $(S, L, J)$、朗德因子 $g_J$ 与有效磁矩。
 
@@ -1086,7 +1087,7 @@ $$
 
 ## 例 19　推导朗德 g 因子与原子有效磁矩公式（选做）
 
-来源：S20，第 39 页「习题 1.2（选做）」。
+来源：S20，第 39 页「习题 1.2（选做）」。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">磁矩计算</span>
 
 **题目**：证明 $\mu_J = g_J\sqrt{J(J+1)}\,\mu_B$，且 $g_J = 1 + \frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)} = \frac{3}{2} + \frac{S(S+1)-L(L+1)}{2J(J+1)}$。
 

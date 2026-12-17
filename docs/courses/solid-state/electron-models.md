@@ -20,13 +20,15 @@ tags:
 
     **对照阅读**：自由电子及近似：Simon 的 Drude / Sommerfeld 模型；更系统的理论背景见 Göhmann。
 
-    [Simon 官方全文 PDF](references.md#simon) · [Göhmann 全文 PDF](references.md#gohmann) · [全部课件](index.md#course-sources)
+    **期末考查重点**：本单元重点集中在 **4.1 节**（定态薛定谔方程与能带理论常用的三大近似及其物理意义）；4.2–4.5 为量子基础铺垫。
+
+    [期末考点地图](review.md#exam-map) · [Simon 官方全文 PDF](references.md#simon) · [Göhmann 全文 PDF](references.md#gohmann) · [全部课件](index.md#course-sources)
 
 <!-- course:body -->
 
 ## 4.1 多体哈密顿量与三种近似
 
-来源：S9，第 4–16、30 页。
+来源：S9，第 4–16、30 页 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 电子坐标为 $\mathbf r_i$，原子核坐标为 $\mathbf R_I$，原子核电荷为 $Z_Ie$。与课件 S9（第 5、6、9、12–13、30 页）一致，以下非相对论库仑哈密顿量采用**高斯 CGS 静电单位**（库仑势能项不写 $\frac{1}{4\pi\varepsilon_0}$）：
 
@@ -42,15 +44,15 @@ $$
 
 （换算至 SI 制时，只需将三个库仑势能项中的 $e^2$ 替换为 $\frac{e^2}{4\pi\varepsilon_0}$；S9 原课件将电—核吸引项误印为 $+$ 号，此处已按吸引作用订正为 $-$ 号。）电子—核项为负，电子—电子与核—核项为正。两个 $1/2$ 避免重复计数，求和排除同一粒子的自相互作用。
 
-**Born–Oppenheimer 近似**：由于电子与原子核的质量比极小（$m_e/M_I\sim 10^{-4}\text{–}10^{-5}\ll 1$），电子运动的特征速率远高于原子核振动速率（$v_e\gg v_I$），因而时间尺度清晰分离：电子几乎能瞬时弛豫到当前核构型 $\mathbf R=\{\mathbf R_I\}$ 对应的本征态上。将总波函数近似写为
+**Born–Oppenheimer 近似**：==由于电子与原子核的质量比极小（$m_e/M_I\sim 10^{-4}\text{–}10^{-5}\ll 1$），电子运动的特征速率远高于原子核振动速率（$v_e\gg v_I$）==，因而时间尺度清晰分离：电子几乎能瞬时弛豫到当前核构型 $\mathbf R=\{\mathbf R_I\}$ 对应的本征态上。将总波函数近似写为
 
 $$
 \Phi(\mathbf r,\mathbf R)\approx\Psi_\alpha(\mathbf r;\mathbf R)\Xi_\alpha(\mathbf R),
 $$
 
-代入总定态薛定谔方程 $\hat H\Phi=\mathcal E\Phi$，并忽略核动能算符 $\hat{\mathbf P}_I^2/(2M_I)$ 作用在电子波函数参数依赖上的**非绝热耦合项**（即涉及 $\nabla_{\mathbf R_I}\Psi_\alpha$ 与 $\nabla_{\mathbf R_I}^2\Psi_\alpha$ 的项），问题解耦为两步：
+代入总定态薛定谔方程 $\hat H\Phi=\mathcal E\Phi$，并==忽略核动能算符作用在电子波函数参数依赖上的非绝热耦合项==（即涉及 $\nabla_{\mathbf R_I}\Psi_\alpha$ 与 $\nabla_{\mathbf R_I}^2\Psi_\alpha$ 的项），问题解耦为两步：
 
-1. **电子方程**（固定核坐标 $\mathbf R$ 作为参数，先求电子态与能量面 $E_\alpha(\mathbf R)$）：
+1. **电子方程**（==固定核坐标 $\mathbf R$ 作为参数，先求电子态与能量面 $E_\alpha(\mathbf R)$==）：
 
 $$
 \hat H_e(\mathbf R)\Psi_\alpha(\mathbf r;\mathbf R)=E_\alpha(\mathbf R)\Psi_\alpha(\mathbf r;\mathbf R),
@@ -66,11 +68,11 @@ $$
 
 这一近似本身仍保留核的量子力学处理；将核运动进一步写为经典牛顿方程是额外近似，低温声子热容仍需要对核振动模式量子化。
 
-**平均场／独立电子近似**：电子间的两体库仑排斥 $\frac12\sum_{i\ne j}\frac{e^2}{|\mathbf r_i-\mathbf r_j|}$ 将 $N_e\sim 10^{23}$ 个电子耦合在一起，使多体电子方程成为不可分离的 $3N_e$ 维耦合偏微分方程。平均场近似用单一电子坐标的有效势 $V_{\mathrm{eff}}(\mathbf r)$（概括离子实吸引与其余电子的平均静电／交换关联作用，详见 4.22–4.24 节的 Hartree、Hartree–Fock 与 Kohn–Sham 理论）替代显式两体耦合，将问题降维为单粒子轨道方程；同时，费米子反对称性与交换关联效应仍须在相应理论中计入。
+**平均场／独立电子近似**：电子间的两体库仑排斥 $\frac12\sum_{i\ne j}\frac{e^2}{|\mathbf r_i-\mathbf r_j|}$ 将 $N_e\sim 10^{23}$ 个电子耦合在一起，使多体电子方程成为不可分离的 $3N_e$ 维耦合偏微分方程。==平均场近似用单一电子坐标的有效势 $V_{\mathrm{eff}}(\mathbf r)$ 替代显式两体耦合，将问题降维为单粒子轨道方程==（有效势概括离子实吸引与其余电子的平均静电／交换关联作用，详见 4.22–4.24 节的 Hartree、Hartree–Fock 与 Kohn–Sham 理论）；同时，费米子反对称性与交换关联效应仍须在相应理论中计入。
 
-**周期场近似**：若布拉维晶格上的原子核处于静态周期平衡位置，其离子实势与自洽平均电子密度均具有晶格平移周期性，因而有效单电子势满足 $V_{\mathrm{eff}}(\mathbf r+\mathbf R)=V_{\mathrm{eff}}(\mathbf r)$。缺陷、表面和瞬时晶格振动会破坏这一理想周期性。
+**周期场近似**：若布拉维晶格上的原子核处于静态周期平衡位置，其离子实势与自洽平均电子密度均具有晶格平移周期性，因而==有效单电子势满足晶格平移周期性 $V_{\mathrm{eff}}(\mathbf r+\mathbf R)=V_{\mathrm{eff}}(\mathbf r)$==。缺陷、表面和瞬时晶格振动会破坏这一理想周期性。
 
-最终得到
+最终得到==周期有效势中的单电子定态薛定谔方程==
 
 $$
 \left[-\frac{\hbar^2}{2m_e}\nabla^2+V_{\mathrm{eff}}(\mathbf r)\right]

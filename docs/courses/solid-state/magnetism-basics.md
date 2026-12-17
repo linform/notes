@@ -23,7 +23,9 @@ tags:
 
     **对照阅读**：Stephen Blundell, *Magnetism in Condensed Matter* 第 1–2 章；J. M. D. Coey, *Magnetism and Magnetic Materials* 第 1–4 章；姜寿亭、李卫《凝聚态磁性物理》；Kittel 第 11 章。
 
-    [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
+    **期末考查重点**：**7.2 节（原子与离子磁矩、角动量、洪德法则与朗德 $g$ 因子）**，以及 **7.3–7.4 节（抗磁、局域顺磁、泡利顺磁与朗道抗磁的磁化率 $\chi(T)$ 关系）**。
+
+    [期末考点地图](review.md#exam-map) · [磁有序与磁化率总表](review.md#magnetism-chi-summary) · [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
 
 <!-- course:body -->
 
@@ -92,13 +94,13 @@ $$
 
 ## 7.2 原子磁矩、洪德法则与朗德 g 因子
 
-来源：S20，第 6–38 页。
+来源：S20，第 6–38 页。 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
 由于质子质量比电子大近 2000 倍，原子核磁矩比电子磁矩小 3 个量级，宏观固体磁性主要由**未填满电子壳层**的电子磁矩决定（满壳层总轨道与总自旋角动量均为零，对永久磁矩无贡献）。
 
 ### 轨道磁矩、自旋磁矩与角动量耦合
 
-经典环流磁矩 $\mu = IA = (-e/T)(\pi r^2) = -\frac{e}{2m_e}L$（利用 $L = 2\pi m_e r^2/T$），由此给出单电子轨道旋磁比 $\boldsymbol\mu_l = -\frac{e}{2m_e}\mathbf L = -g_l \mu_B \mathbf l$（$g_l = 1$）；而电子自旋具有反常旋磁比 $g_s \approx 2$（Dirac 相对论方程给出精确值 2，QED 修正至 $2.0023$）：
+经典环流磁矩 $\mu = IA = (-e/T)(\pi r^2) = -\frac{e}{2m_e}L$（利用 $L = 2\pi m_e r^2/T$），由此给出==单电子轨道旋磁比 $\boldsymbol\mu_l = -\frac{e}{2m_e}\mathbf L = -g_l \mu_B \mathbf l$（$g_l = 1$）；而电子自旋具有反常旋磁比 $g_s \approx 2$==（Dirac 相对论方程给出精确值 2，QED 修正至 $2.0023$）：
 
 $$
 \boldsymbol\mu_L = -\mu_B \frac{\mathbf L}{\hbar},\qquad
@@ -115,16 +117,16 @@ $$
 
 确定 L–S 耦合下孤立原子/离子未满支壳层的基态量子数 $(S, L, J)$：
 
-1. **最大自旋法则**：在泡利不相容原理允许范围内，使总自旋量子数 $S$ 取**最大值**（电子尽量分占不同轨道且自旋平行，电子云空间反对称、互距最远，降低库仑排斥能）。
-2. **最大轨道角动量法则**：在满足法则 1 的前提下，使总轨道角动量量子数 $L$ 取**最大值**（电子同向绕核运动，减少迎面相遇概率，进一步降低库仑排斥）。
+1. ==**最大自旋法则**：在泡利不相容原理允许范围内，使总自旋量子数 $S$ 取**最大值**==（电子尽量分占不同轨道且自旋平行，电子云空间反对称、互距最远，降低库仑排斥能）。
+2. ==**最大轨道角动量法则**：在满足法则 1 的前提下，使总轨道角动量量子数 $L$ 取**最大值**==（电子同向绕核运动，减少迎面相遇概率，进一步降低库仑排斥）。
 3. **总角动量耦合方向法则**（源于自旋轨道耦合 $\hat H_{\mathrm{so}} = \lambda\,\mathbf L\cdot\mathbf S$）：
-   - 壳层电子数**不超过半满**时，单电子耦合常数 $\xi > 0$ 使 $\lambda > 0$，要求 $\mathbf L$ 与 $\mathbf S$ 反平行以降低能量，故 $J = |L - S|$（如 $\mathrm{Nd^{3+}}\;4f^3$：$S=3/2, L=6 \implies J = 9/2$）；
-   - 壳层电子数**超过半满**时，按正空穴等效导致有效 $\lambda < 0$，倾向平行耦合，故 $J = L + S$（如 $\mathrm{Fe^{2+}}\;3d^6$：$S=2, L=2 \implies J = 4$）；
+   - 壳层电子数**不超过半满**时，单电子耦合常数 $\xi > 0$ 使 $\lambda > 0$，要求 $\mathbf L$ 与 $\mathbf S$ 反平行以降低能量，故 ==$J = |L - S|$==（如 $\mathrm{Nd^{3+}}\;4f^3$：$S=3/2, L=6 \implies J = 9/2$）；
+   - 壳层电子数**超过半满**时，按正空穴等效导致有效 $\lambda < 0$，倾向平行耦合，故 ==$J = L + S$==（如 $\mathrm{Fe^{2+}}\;3d^6$：$S=2, L=2 \implies J = 4$）；
    - 恰好半满时 $L = 0$，故 $J = S$。
 
 ### 朗德 g 因子（Landé g-factor）推导
 
-因 $g_s = 2 \ne g_l = 1$，总磁矩 $\boldsymbol\mu = -\mu_B(\mathbf L + 2\mathbf S)/\hbar = -\mu_B(\mathbf J + \mathbf S)/\hbar$ **不与总角动量 $\mathbf J$ 共线**，而是绕 $\mathbf J$ 快速进动。静态实验观测到的是总磁矩沿 $\mathbf J$ 方向的矢量投影：
+因 $g_s = 2 \ne g_l = 1$，总磁矩 $\boldsymbol\mu = -\mu_B(\mathbf L + 2\mathbf S)/\hbar = -\mu_B(\mathbf J + \mathbf S)/\hbar$ **不与总角动量 $\mathbf J$ 共线**，而是绕 $\mathbf J$ 快速进动。静态实验观测到的是==总磁矩沿 $\mathbf J$ 方向的矢量投影（定义**朗德 $g$ 因子** $g_J$）==：
 
 $$
 \boldsymbol\mu_{\mathrm{eff}} = \frac{\boldsymbol\mu\cdot\mathbf J}{J^2}\mathbf J = -\frac{\mu_B}{\hbar}\frac{(\mathbf J + \mathbf S)\cdot\mathbf J}{J^2}\mathbf J \equiv -g_J \mu_B \frac{\mathbf J}{\hbar}.
@@ -149,8 +151,8 @@ $$
 
 | 体系 | 磁性电子壳层位置 | 与晶体场作用强弱 | 磁矩实验符合公式 | 物理原因 |
 | --- | --- | --- | --- | --- |
-| **$3d$ 过渡金属离子**（如 $\mathrm{Cr^{3+}, Fe^{2+}}$） | 位于最外层（半径大） | 强晶体场分裂 $d$ 轨道（$t_{2g}, e_g$），远大于 SOC | $\mu_{\mathrm{eff}} \approx 2\sqrt{S(S+1)}\,\mu_B$（**纯自旋值**） | **轨道淬灭**：非球对称晶体场将轨道波函数锁定为实数驻波（$\langle L_z\rangle = 0$），轨道磁矩被“冻结”；仅残余微弱 SOC 恢复少量轨道矩 |
-| **$4f$ 稀土离子**（如 $\mathrm{Nd^{3+}, Tb^{3+}}$） | 深埋内层，外有满壳层 $5s^2 5p^6$ 屏蔽 | 晶体场弱，远小于 SOC | $\mu_{\mathrm{eff}} \approx g_J\sqrt{J(J+1)}\,\mu_B$ | $4f$ 电子几乎保留自由离子行为，轨道与自旋磁矩共同贡献（$\mathrm{Sm^{3+}, Eu^{3+}}$ 因激发态 $J$ 多重态间距与 $k_BT$ 相当而有范弗莱克修正） |
+| **$3d$ 过渡金属离子**（如 $\mathrm{Cr^{3+}, Fe^{2+}}$） | 位于最外层（半径大） | 强晶体场分裂 $d$ 轨道（$t_{2g}, e_g$），远大于 SOC | ==$\mu_{\mathrm{eff}} \approx 2\sqrt{S(S+1)}\,\mu_B$（**纯自旋值**）== | **轨道淬灭**：非球对称晶体场将轨道波函数锁定为实数驻波（$\langle L_z\rangle = 0$），轨道磁矩被“冻结”；仅残余微弱 SOC 恢复少量轨道矩 |
+| **$4f$ 稀土离子**（如 $\mathrm{Nd^{3+}, Tb^{3+}}$） | 深埋内层，外有满壳层 $5s^2 5p^6$ 屏蔽 | 晶体场弱，远小于 SOC | ==$\mu_{\mathrm{eff}} \approx g_J\sqrt{J(J+1)}\,\mu_B$== | $4f$ 电子几乎保留自由离子行为，轨道与自旋磁矩共同贡献（$\mathrm{Sm^{3+}, Eu^{3+}}$ 因激发态 $J$ 多重态间距与 $k_BT$ 相当而有范弗莱克修正） |
 
 量子力学上，$3d$ 轨道淬灭极其简洁：角动量算符 $\hat L_z = -i\hbar\frac{\partial}{\partial\phi}$ 既是厄米算符（期望值必为实数）又在坐标表象下为纯虚算符；当非球对称晶体场解除简并将轨道锁死为实函数（如 $d_{x^2-y^2} \propto (|+2\rangle + |-2\rangle)/\sqrt{2}$）时，期望值 $\langle\psi|\hat L_z|\psi\rangle$ 必须同时为实数与纯虚数，因而严格强制 $\langle\hat L_z\rangle = 0$。
 
@@ -158,9 +160,14 @@ $$
 
 *图：朗德因子几何投影与 $3d$ 实驻波轨道角动量淬灭机理（左，7.2 节），以及外磁场下三维传导电子凝聚为一维朗道能级管的态密度重组图像（右，7.4 节）。*
 
+!!! exam "考点聚焦：原子/离子磁矩、角动量与朗德 g 因子"
+    - **三步算磁矩**：① 写未满支壳层电子排布 $\to$ ② 由**洪德三法则**定基态 $(S, L, J)$（最大 $S$ $\to$ 最大 $L$ $\to$ 不超半满取 $J=|L-S|$、超半满取 $J=L+S$、半满 $L=0\Rightarrow J=S$）$\to$ ③ 当 $J>0$ 时，代入**朗德 $g$ 因子** $g_J = 1 + \frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$，得有效磁矩 $\mu_{\mathrm{eff}} = g_J\sqrt{J(J+1)}\,\mu_B$。
+    - **两个特例与 $J=0$ 边界**：当 $J>0$ 时，纯轨道磁矩（$S=0, J=L$）给出 $g_L = 1$，纯自旋磁矩（$L=0, J=S$）给出 $g_S = 2$；若 $J=0$（$L=S\ne0$，如 $4f^6\;\mathrm{Eu^{3+}}$），$g_J$ 呈 $0/0$ 无定义、基态多重态 $\mu_J=0$，实验室温有效磁矩来源于低激发 $J$ 态热占据及 Van Vleck 顺磁贡献。
+    - **晶体环境修正（核心区分）**：$3d$ 过渡金属离子因最外层 $d$ 轨道受强晶体场锁定为实驻波而发生**轨道角动量淬灭**（$L_{\mathrm{eff}}=0$），实验磁矩适用**唯自旋公式** $\mu_{\mathrm{eff}} \approx 2\sqrt{S(S+1)}\,\mu_B$；$4f$ 稀土离子受外层 $5s^25p^6$ 屏蔽、晶体场弱于 SOC，保留完整 $J$ 与 $g_J\sqrt{J(J+1)}\,\mu_B$。
+
 ## 7.3 抗磁性与朗之万经典/量子顺磁性
 
-来源：S21，第 10–31 页。
+来源：S21，第 10–31 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 按磁化率符号与有无长程磁有序，物质磁性分为两大类、六小类：
 
@@ -183,7 +190,7 @@ $$
 \boxed{\chi_{\mathrm{dia}} = \frac{NZ\Delta\mu}{H} = -\frac{N Z \mu_0 e^2}{6m_e}\overline{r^2}}.
 $$
 
-其典型量级为 $-10^{-6}\text{–}-10^{-5}$，**与温度和磁场基本无关**；在有机分子（如苯环、石墨）中电子云非球对称，抗磁磁化率呈现明显各向异性。超导体则是宏观量子效应导致的完全抗磁性（Meissner 效应，$\chi = -1$）。
+其典型量级为 $-10^{-6}\text{–}-10^{-5}$，==**与温度和磁场基本无关**==；在有机分子（如苯环、石墨）中电子云非球对称，抗磁磁化率呈现明显各向异性。超导体则是宏观量子效应导致的完全抗磁性（Meissner 效应，$\chi = -1$）。
 
 ### 局域磁矩顺磁性：朗之万经典理论与布里渊量子理论
 
@@ -197,7 +204,7 @@ $$
 I = N M\langle\cos\theta\rangle = N M\frac{d\ln Z}{d\alpha} = N M\,L(\alpha),
 $$
 
-其中**朗之万函数** $L(\alpha) = \coth\alpha - \frac{1}{\alpha}$。在常规实验条件下（如 $T=300\ \mathrm{K}, H=1\ \mathrm{MA/m}$），$\alpha \approx 0.003 \ll 1$，展开 $L(\alpha) = \frac{\alpha}{3} - \frac{\alpha^3}{45} + \cdots$，立即导出**居里定律（Curie's Law）**：
+其中**朗之万函数** $L(\alpha) = \coth\alpha - \frac{1}{\alpha}$。在常规实验条件下（如 $T=300\ \mathrm{K}, H=1\ \mathrm{MA/m}$），$\alpha \approx 0.003 \ll 1$，展开 $L(\alpha) = \frac{\alpha}{3} - \frac{\alpha^3}{45} + \cdots$，立即导出==**居里定律（Curie's Law）**==：
 
 $$
 \boxed{\chi = \frac{I}{H} = \frac{N M^2}{3k_BT} = \frac{C}{T}}.
@@ -228,9 +235,9 @@ $$
 
 ## 7.4 传导电子磁性：泡利顺磁与朗道抗磁
 
-来源：S21，第 32–36 页。
+来源：S21，第 32–36 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
-Li、Na、K 等碱金属以及 Al 等简单金属不含局域未满 $d/f$ 壳层，却表现出微弱且**几乎与温度无关的顺磁性**（$\chi \sim 10^{-5}$），经典居里定律（$\propto 1/T$）完全失效——这正是简并费米气体的量子效应。
+Li、Na、K 等碱金属以及 Al 等简单金属不含局域未满 $d/f$ 壳层，却表现出微弱且==**几乎与温度无关的顺磁性**（$\chi \sim 10^{-5}$）==，经典居里定律（$\propto 1/T$）完全失效——这正是简并费米气体的量子效应。
 
 ### 泡利自旋顺磁性（Pauli Paramagnetism）
 
@@ -249,11 +256,11 @@ $$
 \boxed{\chi_P = \frac{M}{H} = \mu_0\mu_B^2\mathcal D(E_F) = \frac{3 n \mu_0\mu_B^2}{2 E_F}}.
 $$
 
-与 $S=1/2,\,g=2$ 孤立电子气的经典居里磁化率 $\chi_{\mathrm{Curie}} = \frac{n\mu_0 g^2 S(S+1)\mu_B^2}{3k_BT} = \frac{n\mu_0\mu_B^2}{k_BT}$ 相比，泡利顺磁率被压缩了 $\frac{3}{2}\frac{T}{T_F} \sim 10^{-2}$ 倍且几乎不随温度变化（根源与电子热容相同：仅费米面附近电子可翻转自旋，深层电子被泡利不相容原理锁死）。
+与 $S=1/2,\,g=2$ 孤立电子气的经典居里磁化率 $\chi_{\mathrm{Curie}} = \frac{n\mu_0 g^2 S(S+1)\mu_B^2}{3k_BT} = \frac{n\mu_0\mu_B^2}{k_BT}$ 相比，泡利顺磁率被压缩了 $\frac{3}{2}\frac{T}{T_F} \sim 10^{-2}$ 倍且几乎不随温度变化（根源与电子热容相同：==仅费米面附近电子可翻转自旋，深层电子被泡利不相容原理锁死==）。
 
 ### 朗道轨道抗磁性（Landau Diamagnetism）
 
-> 单位约定：**【高斯 CGS 制】**（对齐 S21 第 34–36 页：$\omega_c = \frac{eH}{m_e c}$，$\mu_B = \frac{e\hbar}{2m_e c} = \frac{eh}{4\pi m_e c}$；换回标准 SI 制时 $\omega_c = \frac{eB}{m_e}$、$\chi_L^{\mathrm{SI}} = -\frac{1}{3}\mu_0\mu_B^2\mathcal D(E_F)$，比值 $\chi_L/\chi_P = -1/3$ 与单位制无关）。
+> 单位约定：**【高斯 CGS 制】**（对齐 S21 第 34–36 页：$\omega_c = \frac{eH}{m_e c}$，$\mu_B = \frac{e\hbar}{2m_e c} = \frac{eh}{4\pi m_e c}$；换回标准 SI 制时 $\omega_c = \frac{eB}{m_e}$、$\chi_L^{\mathrm{SI}} = -\frac{1}{3}\mu_0\mu_B^2\mathcal D(E_F)$，==比值 $\chi_L/\chi_P = -1/3$ 与单位制无关==）。
 
 除自旋外，传导电子在磁场中绕磁感线作回旋运动，垂直磁场平面内的动能被量子化为分立的**朗道能级（Landau levels）**（以 $\ell = 0,1,2,\dots$ 标记能级量子数，以 $n_e$ 表示电子数密度）：
 

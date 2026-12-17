@@ -23,6 +23,8 @@ tags:
 
     **对照阅读**：Alex Hubert & Rudolf Schäfer, *Magnetic Domains*；B. D. Cullity & C. D. Graham, *Introduction to Magnetic Materials*；戴道生、钱昆明《铁磁学》；姜寿亭《凝聚态磁性物理》。
 
+    **期末范围提示**：<span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> 本单元未出现在本次书面/口头复习要点中，正文完整保留供拓展理解，考前冲刺可优先回到[期末考点地图](review.md#exam-map)。
+
     [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
 
 <!-- course:body -->

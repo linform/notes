@@ -22,6 +22,8 @@ tags:
 
     **对照阅读**：KS 方程、平面波与赝势：MIT Lecture 8；公式来源和赝势库见原始论文及 Quantum ESPRESSO。
 
+    **期末范围提示**：<span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> 本单元未出现在本次书面/口头复习要点中，正文完整保留供拓展理解，考前冲刺可优先回到[期末考点地图](review.md#exam-map)。
+
     [MIT 讲义 PDF](references.md#mit-dft) · [原始论文与工具](references.md#papers) · [全部课件](index.md#course-sources)
 
 <!-- course:body -->

@@ -22,15 +22,17 @@ tags:
 
     **对照阅读**：紧束缚：Tong 第 2 章；石墨烯：第 3 章。Sigrist 适合继续学习多轨道模型。
 
-    [Tong 全文与分章 PDF](references.md#tong) · [Sigrist 全文 PDF 与练习](references.md#sigrist) · [全部课件](index.md#course-sources)
+    **期末考查重点**：紧束缚近似概念、利用最近邻近似求解能带结构（一维链、简单立方 $s/p$ 带、石墨烯）、**近自由电子与紧束缚两种近似的联系及带隙起源**；属**能带计算题核心单元**。
+
+    [期末考点地图](review.md#exam-map) · [能带计算套路](review.md#calc-patterns) · [Tong 全文与分章 PDF](references.md#tong) · [Sigrist 全文 PDF 与练习](references.md#sigrist) · [全部课件](index.md#course-sources)
 
 <!-- course:body -->
 
 ## 4.18 紧束缚：从局域轨道到能带
 
-来源：S13，第 2–15 页。
+来源：S13，第 2–15 页 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
-近自由电子从平面波出发，紧束缚则从原子附近的局域轨道出发。首先将单电子周期哈密顿量分解为单个原胞／原子的哈密顿量加上其余晶格势修正：
+==近自由电子从平面波出发，紧束缚则从原子附近的局域轨道（强束缚极限）出发==。首先将单电子周期哈密顿量分解为单个原胞／原子的哈密顿量加上其余晶格势修正：
 
 $$
 H=H_{\mathrm{at}}(\mathbf r-\mathbf R)+\Delta V_{\mathbf R}(\mathbf r),
@@ -71,7 +73,7 @@ $$
 =e^{i\mathbf k\cdot\mathbf R_0}\chi_{\alpha\mathbf k}(\mathbf r).
 $$
 
-波函数在这些 Bloch 和中展开，利用晶格平移不变性 $\langle\phi_{\alpha\mathbf R_1}|H|\phi_{\beta\mathbf R_2}\rangle=t_{\alpha\beta}(\mathbf R_2-\mathbf R_1)$（令 $\mathbf R=\mathbf R_2-\mathbf R_1$ 且对 $\mathbf R_1$ 求和给出因子 $N_c$），矩阵元化为实空间跃迁的傅里叶和：
+波函数在这些 Bloch 和中展开，利用晶格平移不变性 $\langle\phi_{\alpha\mathbf R_1}|H|\phi_{\beta\mathbf R_2}\rangle=t_{\alpha\beta}(\mathbf R_2-\mathbf R_1)$（令 $\mathbf R=\mathbf R_2-\mathbf R_1$ 且对 $\mathbf R_1$ 求和给出因子 $N_c$），==矩阵元化为实空间跃迁积分的傅里叶和 $H_{\alpha\beta}(\mathbf k)=\sum_{\mathbf R}t_{\alpha\beta}(\mathbf R)e^{i\mathbf k\cdot\mathbf R}$==：
 
 $$
 H_{\alpha\beta}(\mathbf k)=\langle\chi_{\alpha\mathbf k}|H|\chi_{\beta\mathbf k}\rangle
@@ -79,13 +81,24 @@ H_{\alpha\beta}(\mathbf k)=\langle\chi_{\alpha\mathbf k}|H|\chi_{\beta\mathbf k}
 =\sum_{\mathbf R}t_{\alpha\beta}(\mathbf R)e^{i\mathbf k\cdot\mathbf R}.
 $$
 
-有 $M$ 个空间轨道基函数便得到 $M$ 条能带（未计自旋）；非正交基须解广义久期方程 $\det[H(\mathbf k)-\varepsilon S(\mathbf k)]=0$。在位能修正 $t_0$ 是对角项，不能称为跨原胞的跃迁积分。
+==正交基下有 $M$ 个空间轨道基函数便得到 $M$ 条能带（未计自旋）==；非正交基须解广义久期方程 $\det[H(\mathbf k)-\varepsilon S(\mathbf k)]=0$。在位能修正 $t_0$ 是对角项，不能称为跨原胞的跃迁积分。
+
+!!! exam "考点聚焦：近自由电子近似 vs 紧束缚近似的联系与带隙起源"
+    | 比较维度 | 近自由电子近似（NFE） | 紧束缚近似（TB） |
+    | --- | --- | --- |
+    | 出发极限 | 弱周期势极限（$V(\mathbf r)$ 为微扰） | 强局域势／孤立原子极限（晶格势修正 $\Delta V$ 为微扰） |
+    | 适用对象 | 简单金属、价带／导带巡游电子（近自由态） | 过渡金属 $d$ 带、共价键／离子晶体、分子晶体窄带 |
+    | 基矢选择 | 平面波基底 $e^{i(\mathbf k+\mathbf G)\cdot\mathbf r}$ | 局域原子轨道的 Bloch 和 $\chi_{\alpha\mathbf k}(\mathbf r)$ |
+    | 带隙如何形成 | 布拉格面简并平面波耦合分裂（驻波电荷积聚差异 $\Delta E=2|V_{\mathbf G}|$） | 孤立分立能级展宽为有限宽能带且彼此不交叠；或多子格／成键—反键劈裂 |
+
+    - **两者的联系**：二者并非矛盾，而是描述同一周期晶体电子能带的**“弱势—强势”两端渐近极限**。它们共同遵循 **Bloch 定理**、BvK 周期边界条件与每条能带容纳 $2N_c$ 个电子的计数规则，且能带简并度、对称性与拓扑连通性由同一晶体空间群决定（当晶格间距从极大连续缩小时，紧束缚窄带逐渐展宽并过渡到巡游自由电子能带）。
+    - **带隙的起源**：近自由电子图像中，带隙源于弱周期势在布里渊区边界（Bragg 面）将简并平面波耦合形成对称与反对称驻波，驻波在离子实与间隙处的静电势能差打开禁带；紧束缚图像中，带隙源于孤立原子的分立能级在有限跃迁积分下展宽为有限宽度的能带后彼此未能交叠而留下的能量间隔，或双子格／成键—反键杂化劈裂。**两者的根本原因均为晶格周期势与晶体对称性**。
 
 ## 4.19 一维链与简单立方 s 带
 
-来源：S13，第 10–11、16–18、21–23 页。
+来源：S13，第 10–11、16–18、21–23 页 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
-在位能 $\varepsilon_c=\varepsilon_{\mathrm{at}}+t_0$，最近邻实跃迁为带符号的 $t_1$。一维均匀链有最近邻 $\mathbf R=\pm a$，求和即得 $\varepsilon(k)=\varepsilon_c+t_1(e^{ika}+e^{-ika})$：
+在位能 $\varepsilon_c=\varepsilon_{\mathrm{at}}+t_0$，最近邻实跃迁为带符号的 $t_1$。一维均匀链有最近邻 $\mathbf R=\pm a$，求和即得 ==$\varepsilon(k)=\varepsilon_c+2t_1\cos(ka)$，带宽 $W=4|t_1|$==：
 
 $$
 \boxed{\varepsilon(k)=\varepsilon_c+2t_1\cos(ka)},\qquad W=4|t_1|.
@@ -114,15 +127,15 @@ $$
 \varepsilon_s(\mathbf k)\approx(\varepsilon_c+6t_1)+|t_1|a^2(k_x^2+k_y^2+k_z^2),
 $$
 
-与 $\frac{\hbar^2k^2}{2m^*}$ 对照即得 $m^*=\hbar^2/(2|t_1|a^2)$，把跃迁强度与电子响应联系起来。
+与 $\frac{\hbar^2k^2}{2m^*}$ 对照即得 ==简单立方 $s$ 带 $\Gamma$ 点有效质量 $m^*=\hbar^2/(2|t_1|a^2)$（带宽 $W=12|t_1|$）==，把跃迁强度与电子响应联系起来。
 
 多轨道形成多条带，但**不保证存在全局带隙**：杂化在局部可能开隙，其他动量处仍可重叠或受对称性保护相接。不能仅以「有多个轨道」判断绝缘。
 
 ## 4.20 简单立方 p 轨道：方向决定跃迁
 
-来源：S13，第 19–20 页。完整作业结果见例 8。
+来源：S13，第 19–20 页（完整作业结果见例 8） · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
-沿 $p$ 轨道轴向的最近邻跃迁记为 $t_\sigma$（课件 S13 第 19–20 页、A1 及例 8 记作 $t_1>0$），垂直方向记为 $t_\pi$（课件及例 8 记作 $t_2<0$）。在立方轴向最近邻模型中，不同 $p$ 轨道间的跃迁并非近似忽略，而是**由镜面对称性严格禁戒**：以沿 $x$ 轴键合的 $p_x$ 与 $p_y$ 轨道为例，关于 $y\to -y$ 镜面反射时，$p_x$ 轨道与键轴势场 $\Delta V$ 均为偶对称，而 $p_y$ 轨道为奇对称，从而上半区与下半区的交叠积分严格抵消，即 $\langle p_x(\mathbf 0)|H|p_y(\pm a\hat{\mathbf x})\rangle\equiv 0$。忽略自旋轨道耦合后，三套轨道彻底退耦：
+沿 $p$ 轨道轴向的最近邻跃迁记为 $t_\sigma$（课件 S13 第 19–20 页、A1 及例 8 记作 $t_1>0$），垂直方向记为 $t_\pi$（课件及例 8 记作 $t_2<0$）。在立方轴向最近邻模型中，==不同 $p$ 轨道间的跃迁由镜面对称性严格禁戒（三套轨道彻底退耦）==：以沿 $x$ 轴键合的 $p_x$ 与 $p_y$ 轨道为例，关于 $y\to -y$ 镜面反射时，$p_x$ 轨道与键轴势场 $\Delta V$ 均为偶对称，而 $p_y$ 轨道为奇对称，从而上半区与下半区的交叠积分严格抵消，即 $\langle p_x(\mathbf 0)|H|p_y(\pm a\hat{\mathbf x})\rangle\equiv 0$。忽略自旋轨道耦合后，三套轨道彻底退耦：
 
 $$
 \begin{aligned}
@@ -135,7 +148,7 @@ $$
 \end{aligned}
 $$
 
-跃迁积分的符号由交叠区域波函数乘积与吸引势 $\Delta V<0$ 共同决定：同取向的 $p_x$ 沿 $x$ 轴“头碰头”平移后，左方正瓣与右方负瓣交叠（$\varphi_0\varphi_R<0$），乘以 $\Delta V<0$ 反而给出 $t_\sigma>0$；而沿 $y,z$ 轴“肩并肩”平移时，正瓣对正瓣、负瓣对负瓣（$\varphi_0\varphi_R>0$），乘以 $\Delta V<0$ 给出 $t_\pi<0$。因此方向重叠不仅解释各向异性（$|t_\sigma|>|t_\pi|$），还说明仅凭「距离更近」不能推出跃迁积分的正负。
+跃迁积分的符号由交叠区域波函数乘积与吸引势 $\Delta V<0$ 共同决定：==同取向 $p$ 轨道沿轴向“头碰头”异号交叠给出 $t_\sigma>0$，沿垂直轴“肩并肩”同号交叠给出 $t_\pi<0$==（左方正瓣与右方负瓣交叠 $\varphi_0\varphi_R<0$ 乘 $\Delta V<0$ 得正；正瓣对正瓣 $\varphi_0\varphi_R>0$ 乘 $\Delta V<0$ 得负）。因此方向重叠不仅解释各向异性（$|t_\sigma|>|t_\pi|$），还说明仅凭「距离更近」不能推出跃迁积分的正负。
 
 ![紧束缚模型轨道交叠与跃迁积分符号规律](../../assets/solid-state/tb-orbital-overlap.png)
 
@@ -143,9 +156,9 @@ $$
 
 ## 4.21 石墨烯：两个子格与 Dirac 锥
 
-来源：S13，第 24–27 页；联系 1.1 节。
+来源：S13，第 24–27 页；联系 1.1 节 · <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span>
 
-石墨烯的平面内 $sp^2$ 杂化轨道主要形成 $\sigma$ 键；课件的双轨道最近邻模型保留每个碳原子的一个垂直平面的 $p_z$ 轨道，描述费米能附近的 **$\pi$ 与 $\pi^*$ 能带**。两个子格并非两种元素。
+石墨烯的平面内 $sp^2$ 杂化轨道主要形成 $\sigma$ 键；==双轨道最近邻模型保留每个碳原子的一个垂直平面的 $p_z$ 轨道，描述 $\pi$ 与 $\pi^*$ 能带==。两个子格并非两种元素。
 
 沿用 1.1 节的最近邻距离 $d$ 和原始基矢 $\mathbf a_{1,2}=\frac{3d}{2}\hat{\mathbf x}\mp\frac{\sqrt3d}{2}\hat{\mathbf y}$（不把 $d$ 与晶格常数 $\sqrt3d$ 混淆），$\boldsymbol\tau_A=\mathbf 0,\;\boldsymbol\tau_B=(\mathbf a_1+\mathbf a_2)/3=d\hat{\mathbf x}$。位于原胞 $\mathbf 0$ 的 $A_{\mathbf 0}$ 格点的三个最近邻 $B$ 原子分别属于 $\mathbf R=\mathbf 0,-\mathbf a_1,-\mathbf a_2$ 三个原胞；按原胞相位规范代入跃迁傅里叶和，逐步化简得
 
@@ -175,21 +188,21 @@ $$
 +4\cos\frac{\sqrt3dk_y}{2}\cos\frac{3dk_x}{2}.
 $$
 
-六角第一布里渊区共有 6 个顶角，但交替的顶角互差倒格矢，每个顶角又被 3 个相邻布里渊区共享（$6\times\frac13=2$），因而仅存在两个不等价能谷 $\mathbf K_\pm=(0,\pm\frac{4\pi}{3\sqrt3d})$，满足 $1+2\cos(\pm\frac{2\pi}{3})=0$ 即 $f(\mathbf K_\pm)=0$，两带在此接触。令 $\mathbf k=\mathbf K_\pm+\mathbf q$ 作一阶泰勒展开：
+六角第一布里渊区共有 6 个顶角，但交替的顶角互差倒格矢，每个顶角又被 3 个相邻布里渊区共享（$6\times\frac13=2$），因而==仅存在两个不等价能谷 $\mathbf K_\pm=(0,\pm\frac{4\pi}{3\sqrt3d})$，满足 $f(\mathbf K_\pm)=0$ 而两带在此接触==。令 $\mathbf k=\mathbf K_\pm+\mathbf q$ 作一阶泰勒展开：
 
 $$
 e^{-3idq_x/2}\approx 1-\frac{3id}{2}q_x,\qquad
 \cos\left(\pm\frac{2\pi}{3}+\frac{\sqrt3d}{2}q_y\right)\approx-\frac12\mp\frac{3d}{4}q_y,
 $$
 
-代回得 $f(\mathbf K_\pm+\mathbf q)\approx\frac{3d}{2}(\mp q_y+iq_x)$，从而 $|f(\mathbf K_\pm+\mathbf q)|\approx\frac{3d}{2}|\mathbf q|$，最低阶色散为
+代回得 $f(\mathbf K_\pm+\mathbf q)\approx\frac{3d}{2}(\mp q_y+iq_x)$，从而 $|f(\mathbf K_\pm+\mathbf q)|\approx\frac{3d}{2}|\mathbf q|$，==最低阶色散为线性 Dirac 锥 $\varepsilon_\pm\approx\bar\varepsilon\pm\hbar v_F|\mathbf q|$（$v_F=\frac{3|t_1|d}{2\hbar}$）==：
 
 $$
 \boxed{\varepsilon_\pm\approx\bar\varepsilon\pm\hbar v_F|\mathbf q|},
 \qquad v_F=\frac{3|t_1|d}{2\hbar}.
 $$
 
-这便是 Dirac 锥。中性石墨烯中每个碳原子贡献 1 个 $p_z$ 电子（每个原胞 2 个），恰好填满容纳 2 个电子／原胞的下支成键 $\pi$ 带而使上支 $\pi^*$ 带全空，因此费米能级严格落在 Dirac 点上。若两子格在位能不等，则该模型在 Dirac 点开隙 $2|\Delta|$。两条带、两个子格并不自动意味着绝缘体；是否开隙由对称性与具体矩阵决定。
+这便是 Dirac 锥。==中性石墨烯每个原胞 2 个 $p_z$ 电子恰好填满下支 $\pi$ 带，费米能级严格落在 Dirac 点上；若两子格在位能不等（$\Delta\ne 0$）则开隙 $2|\Delta|$==。两条带、两个子格并不自动意味着绝缘体；是否开隙由对称性与具体矩阵决定。
 
 ![石墨烯双子格紧束缚能带结构、六角布里渊区与狄拉克锥](../../assets/solid-state/graphene-bands.png){ width="800" }
 
@@ -209,7 +222,7 @@ $$
 
 先独立作答，再展开答案核对。
 
-<!-- quiz:q27,q28,q29 -->
+<!-- quiz:q27,q28,q29,q62 -->
 
 [对应练习与检查方向](exercises.md#ex-08) · [全部闭卷自测](review.md#self-test)
 

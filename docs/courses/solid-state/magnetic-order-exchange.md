@@ -23,15 +23,17 @@ tags:
 
     **对照阅读**：Blundell *Magnetism in Condensed Matter* 第 4–6 章；Kittel 第 12 章；姜寿亭、李卫《凝聚态磁性物理》。
 
-    [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
+    **期末考查重点**：**7.5–7.6 节（磁有序的种类：铁磁/反铁磁/亚铁磁/非共线与自旋玻璃，及各类磁性的磁化率 $\chi(T)$ 与 $1/\chi - T$ 关系）**、**7.8 节（斯托纳判据 / Stoner 判据）**。
+
+    [期末考点地图](review.md#exam-map) · [磁有序与磁化率总表](review.md#magnetism-chi-summary) · [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
 
 <!-- course:body -->
 
 ## 7.5 铁磁自发磁化与分子场理论
 
-来源：S21，第 37–56 页；S22，第 2–4、25–26 页。
+来源：S21，第 37–56 页；S22，第 2–4、25–26 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
-铁磁性（如 BCC Fe $T_C \approx 1043\ \mathrm{K}$、HCP Co $1388\text{–}1403\ \mathrm{K}$、FCC Ni $631\ \mathrm{K}$）最显著的特征是在**居里温度 $T_C$ 以下无需外场即可存在自发磁化**，在 $T_C$ 处发生二级相变（比热呈 $\lambda$ 峰、电阻率斜率转折），高于 $T_C$ 转变为顺磁态。
+铁磁性（如 BCC Fe $T_C \approx 1043\ \mathrm{K}$、HCP Co $1388\text{–}1403\ \mathrm{K}$、FCC Ni $631\ \mathrm{K}$）最显著的特征是在==**居里温度 $T_C$ 以下无需外场即可存在自发磁化**==，在 $T_C$ 处发生二级相变（比热呈 $\lambda$ 峰、电阻率斜率转折），高于 $T_C$ 转变为顺磁态。
 
 ### Weiss 分子场假说与自洽图解
 
@@ -63,11 +65,11 @@ $$
 C = \frac{N M_{\mathrm{eff}}^2}{3k_B}}.
 $$
 
-（经典朗之万情形对应 $T_C = \frac{NM^2 w}{3k_B}$。）实测 Fe、Co、Ni 的 $I_s(T)/I_s(0)$ 曲线与 $J = 1/2$ 的布里渊曲线最为接近，再次印证 $3d$ 铁磁体磁矩主要来自自旋。对 BCC Fe（$N = 8.54\times 10^{28}\ \mathrm{m^{-3}}$，$M = 2.2\,M_B$）估算分子场量级可达 $H_m = wNM \sim 2.2\times 10^7\ \mathrm{Oe}$（约 $2.2\times 10^3\ \mathrm{T}$）——比经典磁偶极场大 3–4 个量级。1922 年 Dorfman 用高速 $\beta$ 射线穿透 $20\ \mu\mathrm{m}$ 镍箔未观测到强洛伦兹偏转，证实**分子场并非真实磁场，而是静电库仑交换作用的等效内建场**。
+（经典朗之万情形对应 $T_C = \frac{NM^2 w}{3k_B}$。）实测 Fe、Co、Ni 的 $I_s(T)/I_s(0)$ 曲线与 $J = 1/2$ 的布里渊曲线最为接近，再次印证 $3d$ 铁磁体磁矩主要来自自旋。对 BCC Fe（$N = 8.54\times 10^{28}\ \mathrm{m^{-3}}$，$M = 2.2\,M_B$）估算分子场量级可达 $H_m = wNM \sim 2.2\times 10^7\ \mathrm{Oe}$（约 $2.2\times 10^3\ \mathrm{T}$）——比经典磁偶极场大 3–4 个量级。1922 年 Dorfman 用高速 $\beta$ 射线穿透 $20\ \mu\mathrm{m}$ 镍箔未观测到强洛伦兹偏转，证实==**分子场并非真实磁场，而是静电库仑交换作用的等效内建场**==。
 
 ### 居里–外斯定律、Arrott 图与低温偏离
 
-1. **高温顺磁磁化率（$T > T_C$，小场 $\alpha \ll 1$）**：展开 $B_J(\alpha) \approx \frac{J+1}{3J}\alpha$ 得 $I = \frac{C}{T}(H + wI)$，解出**居里–外斯定律（Curie–Weiss Law）**：
+1. **高温顺磁磁化率（$T > T_C$，小场 $\alpha \ll 1$）**：展开 $B_J(\alpha) \approx \frac{J+1}{3J}\alpha$ 得 $I = \frac{C}{T}(H + wI)$，解出==**居里–外斯定律（Curie–Weiss Law）**==：
 
 $$
 \boxed{\chi = \frac{I}{H} = \frac{C}{T - \Theta_f},\qquad \Theta_f = Cw = T_C\;\text{（平均场近似下）}}.
@@ -90,11 +92,11 @@ $$
 
 ## 7.6 反铁磁、亚铁磁与复杂磁序
 
-来源：S21，第 57–82 页；S22，第 5–23 页。
+来源：S21，第 57–82 页；S22，第 5–23 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 ### 反铁磁性（Antiferromagnetism, AFM）
 
-典型材料如 $\mathrm{MnO, NiO, CoO, FeF_2, MnF_2, Cr_2O_3, IrMn}$。近邻自旋等大反平行排列，零场净磁矩为零，宏观磁化率很小（$10^{-5}\text{–}10^{-2}$）。1949 年 Shull 与 Smart 通过**中子衍射**（中子携带磁矩，对磁周期敏感）在 $\mathrm{MnO}$ 低于 $T_N$ 时观测到晶格周期翻倍的额外磁布拉格峰，首次直接证实反铁磁长程有序。
+典型材料如 $\mathrm{MnO, NiO, CoO, FeF_2, MnF_2, Cr_2O_3, IrMn}$。==近邻自旋等大反平行排列，零场净磁矩为零==，宏观磁化率很小（$10^{-5}\text{–}10^{-2}$）。1949 年 Shull 与 Smart 通过**中子衍射**（中子携带磁矩，对磁周期敏感）在 $\mathrm{MnO}$ 低于 $T_N$ 时观测到晶格周期翻倍的额外磁布拉格峰，首次直接证实反铁磁长程有序。
 
 将晶格划分为对称的 A、B 两套磁性子格子（$\mathbf M_A = -\mathbf M_B$），记同子格内分子场系数为 $w_1$、异子格间反铁磁系数为 $w_2 < 0$：
 
@@ -102,7 +104,7 @@ $$
 \mathbf H_{mA} = w_1\mathbf M_A + w_2\mathbf M_B,\qquad \mathbf H_{mB} = w_2\mathbf M_A + w_1\mathbf M_B.
 $$
 
-- **奈尔温度（Néel temperature）与高温顺磁区（$T > T_N$）**：每个子格分担一半磁性原子，故各自居里常数为 $C/2$（沿用课件 S22 第 6 页高斯 CGS / 肯奈利同构记法，$C = \frac{Nm^2}{3k_B}$ 为总居里常数）。由 $\mathbf M_A = \frac{C}{2T}(\mathbf H + w_1\mathbf M_A + w_2\mathbf M_B)$ 与 $\mathbf M_B = \frac{C}{2T}(\mathbf H + w_2\mathbf M_A + w_1\mathbf M_B)$ 相减（令 $H=0$）得 $T_N = \frac{C}{2}(w_1 - w_2)$；相加则得总磁化强度 $\mathbf M = \mathbf M_A + \mathbf M_B = \frac{C}{2T}[2\mathbf H + (w_1+w_2)\mathbf M]$，给出负渐近温度 $\theta_a$ 的居里–外斯定律（几何阻挫强时 $T_N$ 被压低，实验中常以**阻挫度 $f = |\theta|/T_N$** 衡量，强阻挫体系 $f \gg 1$）：
+- **奈尔温度（Néel temperature）与高温顺磁区（$T > T_N$）**：每个子格分担一半磁性原子，故各自居里常数为 $C/2$（沿用课件 S22 第 6 页高斯 CGS / 肯奈利同构记法，$C = \frac{Nm^2}{3k_B}$ 为总居里常数）。由 $\mathbf M_A = \frac{C}{2T}(\mathbf H + w_1\mathbf M_A + w_2\mathbf M_B)$ 与 $\mathbf M_B = \frac{C}{2T}(\mathbf H + w_2\mathbf M_A + w_1\mathbf M_B)$ 相减（令 $H=0$）得 $T_N = \frac{C}{2}(w_1 - w_2)$；相加则得总磁化强度 $\mathbf M = \mathbf M_A + \mathbf M_B = \frac{C}{2T}[2\mathbf H + (w_1+w_2)\mathbf M]$，==给出负渐近温度 $\theta_a$ 的居里–外斯定律==（几何阻挫强时 $T_N$ 被压低，实验中常以**阻挫度 $f = |\theta|/T_N$** 衡量，强阻挫体系 $f \gg 1$）：
 
 $$
 \boxed{\chi = \frac{C}{T - \theta_a} = \frac{C}{T + \theta},\qquad \theta_a = \frac{C}{2}(w_1 + w_2) < 0\;(\text{当 }|w_2| > w_1\text{ 时}),\quad \theta = -\theta_a > 0}.
@@ -114,9 +116,9 @@ $$
 
 ### 亚铁磁性（Ferrimagnetism）
 
-A、B 两子格反平行耦合，但**磁矩大小或原子数目不等**（例如尖晶石铁氧体 $\mathrm{Fe_3O_4}$ 中 A 位为 $\mathrm{Fe^{3+}}(5\mu_B)$，B 位含等量 $\mathrm{Fe^{3+}}(5\mu_B)$ 与 $\mathrm{Fe^{2+}}(4\mu_B)$，两 $\mathrm{Fe^{3+}}$ 抵消后每分子净剩 $4\mu_B$；又如石榴石铁氧体 **YIG** $\mathrm{Y_3Fe_5O_{12}}$ 与具补偿点的 **GdIG** $\mathrm{Gd_3Fe_5O_{12}}$、稀土–过渡金属合金 $\mathrm{Co_{1-x}Tb_x, GdFeCo}$）。
+A、B 两子格反平行耦合，但==**磁矩大小或原子数目不等**==（例如尖晶石铁氧体 $\mathrm{Fe_3O_4}$ 中 A 位为 $\mathrm{Fe^{3+}}(5\mu_B)$，B 位含等量 $\mathrm{Fe^{3+}}(5\mu_B)$ 与 $\mathrm{Fe^{2+}}(4\mu_B)$，两 $\mathrm{Fe^{3+}}$ 抵消后每分子净剩 $4\mu_B$；又如石榴石铁氧体 **YIG** $\mathrm{Y_3Fe_5O_{12}}$ 与具补偿点的 **GdIG** $\mathrm{Gd_3Fe_5O_{12}}$、稀土–过渡金属合金 $\mathrm{Co_{1-x}Tb_x, GdFeCo}$）。
 
-- **高温 $1/\chi$ 双曲线特征**：亚铁磁体分子场理论由两个不等的子格居里常数 $C_A \ne C_B$ 及子格间耦合系数导出 $1/\chi$ 对 $T$ 不再是直线，而是下凹的 Néel 双曲线（其中常数 $\chi_0,\,\sigma,\,\Theta$ 均由 $C_A,C_B$ 及各分子场系数决定）：
+- **高温 $1/\chi$ 双曲线特征**：亚铁磁体分子场理论由两个不等的子格居里常数 $C_A \ne C_B$ 及子格间耦合系数导出 ==$1/\chi$ 对 $T$ 不再是直线，而是向下弯曲（上凸）的 Néel 双曲线==（其中常数 $\chi_0,\,\sigma,\,\Theta$ 均由 $C_A,C_B$ 及各分子场系数决定）：
 
 $$
 \frac{1}{\chi} = \frac{T}{C} + \frac{1}{\chi_0} - \frac{\sigma}{T - \Theta}.
@@ -139,6 +141,21 @@ $$
 ![磁有序核心实验诊断曲线：Arrott 图、反铁磁各向异性、亚铁磁补偿点与 Bethe–Slater 曲线](../../assets/solid-state/magnetic-phase-curves.png)
 
 *图：集中展示磁有序与相变的核心诊断曲线——包括 Arrott 图严格判定 $T_C$（7.5 节）、反铁磁 $\chi_\parallel$ 与 $\chi_\perp$ 各向异性及亚铁磁磁补偿点 $T_M$（7.6 节），以及直接交换积分随 $r_{ab}/r_d$ 演化的 Bethe–Slater 曲线（7.7 节）。*
+
+!!! exam "考点聚焦：磁有序分类与磁化率 $\chi(T)$ / $1/\chi$-$T$ 关系对比"
+    - **磁有序谱系分类**：
+        - **共线长程有序**：**铁磁（FM）**（自旋平行等大，$M_s \ne 0$）、**反铁磁（AFM）**（两套子格反平行等大，$M_s = 0$）、**亚铁磁（FiM）**（两套子格反平行但磁矩或原子数不等，$M_s \ne 0$，可存在磁补偿点 $T_M$）；
+        - **非共线与无序冻结/纳米极限**：**螺旋磁序 / 倾角反铁磁 / 斯格明子**（交换竞争或 DMI 诱导）、**自旋玻璃**（随机阻挫冻结，FC/ZFC 分叉）、**超顺磁**（单畴纳米颗粒 $k_BT \sim K_u V$，无磁滞且 $M(H,T)$ 按 $H/T$ 标度）。
+    - **各类磁性 $\chi(T)$ 与 $1/\chi\text{–}T$ 特征速记表**：
+
+    | 磁性类型 | 特征温区与 $\chi(T)$ 公式 | $\chi(T)$ 曲线特征 | $1/\chi\text{–}T$ 曲线特征 |
+    | --- | --- | --- | --- |
+    | **抗磁性**（朗之万 / 朗道） | $\chi < 0$（$-10^{-6}\text{–}-10^{-5}$），与 $T$ 无关 | 负常数水平线（超导 Meissner 态 $\chi=-1$） | 负常数（通常不作 $1/\chi$） |
+    | **局域顺磁**（居里定律） | $\chi = C/T > 0$ | 随 $T$ 降低单调双曲上升 | 过原点的正斜率直线（$T$ 轴截距为 $0$） |
+    | **金属传导电子**（泡利 + 朗道） | $\chi_{\mathrm{cond}} = \chi_P + \chi_L = \frac{2}{3}\chi_P > 0$ | 弱顺磁常数（$\sim 10^{-5}$），近与 $T$ 无关 | 近似水平线 |
+    | **铁磁性（FM）** | $T > T_C$：$\chi = \frac{C}{T - \Theta_f}$（$\Theta_f > 0$） | $T \to T_C^+$ 处发散；$T < T_C$ 出现自发磁化 | 顺磁区为直线，延拓交横轴于**正温度** $+\Theta_f \approx T_C$ |
+    | **反铁磁性（AFM）** | $T > T_N$：$\chi = \frac{C}{T + \theta}$（$\theta > 0$）；$T < T_N$：$\chi_\parallel \to 0,\; \chi_\perp \approx \chi(T_N)$ | $T = T_N$ 处现**尖峰**；低温多晶趋于 $\frac{2}{3}\chi(T_N)$ | 高温段为直线，延拓交横轴于**负温度** $-\theta$ |
+    | **亚铁磁性（FiM）** | $T > T_C$：$\frac{1}{\chi} = \frac{T}{C} + \frac{1}{\chi_0} - \frac{\sigma}{T - \Theta}$ | $T \to T_C^+$ 发散；$T < T_C$ 可在 $T_M$ 处净磁化过零 | 呈**向下弯曲（上凸）的 Néel 双曲线**，高温趋直线、近 $T_C$ 陡降 |
 
 ## 7.7 交换相互作用的微观机制
 
@@ -221,13 +238,13 @@ $$
 
 ## 7.8 巡游电子磁性与低维磁序
 
-来源：S23，第 11–32 页。
+来源：S23，第 11–32 页。 · <span class="notes-badge notes-badge--exam">期末重点</span>
 
 ### Stoner 能带磁性模型与 Stoner 判据
 
 > 单位约定：**【高斯 CGS 制】**（对齐 S23 第 19–22 页，无显式 $\mu_0$；换回标准 SI 制时取 $U \equiv \mu_0\mu_B^2 w$，无量纲判据 $U\mathcal D(E_F)\ge 1$ 形式完全不变）。
 
-孤立原子局域模型（洪德法则）预言原子磁矩应为整数个玻尔磁子（或简分数），却无法解释铁磁过渡金属的**非整数实验磁矩**：$\mathrm{Fe}: 2.216\,\mu_B$、$\mathrm{Co}: 1.715\,\mu_B$、$\mathrm{Ni}: 0.616\,\mu_B$。
+孤立原子局域模型（洪德法则）预言原子磁矩应为整数个玻尔磁子（或简分数），却无法解释==铁磁过渡金属的**非整数实验磁矩**==：$\mathrm{Fe}: 2.216\,\mu_B$、$\mathrm{Co}: 1.715\,\mu_B$、$\mathrm{Ni}: 0.616\,\mu_B$。
 
 **Stoner 巡游电子模型**指出，金属中的 $3d$ 与 $4s$ 电子杂化形成能带；在分子场/交换作用下，自旋向上（多数带）与自旋向下（少数带）发生相对能量劈裂 $\Delta$，两自旋子带填充至同一费米能级 $E_F$，净磁矩 $|\mu| = \mu_B(N_e^{\mathrm{maj}} - N_e^{\mathrm{min}})$ 取决于费米面切割 $3d$ 态密度的连续面积差，自然给出非整数磁矩（并由自旋分辨光电子能谱直接证实）。
 
@@ -239,7 +256,7 @@ $$
    - 净磁化强度：$m = 2\mu_B\delta n = \mu_B\mathcal D(E_F)\Delta E$；
    - 分子场自能降低：为避免成对相互作用重复计数，对分子场做功积分 $-\int_0^m w m'\,dm'$，出现因子 $1/2$，得 $\Delta E_m = -\frac{1}{2} w m^2 = -\frac{1}{2}U\big[\mathcal D(E_F)\Delta E\big]^2$。
 
-总能量变化 $\Delta E_{\mathrm{tot}} = \frac{1}{2}\mathcal D(E_F)\big[1 - U\mathcal D(E_F)\big](\Delta E)^2 < 0$，立即给出**斯托纳判据（Stoner Criterion）**：
+总能量变化 $\Delta E_{\mathrm{tot}} = \frac{1}{2}\mathcal D(E_F)\big[1 - U\mathcal D(E_F)\big](\Delta E)^2 < 0$，立即给出==**斯托纳判据（Stoner Criterion）**==：
 
 $$
 \boxed{U\mathcal D(E_F) \ge 1\quad\text{（或单自旋态密度记法 }I\tilde{\mathcal D}(E_F) \ge 1\text{）}}.
@@ -247,9 +264,14 @@ $$
 
 ![RKKY 间接交换振荡耦合与 Stoner 巡游电子能带劈裂示意](../../assets/solid-state/exchange-stoner.png)
 
-这解释了为何整个周期表元素中只有窄 $3d$ 能带且费米面恰位于高态密度峰处的 **Fe、Co、Ni** 满足铁磁自发劈裂（$4s/4p$ 带太宽、$\mathcal D(E_F)$ 太低；Cu 的 $3d$ 带已全满，$E_F$ 落在低态密度 $4s$ 带）。
+这解释了为何整个周期表元素中==只有窄 $3d$ 能带且费米面恰位于高态密度峰处的 **Fe、Co、Ni** 满足铁磁自发劈裂==（$4s/4p$ 带太宽、$\mathcal D(E_F)$ 太低；Cu 的 $3d$ 带已全满，$E_F$ 落在低态密度 $4s$ 带）。
 
 **刚带模型（Rigid-Band Model）**进一步假设相近元素合金（如 $\mathrm{Ni_{1-x}Cu_x, Ni_{1-x}Fe_x}$）的能带形状不变，仅随价电子数 $n_d^{\mathrm{alloy}} = (1-x)n_d^A + x n_d^B$ 移动费米面，从而简明解释了 $\mathrm{Ni_{1-x}Cu_x}$ 随 Cu 含量增加（$x \le 0.6$）每原子平均磁矩按 $\mu(x) = (0.6 - x)\,\mu_B$ 线性下降、至 $x \approx 0.6$ 刚好填满 Ni 少数自旋 $3d$ 态的 $0.6$ 个空穴而归零，以及 Slater–Pauling 曲线规律。
+
+!!! exam "考点聚焦：Stoner 判据（斯托纳判据）"
+    - **物理竞争机制**：当两自旋子带相对 $E_F$ 分别发生对称移动 $\Delta E$（两子带总劈裂为 $2\Delta E$）时，存在两项能量竞争——将费米面下电子激发到费米面以上导致**费米动能增加** $\Delta E_K = \frac{1}{2}\mathcal D(E_F)(\Delta E)^2 > 0$；同时同自旋电子间库仑交换作用使**分子场自能降低** $\Delta E_m = -\frac{1}{2}U[\mathcal D(E_F)\Delta E]^2 < 0$。
+    - **判据公式**：总能量净降低（等价于增强磁化率 $\chi = \frac{\mu_B^2\mathcal D(E_F)}{1 - U\mathcal D(E_F)}$【高斯 CGS 制；SI 制分子补乘 $\mu_0$】发散失稳）要求 $U\cdot\mathcal D(E_F) \ge 1$（或按单自旋态密度 $\tilde{\mathcal D}(E_F) = \frac{1}{2}\mathcal D(E_F)$ 记为 $I\cdot\tilde{\mathcal D}(E_F) \ge 1$，亦常记作 $I\cdot g(E_F) \ge 1$），其中 $I = 2U$ 为斯托纳交换参数、$\mathcal D(E_F)$ 为含双自旋的单位体积总顺磁态密度。
+    - **典型元素应用**：要求交换作用强且费米面态密度高。**Fe、Co、Ni** 的 $3d$ 能带窄且 $E_F$ 处于高态密度峰附近，满足判据而呈巡游铁磁性（并给出非整数磁矩）；**Pd、Pt** 虽未达到 $1$（不自发铁磁），但乘积接近 $1$，呈现显著的 **Stoner 顺磁增强**。
 
 ### 低维磁序：Mermin–Wagner 定理与二维磁性材料
 
@@ -281,7 +303,7 @@ Weiss 分子场以极简平均场思想统一了铁磁、反铁磁与亚铁磁�
 
 先独立作答，再展开答案核对。
 
-<!-- quiz:q51,q52,q53,q54 -->
+<!-- quiz:q51,q52,q53,q54,q64 -->
 
 [核心概念联系与易错点](review.md#_2) · [全部闭卷自测](review.md#self-test)
 

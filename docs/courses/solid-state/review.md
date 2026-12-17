@@ -12,7 +12,134 @@ tags:
 
 <div class="notes-section-jump" markdown="1">
 
-**本页速跳**：[核心联系](#_2) · [能带解题流程](#_3) · [易错点检查](#_4) · [闭卷自测](#self-test)（[第一章 Q1–Q5](#q01) · [第二章 Q33–Q34](#q33) · [第三章 Q6–Q11](#q06) · [单电子/Bloch Q12–Q19](#q12) · [统计/运动 Q20–Q26](#q20) · [紧束缚 Q27–Q29](#q27) · [DFT Q30–Q32](#q30) · [第五章 Q35–Q38](#q35) · [第六章 Q39–Q46](#q39) · [第七章 Q47–Q58](#q47)）
+**本页速跳**：[期末考点地图](#exam-map)（[第 1–4 章书面要点](#exam-ch1-4) · [第 6–7 章补充重点](#exam-ch6-7) · [计算题专项](#exam-calc)） · [核心联系](#_2) · [声子/能带计算套路](#calc-patterns) · [磁有序与磁化率总表](#magnetism-chi-summary) · [能带解题流程](#_3) · [易错点检查](#_4) · [闭卷自测（64 题）](#self-test)（[第一章 Q1–Q5, Q59](#q01) · [第二章 Q33–Q34, Q60–Q61](#q33) · [第三章 Q6–Q11](#q06) · [单电子/Bloch Q12–Q19](#q12) · [统计/运动 Q20–Q26](#q20) · [紧束缚 Q27–Q29, Q62](#q27) · [DFT Q30–Q32](#q30) · [第五章 Q35–Q38](#q35) · [第六章 Q39–Q46, Q63](#q39) · [第七章 Q47–Q58, Q64](#q47)）
+
+</div>
+
+## 期末复习要点与考点地图 {#exam-map}
+
+!!! exam "使用说明与重点分级"
+    本清单依据课程发布的《固体物理（2班）复习要点》（第 1–4 章书面要点）及补充提示（第 6–7 章输运与磁学核心概念、声子与能带计算题）整理，与各章节页内的徽章、考点提示框和荧光高亮一一对应。
+
+    - <span class="notes-badge notes-badge--exam">期末重点</span> 老师明确列出的核心概念、物理图像与必会结论。
+    - <span class="notes-badge notes-badge--calc">计算重点</span> 高频推导与定量计算方向（尤其声子、能带及结构/结合/磁矩典型计算）。
+    - <span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> [4.5 DFT](dft.md)、[第五章大部](free-electron-metals.md)（其中 5.2/5.3 与第 4/6 章衔接）、[6.6–6.10 自旋输运](spintronics-transport.md)、[7.9–7.12 磁各向异性与磁畴](anisotropy-domains.md) 保留全部正文，考前可先聚焦下方清单。
+    - 下方复选框支持直接勾选，进度自动保存在当前浏览器本地；可按「全部 / 未掌握 / 计算重点」快速筛选。
+
+<div class="notes-exam-checklist" data-checklist-id="solid-state-2026" markdown="1">
+
+<div class="notes-exam-part" markdown="1">
+
+### 第一至四章 · 书面复习要点 {#exam-ch1-4}
+
+<div class="notes-exam-group" markdown="1">
+
+#### 第一章 · 晶体结构（[进入本章](structure.md)） {#exam-ch1}
+
+- [ ] <span data-exam-id="ch1-01"></span>**晶格、基元、布拉维格子、基矢、格矢、格点** <span class="notes-badge notes-badge--exam">期末重点</span> — 理解“晶体结构 = 布拉维格子 + 基元”与平移等价判定 · [1.1 晶格与基元](structure.md#11) · [自测 Q1](#q01)
+- [ ] <span data-exam-id="ch1-02"></span>**复式晶格的基矢与原子坐标计算** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 掌握石墨烯、金刚石、NaCl、CsCl、HCP 的原胞基矢与分数坐标写法 · [1.1](structure.md#11) · [1.7 典型晶体结构](structure.md#17) · [自测 Q3](#q03)
+- [ ] <span data-exam-id="ch1-03"></span>**原胞、WS 原胞、单胞（惯胞）** <span class="notes-badge notes-badge--exam">期末重点</span> — 体积不变性、通用三步取法与 WS 原胞（Voronoi 胞）构造 · [1.2 原胞与单胞](structure.md#12) · [自测 Q2](#q02)
+- [ ] <span data-exam-id="ch1-04"></span>**晶格分类：三种立方格子的基矢** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — SC / BCC / FCC 原胞基矢、惯用胞格点数、配位数、致密度与 WS 原胞形状 · [1.3 三种立方格子](structure.md#13)
+- [ ] <span data-exam-id="ch1-05"></span>**晶向、晶面的含义及记法** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — $[uvw]$、$\langle uvw\rangle$、$(hkl)$、$\{hkl\}$ 记法，截距倒数化整与立方晶面间距公式 · [1.4 密勒指数](structure.md#14)
+- [ ] <span data-exam-id="ch1-06"></span>**七大晶系，14 种布拉维格子** <span class="notes-badge notes-badge--exam">期末重点</span> — 晶胞轴长轴角约束、P/I/F/C/R 格心分布与晶体学旋转对称限制 · [1.6 七晶系与十四格子](structure.md#16) · [例 1](exercises.md#ex-01)
+- [ ] <span data-exam-id="ch1-07"></span>**布拉格条件、劳厄方程** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — $2d_{hkl}\sin\theta=n\lambda$、$\Delta\mathbf k=\mathbf G$ 及两者的严格等价关系 · [1.10 Bragg 与 Laue](structure.md#110-bragg-laue-ewald) · [例 2](exercises.md#ex-02)
+- [ ] <span data-exam-id="ch1-08"></span>**倒格子与正格子；计算晶体倒格子格矢的方法** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — $\mathbf b_i\cdot\mathbf a_j=2\pi\delta_{ij}$ 叉乘求法、体积互逆、$\mathbf G_{hkl}\perp(hkl)$ 及 BCC/FCC 互为倒格子 · [1.8 倒格子](structure.md#18) · [1.9](structure.md#19) · [例 3](exercises.md#ex-03)
+- [ ] <span data-exam-id="ch1-09"></span>**布里渊区的概念** <span class="notes-badge notes-badge--exam">期末重点</span> — 倒空间的 WS 原胞构造、布拉格平面与 SC/BCC/FCC 第一 BZ 形状 · [1.9 第一布里渊区](structure.md#19) · [自测 Q2](#q02)
+- [ ] <span data-exam-id="ch1-10"></span>**Ewald 球；基本的两种 XRD 测量方法（Laue、Weissenberg）** <span class="notes-badge notes-badge--exam">期末重点</span> — Ewald 球几何作图、Laue 法（白光定单晶）与 Weissenberg 法（单色转晶同步移片）原理对比 · [1.10 Ewald 球与 XRD 方法](structure.md#110-bragg-laue-ewald) · [自测 Q59](#q59)
+- [ ] <span data-exam-id="ch1-11"></span>**结构因子（判断衍射峰是否存在），SC、BCC 和 FCC 的消光条件** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 几何结构因子求和与 SC/BCC/FCC/金刚石/NaCl 消光判据 · [1.11 结构因子与消光](structure.md#111) · [自测 Q4](#q04) · [Q5](#q05)
+
+</div>
+
+<div class="notes-exam-group" markdown="1">
+
+#### 第二章 · 固体的结合（[进入本章](bonding.md)） {#exam-ch2}
+
+- [ ] <span data-exam-id="ch2-01"></span>**晶体结合能；原子相互吸引和排斥能的起源** <span class="notes-badge notes-badge--exam">期末重点</span> — 参考态与正负号约定、长程静电吸引与短程泡利不相容/动能排斥 · [2.1 结合能与约定](bonding.md#21) · [自测 Q33](#q33)
+- [ ] <span data-exam-id="ch2-02"></span>**晶体中的键合类型与判断** <span class="notes-badge notes-badge--exam">期末重点</span> — 离子/共价/金属/范德华/氢键的特征，结合电离能、亲和能与电负性差判断 · [2.2 电负性](bonding.md#22) · [2.3 成键类型](bonding.md#23)
+- [ ] <span data-exam-id="ch2-03"></span>**马德隆常数；晶体平衡条件** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 交错求和条件收敛、$U'(r_0)=0$ 与 $U''(r_0)>0$（$n>1$）、由结合能求压力与体积模量 · [2.4 马德隆常数](bonding.md#24) · [2.5 压力与模量](bonding.md#25) · [例 4](exercises.md#ex-04) · [例 5](exercises.md#ex-05) · [自测 Q34](#q34)
+- [ ] <span data-exam-id="ch2-04"></span>**三种强键合晶体之间的区别和联系** <span class="notes-badge notes-badge--exam">期末重点</span> — 离子键、共价键、金属键在电子局域性/方向性/饱和性/导电性上的差异与静电量子统一性 · [2.3 成键类型与强键对比](bonding.md#23) · [自测 Q60](#q60)
+- [ ] <span data-exam-id="ch2-05"></span>**vdW 力的三种来源** <span class="notes-badge notes-badge--exam">期末重点</span> — 永久偶极取向力（Keesom）、诱导力（Debye）、量子涨落色散力（London）及 $-C_6/r^6$ 标度 · [2.3 范德华来源](bonding.md#23) · [自测 Q61](#q61)
+
+</div>
+
+<div class="notes-exam-group" markdown="1">
+
+#### 第三章 · 晶格振动（[进入本章](phonons.md)） {#exam-ch3}
+
+- [ ] <span data-exam-id="ch3-01"></span>**简谐近似；BvK 周期性边界条件** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 平衡位置泰勒展开取二次项、允许分立波矢 $q=2\pi j/(N_c a_{\mathrm{cell}})$ 与第一 BZ 内每条振动支的独立波矢数等于原胞数 $N_c$（$d$ 维每胞 $s$ 原子总模式数为 $dsN_c$） · [3.1 单原子链](phonons.md#31) · [3.2 波矢与模式数](phonons.md#32)
+- [ ] <span data-exam-id="ch3-02"></span>**格波解的色散关系；长波极限与短波极限** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 一维单/双原子链 $\omega(q)$ 推导、$q\to0$ 声速与光学极限、区边界驻波（$v_g=0$）与频隙 · [3.1](phonons.md#31) · [3.3 双原子链](phonons.md#33) · [自测 Q7](#q07)
+- [ ] <span data-exam-id="ch3-03"></span>**声学支与光学支；晶格中声学支与光学支数目** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 原胞含 $s$ 个原子时，$d$ 维晶体共有 $ds$ 支（$d$ 支声学、$d(s-1)$ 支光学），三维即 3 声学 + $3s-3$ 光学 · [3.3](phonons.md#33) · [3.4 三维振动](phonons.md#34) · [自测 Q6](#q06) · [Q8](#q08)
+- [ ] <span data-exam-id="ch3-04"></span>**简正坐标的物理意义** <span class="notes-badge notes-badge--exam">期末重点</span> — 通过质量加权与幺正变换把耦合原子位移解耦为 $3sN_c$ 个彼此独立的简谐振子模式 · [3.4 动力学矩阵与简正坐标](phonons.md#34)
+- [ ] <span data-exam-id="ch3-05"></span>**声子的概念与基本性质；平均声子数、声子平均能量** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 格波能量量子 $\hbar\omega$、玻色子（化学势 $\mu=0$）、准动量、$\bar n=(e^{\hbar\omega/k_BT}-1)^{-1}$ 与 $\bar E=(\bar n+\tfrac12)\hbar\omega$ · [3.5 声子量子化](phonons.md#35) · [自测 Q9](#q09)
+- [ ] <span data-exam-id="ch3-06"></span>**声子的实验测量方法；典型的非简谐效应** <span class="notes-badge notes-badge--exam">期末重点</span> — 非弹性中子散射（全 BZ 色散）与拉曼/布里渊光散射（近 $q=0$）；热膨胀、有限热导率（U 过程）、声子寿命 · [3.6 非简谐效应](phonons.md#36) · [3.7 实验测量](phonons.md#37)
+- [ ] <span data-exam-id="ch3-07"></span>**三种固体热容理论的区别和联系** <span class="notes-badge notes-badge--exam">期末重点</span> — 经典杜隆—珀蒂、爱因斯坦、德拜模型在态密度假设与高低温行为上的对比 · [3.8 杜隆—珀蒂](phonons.md#38) · [3.12 热容比较](phonons.md#312)
+- [ ] <span data-exam-id="ch3-08"></span>**爱因斯坦模型的基本假设、结论（高低温极限）与不足** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 单一频率 $\omega_E$ 独立振子；高温还原 $3N_{\mathrm{at}}k_B$，低温指数衰减过快（忽略低频声学支） · [3.9 爱因斯坦模型](phonons.md#39)
+- [ ] <span data-exam-id="ch3-09"></span>**德拜模型的基本假设、结论（高低温极限）与不足** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 弹性连续介质线性色散 + 截止频率 $\omega_D$ 守恒总模式数；三维低温 $T^3$ 律、高温 $3N_{\mathrm{at}}k_B$；忽略色散弯折与光学支 · [3.10 德拜态密度](phonons.md#310) · [3.11 德拜热容](phonons.md#311) · [例 6](exercises.md#ex-06) · [自测 Q10](#q10)
+
+</div>
+
+<div class="notes-exam-group" markdown="1">
+
+#### 第四章 · 能带理论（[4.1–4.5](electron-models.md) · [4.6–4.11](bloch.md) · [4.12–4.17](electron-statistics.md) · [4.18–4.21](tight-binding.md)） {#exam-ch4}
+
+- [ ] <span data-exam-id="ch4-01"></span>**定态薛定谔方程；能带理论中常用的近似及其物理意义** <span class="notes-badge notes-badge--exam">期末重点</span> — 绝热近似（Born–Oppenheimer）、独立电子近似、单电子/有效周期势近似的物理依据与边界 · [4.1 三种近似](electron-models.md#41) · [自测 Q11](#q11)
+- [ ] <span data-exam-id="ch4-02"></span>**布洛赫定理；布洛赫函数的性质** <span class="notes-badge notes-badge--exam">期末重点</span> — $\psi_{n\mathbf k}(\mathbf r)=e^{i\mathbf k\cdot\mathbf r}u_{n\mathbf k}(\mathbf r)$、平移相差相位因子 $e^{i\mathbf k\cdot\mathbf R}$、倒格矢周期性、电荷密度周期性与简约区表示 · [4.6 Bloch 定理](bloch.md#46-bloch) · [4.7 原胞问题](bloch.md#47) · [自测 Q13](#q13) · [Q14](#q14)
+- [ ] <span data-exam-id="ch4-03"></span>**近自由电子近似：概念、非对角元和带隙的求解** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 弱周期势中心方程、非对角耦合项 $V_{\mathbf G-\mathbf G'}$、布里渊区边界二能级简并微扰开隙 $\Delta E=2|V_{\mathbf G}|$ 与驻波电荷分布 · [4.8 中心方程](bloch.md#48) · [4.10 非简并](bloch.md#410) · [4.11 简并开隙](bloch.md#411) · [例 7](exercises.md#ex-07) · [自测 Q16–Q18](#q16)
+- [ ] <span data-exam-id="ch4-04"></span>**紧束缚近似：概念，利用最近邻近似求解能带结构** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 原子轨道线性组合（LCAO）、在位能与跃迁积分、一维链/简单立方 $s,p$ 带与石墨烯色散求解 · [4.18 紧束缚](tight-binding.md#418) · [4.19 一维/立方 s 带](tight-binding.md#419-s) · [4.20 p 轨道](tight-binding.md#420-p) · [4.21 石墨烯](tight-binding.md#421-dirac) · [例 8](exercises.md#ex-08) · [例 10](exercises.md#ex-10) · [自测 Q27–Q29](#q27)
+- [ ] <span data-exam-id="ch4-05"></span>**两种近似的联系；带隙的起源** <span class="notes-badge notes-badge--exam">期末重点</span> — 近自由电子（弱势散射/布拉格驻波）与紧束缚（原子能级劈裂展宽）两端图像统一，带隙源于晶格周期势与对称性 · [4.18 两种近似对比](tight-binding.md#418) · [4.11 带隙物理](bloch.md#411) · [自测 Q62](#q62)
+- [ ] <span data-exam-id="ch4-06"></span>**不同维度晶体中的电子态密度；费米面的概念** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 1D（$\varepsilon^{-1/2}$）、2D（常数）、3D（$\varepsilon^{1/2}$）自由电子 DOS 推导与自旋计数；零温等能面 $E_F$ 与费米面 · [4.12 电子态密度](electron-statistics.md#412) · [4.13 费米面](electron-statistics.md#413) · [例 12](exercises.md#ex-12) · [自测 Q20](#q20)
+- [ ] <span data-exam-id="ch4-07"></span>**费米—狄拉克分布及其随温度的变化；电子热容随温度的变化特性** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — $f(\varepsilon)$ 随 $T$ 仅在 $E_F\pm k_BT$ 展宽、Sommerfeld 展开、$C_{V,e}=\gamma T\propto T$ 与总热容 $C_V/T=\gamma+AT^2$ · [4.13](electron-statistics.md#413) · [4.14 电子热容](electron-statistics.md#414-sommerfeld) · [例 9](exercises.md#ex-09) · [自测 Q21–Q24](#q21)
+- [ ] <span data-exam-id="ch4-08"></span>**导体、绝缘体、半导体的能带论解释；满带与非满带的导电性质** <span class="notes-badge notes-badge--exam">期末重点</span> — 按能带填充与价/导带带隙大小判别；为何每带容纳 $2N_c$ 电子、满带不导电而部分填充带导电 · [4.15 填充与导电性](electron-statistics.md#415) · [自测 Q14](#q14) · [Q19](#q19)
+- [ ] <span data-exam-id="ch4-09"></span>**准动量、群速度与布洛赫振荡；电流的起源** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — $\mathbf v_g=\frac1\hbar\nabla_{\mathbf k}\varepsilon$、$\hbar\dot{\mathbf k}=\mathbf F_{\mathrm{ext}}$、布洛赫振荡周期 $T_B=2\pi\hbar/(e|E|a)$ 及外场打破 $\pm\mathbf k$ 抵消产生净电流 · [4.16 半经典运动](electron-statistics.md#416) · [4.17 Bloch 振荡](electron-statistics.md#417-bloch) · [例 10](exercises.md#ex-10) · [自测 Q15](#q15) · [Q25](#q25)
+- [ ] <span data-exam-id="ch4-10"></span>**有效质量的概念及应用** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 逆有效质量张量 $(m^{*-1})_{ij}=\frac{1}{\hbar^2}\frac{\partial^2\varepsilon}{\partial k_i\partial k_j}$、能带底正质量与能带顶负质量（空穴图像）及在输运/光学中的应用 · [4.16 有效质量](electron-statistics.md#416) · [自测 Q26](#q26)
+
+</div>
+
+</div>
+
+<div class="notes-exam-part" markdown="1">
+
+### 第六至七章 · 重点概念与磁学要点 {#exam-ch6-7}
+
+<div class="notes-exam-group" markdown="1">
+
+#### 第六章 · 电子输运与玻尔兹曼方程（[进入本章](transport-boltzmann.md)） {#exam-ch6}
+
+- [ ] <span data-exam-id="ch6-01"></span>**马西森定则与剩余电阻** <span class="notes-badge notes-badge--exam">期末重点</span> — $\rho(T)=\rho_0+\rho_{\mathrm{ph}}(T)$（杂质/缺陷散射与声子散射速率近似独立相加）；$T\to0$ 趋于常数的剩余电阻 $\rho_0$ 与剩余电阻比 RRR 的意义及偏离条件 · [6.2 马西森定则与剩余电阻](transport-boltzmann.md#62) · [自测 Q39](#q39) · [Q63](#q63)
+- [ ] <span data-exam-id="ch6-02"></span>**玻尔兹曼方程与弛豫时间概念** <span class="notes-badge notes-badge--exam">期末重点</span> — 非平衡分布函数 $f(\mathbf r,\mathbf k,t)$、漂移项与碰撞项平衡、弛豫时间近似 $(\partial f/\partial t)_{\mathrm{coll}}=-(f-f_0)/\tau$ 的物理含义（撤去外场后指数弛豫回平衡的特征时间）与适用条件 · [6.4 玻尔兹曼方程](transport-boltzmann.md#64) · [例 14](exercises.md#ex-14) · [自测 Q42](#q42)
+
+</div>
+
+<div class="notes-exam-group" markdown="1">
+
+#### 第七章 · 固体磁性（[7.1–7.4 磁学基础](magnetism-basics.md) · [7.5–7.8 磁有序与交换](magnetic-order-exchange.md)） {#exam-ch7}
+
+- [ ] <span data-exam-id="ch7-01"></span>**原子与离子磁矩、角动量（L–S 耦合、洪德法则与轨道淬灭）** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — 轨道/自旋磁矩与总角动量 $\mathbf J=\mathbf L+\mathbf S$；洪德三法则确定基态谱项 $^{2S+1}L_J$；$3d$ 过渡金属轨道淬灭（$\mu_{\mathrm{eff}}\approx2\sqrt{S(S+1)}\mu_B$）与 $4f$ 稀土离子对比 · [7.2 原子磁矩与角动量](magnetism-basics.md#72-g) · [例 18](exercises.md#ex-18) · [自测 Q48](#q48)
+- [ ] <span data-exam-id="ch7-02"></span>**朗德 $g$ 因子（Landé g-factor）** <span class="notes-badge notes-badge--exam">期末重点</span> <span class="notes-badge notes-badge--calc">计算重点</span> — $g_J=1+\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$（要求 $J>0$；纯轨道 $g_L=1$、纯自旋 $g_S=2$）的矢量投影推导与有效磁矩 $\mu_{\mathrm{eff}}=g_J\sqrt{J(J+1)}\mu_B$（$J=0$ 如 $\mathrm{Eu^{3+}}$ 基态 $\mu_J=0$，实际磁矩来自低激发态热占据及 Van Vleck 贡献） · [7.2 朗德 g 因子](magnetism-basics.md#72-g) · [例 19](exercises.md#ex-19)
+- [ ] <span data-exam-id="ch7-03"></span>**磁有序有几种（铁磁、反铁磁、亚铁磁及非共线/复杂磁序）** <span class="notes-badge notes-badge--exam">期末重点</span> — 清晰列举铁磁（FM）、反铁磁（AFM）、亚铁磁（FiM）与螺旋/倾角/自旋玻璃等非共线与无序磁序的自旋排布和净磁矩特征 · [7.5 铁磁](magnetic-order-exchange.md#75) · [7.6 反铁磁/亚铁磁与复杂磁序](magnetic-order-exchange.md#76) · [磁序总表](#magnetism-chi-summary) · [自测 Q64](#q64)
+- [ ] <span data-exam-id="ch7-04"></span>**各类磁性的磁化率 $\chi(T)$ 关系** <span class="notes-badge notes-badge--exam">期末重点</span> — 掌握朗之万抗磁（负常数）、朗之万/布里渊顺磁（居里定律 $\chi=C/T$）、泡利顺磁与朗道抗磁（近与 $T$ 无关且 $\chi_L=-\tfrac13\chi_P$）、铁磁居里—外斯定律（$\chi=C/(T-T_C)$）、反铁磁（$T>T_N$ 服从 $C/(T+\theta)$，$T<T_N$ 区分 $\chi_\parallel\to0$ 与 $\chi_\perp\approx\text{常数}$）与亚铁磁双曲线 $1/\chi-T$ 关系 · [7.3](magnetism-basics.md#73) · [7.4](magnetism-basics.md#74) · [7.5](magnetic-order-exchange.md#75) · [7.6](magnetic-order-exchange.md#76) · [磁化率总表](#magnetism-chi-summary) · [自测 Q49–Q52](#q49)
+- [ ] <span data-exam-id="ch7-05"></span>**斯托纳判据（Stoner 判据）** <span class="notes-badge notes-badge--exam">期末重点</span> — 巡游电子能带劈裂的动能代价与交换能收益竞争，自发铁磁判据 $U\cdot\mathcal D(E_F)\ge 1$（或按单自旋态密度 $\tilde{\mathcal D}=\tfrac12\mathcal D$ 记为 $I\cdot\tilde{\mathcal D}(E_F)\ge 1$ / $I\cdot g(E_F)\ge 1$，其中 $I=2U$）及其对 Fe/Co/Ni 为铁磁、Pd/Pt 为增强顺磁的解释 · [7.8 Stoner 判据](magnetic-order-exchange.md#78) · [自测 Q54](#q54)
+
+</div>
+
+</div>
+
+<div class="notes-exam-part" markdown="1">
+
+### 高频计算题专项导航 {#exam-calc}
+
+<div class="notes-exam-group" markdown="1">
+
+- [ ] <span data-exam-id="calc-01"></span>**【声子计算】一维单/双原子链色散、声速、光学支频率与频隙** <span class="notes-badge notes-badge--calc">计算重点</span> — 列运动方程求 $\omega(q)$、检验长波/短波极限、数清声学/光学支个数 · [3.1–3.3](phonons.md#31) · [计算套路](#calc-patterns)
+- [ ] <span data-exam-id="calc-02"></span>**【声子计算】德拜/爱因斯坦声子态密度、截止频率与高低温热容** <span class="notes-badge notes-badge--calc">计算重点</span> — 尤其一维/二维/三维德拜模型的 $\omega_D$、$T_D$、低温幂次与高温经典极限 · [3.9–3.11](phonons.md#310) · [例 6（一维德拜热容）](exercises.md#ex-06) · [计算套路](#calc-patterns)
+- [ ] <span data-exam-id="calc-03"></span>**【能带计算】近自由电子中心方程、非对角元与简并微扰开隙** <span class="notes-badge notes-badge--calc">计算重点</span> — 傅里叶分解找非零 $V_{\mathbf G}$、判定简并度、对角化求能隙与驻波 · [4.8–4.11](bloch.md#48) · [例 7（二维周期势开隙）](exercises.md#ex-07) · [计算套路](#calc-patterns)
+- [ ] <span data-exam-id="calc-04"></span>**【能带计算】紧束缚最近邻能带、带宽、群速度与有效质量** <span class="notes-badge notes-badge--calc">计算重点</span> — 写结构相位和、算一维/简单立方 $s,p$ 带或石墨烯色散，求一阶导群速度、二阶导逆有效质量张量 $(m^{*-1})_{ij}$（求逆得 $m^*$）与布洛赫振荡位移 · [4.16](electron-statistics.md#416) · [4.19–4.21](tight-binding.md#419-s) · [例 8](exercises.md#ex-08) · [例 10](exercises.md#ex-10)
+- [ ] <span data-exam-id="calc-05"></span>**【能带/统计计算】不同维度电子态密度、费米能 $E_F$ 与电子热容** <span class="notes-badge notes-badge--calc">计算重点</span> — 1D/2D/3D 态密度 $D(\varepsilon)$、由电子密度求 $k_F,E_F,T_F$ 及低温 $C_{V,e}=\frac{\pi^2}{3}D(E_F)k_B^2T$ · [4.12–4.14](electron-statistics.md#412) · [例 9](exercises.md#ex-09) · [例 11](exercises.md#ex-11) · [例 12](exercises.md#ex-12)
+- [ ] <span data-exam-id="calc-06"></span>**【基础计算】倒格子/结构因子消光、马德隆平衡与洪德法则/朗德 $g$ 因子** <span class="notes-badge notes-badge--calc">计算重点</span> — 易出小计算题：倒格子证明、XRD 面间距、一维马德隆常数、压缩压力与体积模量、$3d/4f$ 离子有效磁矩 · [例 2–5](exercises.md#ex-02) · [例 18–19](exercises.md#ex-18)
+
+</div>
+
+</div>
 
 </div>
 
@@ -41,6 +168,32 @@ tags:
 | 原子磁矩与晶体场 | 孤立离子服从洪德法则与朗德 $g$ 因子；晶体中 $3d$ 轨道淬灭而 $4f$ 受外层屏蔽 |
 | 交换作用与分子场 | Weiss 分子场本质是泡利原理叠加库仑静电的量子交换积分，并非真实强磁场 |
 | 各向异性与磁畴 | 交换能与退磁能竞争催生磁畴，与各向异性能平衡决定畴壁宽度 $\delta\propto\sqrt{A/K}$ |
+
+## 声子与能带高频计算套路 {#calc-patterns}
+
+| 题型模块 | 核心公式骨架 | 标准解题步骤 | 高频失分点 |
+| --- | --- | --- | --- |
+| **一维单/双原子链色散** | 单原子：$\omega=2\sqrt{\beta/m}\left|\sin\frac{qa}{2}\right|$<br>双原子：$\omega_\pm^2=\beta\left(\frac{1}{m}+\frac{1}{M}\right)\pm\beta\sqrt{\left(\frac{1}{m}+\frac{1}{M}\right)^2-\frac{4\sin^2(qa)}{mM}}$ | 1. 明确原胞长度（最近邻距 $a$ 的双原子链原胞长为 $2a$）与质量约定（取 $M>m$、约化质量 $\mu=\frac{mM}{m+M}$）<br>2. 代入格波试探解写 $2\times2$ 久期方程<br>3. 检查长波极限（$q\to0$：声学支 $\omega=v_s|q|$，光学支 $\omega_O=\sqrt{2\beta/\mu}$）与区边界（$q=\pi/(2a)$：声学支 $\sqrt{2\beta/M}$、光学支 $\sqrt{2\beta/m}$） | 把双原子链原胞误当成 $a$；区边界写成 $\pi/a$；忘记支数公式 $d$ 声学 + $d(s-1)$ 光学 |
+| **德拜态密度与热容** | 归一：$\int_0^{\omega_D}g(\omega)\,d\omega=d\cdot N_{\mathrm{at}}$<br>热容：$C_V=\frac{\partial}{\partial T}\int_0^{\omega_D}\frac{\hbar\omega\,g(\omega)}{e^{\hbar\omega/k_BT}-1}\,d\omega$ | 1. 由 $\omega=v_s q$ 与 $d$ 维波矢空间体积求 $g(\omega)\propto\omega^{d-1}$<br>2. 由总模式数定截止频率 $\omega_D$ 与德拜温度 $\Theta_D=\hbar\omega_D/k_B$<br>3. 换元 $x=\hbar\omega/(k_BT)$：高温 $x\ll1$ 展开得经典值，低温上限取 $\infty$ 得 $C_V\propto T^d$ | 漏算偏振支数（三维 3 支、一维 1 支）；忘记先做态密度归一化；误把零点能对 $T$ 求导 |
+| **近自由电子微扰与带隙** | 中心方程：$\sum_{\mathbf G'}\left[(\varepsilon_{\mathbf k+\mathbf G}^{(0)}-\varepsilon)\delta_{\mathbf G\mathbf G'}+V_{\mathbf G-\mathbf G'}\right]C_{n\mathbf k}(\mathbf G')=0$<br>孤立二能级开隙：$\Delta E=2|V_{\mathbf G}|$ | 1. 势能写为傅里叶级数 $\sum V_{\mathbf Q}e^{i\mathbf Q\cdot\mathbf r}$ 读出全部非零 $V_{\mathbf Q}$<br>2. 找满足 $|\mathbf k+\mathbf G_1|^2=|\mathbf k+\mathbf G_2|^2$ 且 $\mathbf G_1-\mathbf G_2=\mathbf Q$ 的简并平面波 $\mathbf k+\mathbf G_1,\mathbf k+\mathbf G_2$<br>3. 写简并子空间矩阵求本征值与带隙 | 把 $2v\cos(gx)=v(e^{igx}+e^{-igx})$ 的系数 $v$ 误当成 $2v$；多重简并硬套 $2\times2$ 矩阵 |
+| **紧束缚能带与动力学** | $\varepsilon(\mathbf k)=\varepsilon_c+\sum_{\boldsymbol\delta}t(\boldsymbol\delta)e^{i\mathbf k\cdot\boldsymbol\delta}$（$\varepsilon_c=\varepsilon_{\mathrm{at}}+t_0$；$s$ 带 $t_1<0$，$p$ 带 $t_\sigma>0,t_\pi<0$）<br>$\mathbf v_g=\frac1\hbar\nabla_{\mathbf k}\varepsilon$，$(m^{*-1})_{ij}=\frac{1}{\hbar^2}\frac{\partial^2\varepsilon}{\partial k_i\partial k_j}$ | 1. 列出全部最近邻矢量 $\boldsymbol\delta$ 与带符号跃迁积分<br>2. 求和合并为余弦项，读出带顶、带底与总带宽 $W$<br>3. 求一阶导得群速度、二阶导得逆有效质量张量并求逆，高对称点判简并顺序 | 遗漏 $p$ 轨道方向依赖导致 $t_\sigma,t_\pi$ 异号；对有效质量张量逐元素取倒数而非矩阵求逆；混淆跃迁能 $t$ 与时间 $t$ |
+| **不同维度电子态密度与热容** | 抛物线自由电子：1D $D\propto\varepsilon^{-1/2}$；2D $D=\text{常数}$；3D $D\propto\varepsilon^{1/2}$<br>低温电子热容：$C_{V,e}=\frac{\pi^2}{3}D(E_F)k_B^2T$ | 1. 先声明计入自旋简并 2 及总量/单位体积口径<br>2. 由 $N_e=\int_0^{E_F}D(\varepsilon)\,d\varepsilon$ 反解 $k_F,E_F,T_F$<br>3. 低温电子热容直接套 Sommerfeld 公式，三维金属总热容写 $C_V/T=\gamma+AT^2$ | 自旋因子 2 漏计或重复计；混淆总 DOS $D$ 与单位体积 DOS $\mathcal D$ |
+| **晶体/结合/磁矩常考小算** | $\mathbf b_i=\frac{2\pi}{\Omega}(\mathbf a_j\times\mathbf a_k)$；$S_{hkl}=\sum_\kappa f_\kappa e^{-i2\pi(hx_\kappa+ky_\kappa+lz_\kappa)}$<br>$U'(r_0)=0$；$g_J=1+\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}$（$J>0$） | 1. 倒格子用叉乘验算正交与体积互逆<br>2. 离子平衡先消去 $B$ 再求 $U(r_0),p,K_0$<br>3. 磁矩先按洪德三法则定 $S,L,J$，再区分 $3d$（轨道淬灭）与 $4f$（用 $g_J\sqrt{J(J+1)}$；注意 $J=0$ 边界） | XRD 把 $2\theta$ 当 $\theta$；结合能混用每原子与每离子对；$3d$ 离子忘记轨道淬灭 |
+
+## 磁有序分类与磁化率 $\chi(T)$ 关系总表 {#magnetism-chi-summary}
+
+> 下表磁化率公式均采用**标准索末菲 SI 制**（换至高斯 CGS 制时去掉 $\mu_0$ 并注意 $\chi_{\mathrm{SI}}=4\pi\chi_{\mathrm{CGS}}$）；$N$ 表示单位体积原子/离子数，$\mathcal D(E_F)$ 表示包含双自旋的单位体积总顺磁态密度。
+
+| 磁性类别 | 微观起源与自旋排布 | 特征温度 | 磁化率 $\chi(T)$ 规律 | $1/\chi - T$ 曲线与典型判别特征 |
+| --- | --- | --- | --- | --- |
+| **朗之万抗磁性** | 外场感生轨道电子拉莫尔进动（楞次定律），无固有磁矩；一切物质皆具备 | 无 | $\chi_{\mathrm{dia}} = -\frac{\mu_0 N Z e^2 \langle r^2\rangle}{6m_e} < 0$（与 $T$ 无关） | 负常数，极弱（$\sim -10^{-5}$）；常被顺磁/铁磁掩盖 |
+| **朗道抗磁性** | 传导电子回旋运动量子化为朗道能级引起自由能升高 | 无 | $\chi_{\mathrm{Landau}} = -\frac{1}{3}\chi_{\mathrm{Pauli}} < 0$（近与 $T$ 无关） | 自由电子气总磁化率 $\chi_{\mathrm{Pauli}}+\chi_{\mathrm{Landau}}=+\frac{2}{3}\chi_{\mathrm{Pauli}}$ |
+| **泡利顺磁性** | 传导电子费米面附近自旋向上/向下塞曼劈裂，受泡利原理压制 | $T_F$ | $\chi_{\mathrm{Pauli}} = \mu_0 \mu_B^2 \mathcal D(E_F) > 0$（近与 $T$ 无关） | 比经典居里顺磁弱 $\sim T/T_F$ 量级；金属顺磁主项 |
+| **局域顺磁性**（朗之万 / 布里渊） | 互不耦合的孤立固有磁矩在外场取向与热扰动竞争 | 无 | 高温弱场服从**居里定律** $\chi = \frac{C}{T}$，$C=\frac{\mu_0 N \mu_{\mathrm{eff}}^2}{3k_B}$ | $1/\chi$ 过原点直线；强场低温按布里渊函数 $B_J(\alpha)$ 饱和 |
+| **铁磁性（FM）** | 正交换积分（$J>0$）或满足 **Stoner 判据** $U\mathcal D(E_F)\ge 1$（单自旋记法 $I\tilde{\mathcal D}(E_F)\ge 1$，$I=2U$），自旋长程平行排列，存在自发磁化与磁滞 | 居里温度 $T_C$ | $T>T_C$：**居里—外斯定律** $\chi = \frac{C}{T - \Theta_p}$（分子场 $\Theta_p = T_C > 0$，实验上 $\Theta_p \gtrsim T_C$） | $1/\chi$ 直线在正温轴截距为 $+\Theta_p \gtrsim T_C$，趋近 $T_C$ 发散；$T<T_C$ 出现自发磁化（低温服从 Bloch $T^{3/2}$ 律） |
+| **反铁磁性（AFM）** | 负交换积分（$J<0$，常为超交换），两等价子格磁矩大小相等、方向严格反平行，净磁矩为零 | 奈尔温度 $T_N$ | $T>T_N$：$\chi = \frac{C}{T + \theta}$（负截距 $-\theta<0$）<br>$T<T_N$：$\chi_\parallel(T\to0)\to0$，$\chi_\perp\approx\text{常数}$，多晶 $\chi_{\mathrm{poly}}(0)\approx\frac23\chi(T_N)$ | $1/\chi$ 高温直线外推交于负温轴 $-\theta$；$\chi(T)$ 在 $T=T_N$ 处出现尖峰极大值 |
+| **亚铁磁性（FiM）** | 两不等价子格（$M_A\ne M_B$）反平行耦合，未完全抵消而保留净自发磁化（如 $\mathrm{Fe_3O_4}$、YIG） | $T_C$（亚铁磁居里/奈尔温度） | 高温 $1/\chi = \frac{T}{C} + \frac{1}{\chi_0} - \frac{\sigma}{T-\Theta}$ | $1/\chi - T$ 呈**向下弯曲（上凸）的 Néel 双曲线**（高温渐近线交于负温轴，低温快速弯向 $+T_C$ 处归零）；可出现磁化补偿点 $T_M$ |
+| **螺旋 / 倾角 / 自旋玻璃 / 超顺磁** | 交换竞争（如 $J_1/J_2$ 或 DMI）形成非共线螺旋/斯格明子；随机阻挫形成自旋玻璃（$T_g$ 尖峰）；单畴纳米颗粒低于阻塞温度 $T_B$ 冻结、高于 $T_B$ 热翻转无磁滞 | $T_g$ / $T_B$ | 自旋玻璃在 $T_g$ 出现 ZFC/FC 分叉与尖峰；超顺磁服从大磁矩朗之万函数 | 属于复杂/低维或纳米尺度磁序扩展类型 |
 
 ## 能带题的最短解题流程
 
@@ -550,6 +703,54 @@ tags:
 
 ??? question "实际铁磁体的矫顽力为何通常远小于 Stoner–Wohlfarth 一致转动理论极限 $H_K$？"
     宏观磁体并非整体一致旋转，而是优先在晶界或缺陷处低场形核产生反磁畴，再由畴壁移动和克服钉扎势垒（巴克豪森跳跃）完成翻转，所需磁场远低于 $H_K$。
+
+<!-- /question -->
+
+<!-- question:q59 -->
+<span id="q59"></span>
+
+??? question "Laue 法与 Weissenberg 法在光源、晶体状态和主要用途上有何区别？"
+    Laue 法用**连续白光 X 射线**照射**固定单晶**，由原点内切的两极限 Ewald 球间倒格点出峰，适合快速测定单晶取向与对称性（波长未知，难精测晶格常数）；Weissenberg 法用**单色 X 射线**照射**绕轴转动的单晶**，用狭缝选出单一层线并令底片同步平移以消除斑点重叠，适合精确定标指标与测定未知单晶结构。
+
+<!-- /question -->
+
+<!-- question:q60 -->
+<span id="q60"></span>
+
+??? question "离子键、共价键与金属键三种强键合晶体的核心区别和内在联系是什么？"
+    区别：离子键靠正负离子静电吸引（无明显方向性、硬脆、固态绝缘）；共价键靠电子对共享（强方向性与饱和性、低配位数）；金属键靠共有化自由电子与离子实结合（无方向性、高配位数、导电延展性好）。联系：三者本质均源于静电库仑作用叠加量子力学（泡利排斥与电子离域降能），真实晶体常随电负性差与轨道交叠呈连续过渡。
+
+<!-- /question -->
+
+<!-- question:q61 -->
+<span id="q61"></span>
+
+??? question "范德华（vdW）相互作用有哪三种来源？它们各自的物理图像是什么？"
+    ① **Keesom 取向力**（永久偶极—永久偶极热平均吸引）；② **Debye 诱导力**（永久偶极诱导邻近分子产生感应偶极）；③ **London 色散力**（电子云量子涨落产生瞬时偶极并诱导邻近偶极，一切原子/非极性分子均具备，无延迟近似下吸引势 $\propto -C_6/r^6$）。
+
+<!-- /question -->
+
+<!-- question:q62 -->
+<span id="q62"></span>
+
+??? question "近自由电子近似与紧束缚近似分别从什么极限出发？二者有何联系，带隙各如何起源？"
+    近自由电子从**弱周期势下的平面波**出发，带隙源于布里渊区边界 Bragg 反射形成对称/反对称驻波的能量劈裂（$\Delta E=2|V_{\mathbf G}|$）；紧束缚从**孤立原子局域轨道（强束缚极限）**出发，带隙源于分立原子能级展宽后未交叠留下的能量间隔或成键—反键/子格劈裂。二者描述同一周期晶体的两端渐近极限，共享 Bloch 定理、周期边界与每带 $2N_c$ 容量，带隙本质皆源于晶格周期势与对称性。
+
+<!-- /question -->
+
+<!-- question:q63 -->
+<span id="q63"></span>
+
+??? question "什么是马西森定则与剩余电阻？为何实际金属极低温电阻不会降为零？"
+    马西森定则指出杂质/缺陷散射与声子热散射近似独立，总散射率相加，故 $\rho(T)=\rho_0+\rho_{\mathrm{ph}}(T)$；当 $T\to 0$ 时声子冻结（$\rho_{\mathrm{ph}}\to 0$），但晶体中不可避免存在杂质、空位、位错与晶界等静态周期破缺，产生与温度无关的有限**剩余电阻率 $\rho_0$**，因此非超导金属极低温电阻趋于常数 $\rho_0$。
+
+<!-- /question -->
+
+<!-- question:q64 -->
+<span id="q64"></span>
+
+??? question "铁磁、反铁磁、亚铁磁三种共线磁有序的 $1/\chi\text{–}T$ 高温曲线分别呈什么特征？"
+    **铁磁体（FM）**：$T>T_C$ 服从居里—外斯定律，$1/\chi$ 为直线，外推交横轴于**正温度** $+\Theta_p \gtrsim T_C$；**反铁磁体（AFM）**：$T>T_N$ 为直线，外推交横轴于**负温度** $-\theta$，且 $\chi(T)$ 在 $T=T_N$ 处呈尖峰；**亚铁磁体（FiM）**：$1/\chi=\frac{T}{C}+\frac{1}{\chi_0}-\frac{\sigma}{T-\Theta}$ 呈**向下弯曲（上凸）的 Néel 双曲线**，高温渐近线交于负温轴，低温快速弯向 $+T_C$ 归零。
 
 <!-- /question -->
 

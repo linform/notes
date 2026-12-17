@@ -23,6 +23,8 @@ tags:
 
     **对照阅读**：Drude 与 Sommerfeld 金属模型：Simon 第 3–4 章、Kittel 第 6 章；热电子发射与接触电势差：黄昆《固体物理学》第 6 章、阎守胜《固体物理基础》。
 
+    **期末范围提示**：<span class="notes-badge notes-badge--ext">拓展 · 衔接要点</span> 本章未在本次复习要点中单列，但 **5.2 节（Sommerfeld 展开与电子热容）** 与 **5.3 节（弛豫时间动力学）** 分别与第 4、6 章考点直接衔接，考前可按需对照[期末考点地图](review.md#exam-map)。
+
     [Simon 官方全文 PDF](references.md#simon) · [中文教材入口](references.md#chinese-books) · [全部课件索引](index.md#course-sources)
 
 <!-- course:body -->

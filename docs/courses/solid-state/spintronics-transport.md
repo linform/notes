@@ -23,6 +23,8 @@ tags:
 
     **对照阅读**：自旋电子学与磁阻：Fert (2007) / Grünberg (2007) 诺贝尔奖演讲、Sinova et al. *Rev. Mod. Phys.* 87, 1213 (2015)（自旋霍尔效应综述）、Nagaosa et al. *Rev. Mod. Phys.* 82, 1539 (2010)（反常霍尔效应综述）。
 
+    **期末范围提示**：<span class="notes-badge notes-badge--ext">拓展 · 未列入本次要点</span> 本单元未出现在本次书面/口头复习要点中，正文完整保留供拓展理解，考前冲刺可优先回到[期末考点地图](review.md#exam-map)。
+
     [全部课件索引](index.md#course-sources) · [来源与订正](references.md)
 
 <!-- course:body -->
