@@ -39,18 +39,18 @@ Heisenberg 交换作用 $-2J\,\mathbf S_i\cdot\mathbf S_j$ 只取决于相邻自
 
 | 类型 | 典型能量密度形式（按课件原单位制） | 物理起源与关键特征 |
 | --- | --- | --- |
-| **1. 磁晶各向异性** | 单轴：$F_K = K_0 + K_1\sin^2\theta + K_2\sin^4\theta$<br>立方：$F_K = K_0 + K_1(\alpha_1^2\alpha_2^2 + \alpha_2^2\alpha_3^2 + \alpha_3^2\alpha_1^2) + K_2\alpha_1^2\alpha_2^2\alpha_3^2$ | 源于**自旋轨道耦合（SOC）**与晶体场耦合。BCC Fe：$K_1 \approx 4.2\times 10^5\ \mathrm{erg/cm^3}\,(4.2\times 10^4\ \mathrm{J/m^3}) > 0$（易轴 $\langle 100\rangle$）；FCC Ni：$K_1 \approx -3\times 10^4\ \mathrm{erg/cm^3} < 0$（易轴 $\langle 111\rangle$）；HCP Co $K_1 \approx 4.1\times 10^6\ \mathrm{erg/cm^3}$ 强单轴易轴 $[0001]$。温度趋于 $T_C$ 时快速趋零 |
+| **1. 磁晶各向异性** | 单轴：$F_K = K_0 + K_1\sin^2\theta + K_2\sin^4\theta$<br>立方：$F_K = K_0 + K_1(\alpha_1^2\alpha_2^2 + \alpha_2^2\alpha_3^2 + \alpha_3^2\alpha_1^2) + K_2\alpha_1^2\alpha_2^2\alpha_3^2$ | 源于**自旋轨道耦合（SOC）**与晶体场耦合。时间反演对称性 $F(\mathbf M)=F(-\mathbf M)$ 禁止奇次幂项，而立方恒等式 $\alpha_1^2+\alpha_2^2+\alpha_3^2=1$ 消去二次项。代入典型晶向得能量：$\langle 100\rangle$ 为 $0$，$\langle 110\rangle$ 为 $\frac{1}{4}K_1$，$\langle 111\rangle$ 为 $\frac{1}{3}K_1+\frac{1}{27}K_2$。由此直接判定 BCC Fe（$K_1 \approx 4.2\times 10^5\ \mathrm{erg/cm^3} > 0$）易轴为 $\langle 100\rangle$、FCC Ni（$K_1 \approx -3\times 10^4\ \mathrm{erg/cm^3} < 0$）易轴为 $\langle 111\rangle$；HCP Co（$K_1 \approx 4.1\times 10^6\ \mathrm{erg/cm^3}$）呈强单轴易轴 $[0001]$。温度趋于 $T_C$ 时快速趋零 |
 | **2. 形状各向异性** | **【SI，S23 P.57–58】**$F_d = \frac{1}{2}\mu_0(N_x M_x^2 + N_y M_y^2 + N_z M_z^2)$，$N_x+N_y+N_z=1$<br>（**【高斯 CGS】**$N_x+N_y+N_z=4\pi$，薄膜退磁能为 $2\pi M_s^2\cos^2\theta$） | 源于长程偶极退磁场 $\mathbf H_d = -\mathbf N\mathbf M$。球体各向同性（SI $1/3$，CGS $4\pi/3$）；无限大薄膜退磁能 $\frac{1}{2}\mu_0 M_s^2\cos^2\theta$（CGS 写 $2\pi M_s^2\cos^2\theta$，$\theta$ 为 $\mathbf M$ 与法线夹角）倾向将磁矩压在**面内** |
-| **3. 表面/界面各向异性** | $K_{\mathrm{eff}} = K_V + \frac{2K_s}{d}$（$d$ 为膜厚） | 表面/界面原子对称性破缺。当 $K_s$ 足够大且膜厚 $d$ 减薄至临界厚度 $d_c$ 以下时，可战胜形状退磁能，产生**垂直磁各向异性（PMA）** |
+| **3. 表面/界面各向异性** | $K_{\mathrm{eff}} = K_V + \frac{2K_s}{d} - \frac{1}{2}\mu_0 M_s^2$（$d$ 为膜厚、两等效界面；$E = -K_{\mathrm{eff}}\cos^2\theta$，$K_{\mathrm{eff}} > 0$ 为垂直易轴） | 表面/界面原子对称性破缺。当 $K_s$ 足够大且膜厚 $d$ 减薄至临界厚度 $d_c$ 以下时，表面项可战胜体形状退磁能，产生**垂直磁各向异性（PMA）** |
 | **4. 诱导各向异性** | 单轴项 $-K_u\cos^2\theta$ | 磁场退火、冷轧、斜入射生长诱导定向缺陷、原子对有序或织构，对工程软磁材料至关重要 |
-| **5. 交换各向异性（交换偏置）** | $E_a = -K_d\cos\theta$（**单向**而非双轴！） | FM/AFM 界面在磁场下冷却越过 $T_N$ 形成界面交换耦合（Meiklejohn & Bean 1956），表现为**磁滞回线沿磁场轴平移（偏置场 $H_{\mathrm{EB}}$）且矫顽力增大**，是自旋阀/MTJ 钉扎层的基础 |
+| **5. 交换各向异性（交换偏置）** | $E_a = -K_d\cos\theta$（**单向**而非双轴！因界面 AFM 钉扎破坏反演对称） | FM/AFM 界面在磁场下冷却越过 $T_N$ 形成界面交换耦合（Meiklejohn & Bean 1956），表现为**磁滞回线沿磁场轴平移（偏置场 $H_{\mathrm{EB}}$）且矫顽力增大**，是自旋阀/MTJ 钉扎层的基础 |
 | **6. 磁弹各向异性（逆磁致伸缩）** | $E_{me} = -\frac{3}{2}\lambda_s\sigma\cos^2\theta$（亦写作 $-\frac{1}{2}\lambda_s\sigma(3\cos^2\theta - 1)$） | 磁化引发晶格应变（磁致伸缩 $\lambda_s = \Delta l/l$），反之单轴机械应力 $\sigma$ 诱导磁各向异性（Fe 的 $\lambda_{100}>0, \lambda_{111}<0$；Ni 均为负） |
 
-**单轴磁晶各向异性 $(K_1, K_2)$ 的平衡态相图判据**（对 $F_K = K_0 + K_1\sin^2\theta + K_2\sin^4\theta$ 求 $\frac{\partial F_K}{\partial\theta} = 0$ 与二阶导数极小，S23 第 38 页）：
+**单轴磁晶各向异性 $(K_1, K_2)$ 的平衡态相图判据**（令 $x = \sin^2\theta \in [0,1]$，考察二次函数 $f(x) = K_1 x + K_2 x^2$ 的端点值 $f(0)=0,\;f(1)=K_1+K_2$ 与导数 $f'(0)=K_1,\;f'(1)=K_1+2K_2$，S23 第 38 页；相图见 [7.12 节附图](#712)）：
 
-- **易轴态（$\theta = 0$）**：$K_1 > 0$ 且 $K_1 + K_2 > 0$；
-- **易面态（$\theta = \pi/2$）**：$K_1 + 2K_2 < 0$ 且 $K_1 + K_2 < 0$；
-- **易锥态（$0 < \theta < \pi/2$）**：$K_1 < 0$ 且 $K_1 + 2K_2 > 0$，平衡圆锥角满足 $\sin^2\theta = -\frac{K_1}{2K_2}$。
+- **易轴态（$\theta = 0$，$x=0$ 最小）**：$K_1 > 0$ 且 $K_1 + K_2 > 0$；
+- **易面态（$\theta = \pi/2$，$x=1$ 最小）**：$K_1 + 2K_2 < 0$ 且 $K_1 + K_2 < 0$；
+- **易锥态（$0 < \theta < \pi/2$，内部极小点 $x_0 \in (0,1)$）**：$K_1 < 0$ 且 $K_1 + 2K_2 > 0$，平衡圆锥角满足 $\sin^2\theta = -\frac{K_1}{2K_2}$。
 
 ### 磁晶各向异性的微观理论机理
 
@@ -70,10 +70,10 @@ $$
 
 | 方法 | 核心公式（按课件 S23 P.42–48 原单位制） | 适用条件与优缺点 |
 | --- | --- | --- |
-| **1. 难轴饱和磁场法** | **【高斯 CGS】**$U = K_0 + K_1\sin^2\theta + K_2\sin^4\theta - \mathbf M\cdot\mathbf H$，$\frac{\partial U}{\partial\theta}=0 \implies H = \frac{2K_1}{M_s}\left(\frac{M}{M_s}\right) + \frac{4K_2}{M_s}\left(\frac{M}{M_s}\right)^3$；饱和场 $H_s = \frac{2K_1+4K_2}{M_s}$，$K_2=0$ 时 $H_K = \frac{2K_1}{M_s}$（SI 制分母补 $\mu_0$） | 严格要求**单畴一致转动**；若存在分畴则失效 |
+| **1. 难轴饱和磁场法** | **【高斯 CGS】**沿难轴（$\theta=\pi/2$）加磁场，$\mathbf M\cdot\mathbf H = M_s H\sin\theta$，总能 $U = K_0 + K_1\sin^2\theta + K_2\sin^4\theta - M_s H\sin\theta$，$\frac{\partial U}{\partial\theta}=0 \implies H = \frac{2K_1}{M_s}\left(\frac{M}{M_s}\right) + \frac{4K_2}{M_s}\left(\frac{M}{M_s}\right)^3$（$M=M_s\sin\theta$）；饱和场 $H_s = \frac{2K_1+4K_2}{M_s}$，$K_2=0$ 时 $H_K = \frac{2K_1}{M_s}$（SI 制分母补 $\mu_0$） | 严格要求**单畴一致转动**；若存在分畴则失效 |
 | **2. 磁化功法（面积法）** | **【高斯 CGS】**$W = \int_0^{M_s} H\,dM\;(\mathrm{erg/cm^3})$（SI 制乘 $\mu_0$，单位 $\mathrm{J/m^3}$）；各向异性能等于难轴与易轴磁化曲线和纵轴围成面积之差 | 须从**退磁态**出发测初始磁化曲线，且忽略磁畴间耗散 |
-| **3. 转矩法** | $L(\theta) = -\frac{\partial F_K}{\partial\theta} = M_s H\sin(\phi - \theta)$（**【高斯 CGS】**P.47；**【SI】**乘 $\mu_0$，P.46）；立方 $(001)$ 面 $L_{001} = -\frac{K_1}{2}\sin 4\theta$，$(110)$ 面 $L_{110} = -K_1\frac{2\sin 2\theta+3\sin 4\theta}{8} - K_2\frac{\sin 2\theta + 4\sin 4\theta - 3\sin 6\theta}{64}$ | 精度高、可直接傅里叶拟合分离 $K_1, K_2$（可用转矩磁强计，或结合 SQUID/VSM/MOKE/AMR 测磁矩偏角） |
-| **4. 铁磁共振（FMR）** | **【高斯 CGS】**$\frac{1}{\gamma}\frac{\partial\mathbf M}{\partial t} = -(\mathbf M\times\mathbf H_{\mathrm{eff}}) + \frac{G}{\gamma^2 M_s^2}(\mathbf M\times\frac{\partial\mathbf M}{\partial t})$；共振条件 $\hbar\omega = g\mu_B H_{\mathrm{eff}}$（薄膜 Kittel：面内 $\omega=\gamma\sqrt{H(H+4\pi M_s)}$、垂直 $\omega=\gamma(H-4\pi M_s)$；SI 制为 $\hbar\omega = g\mu_B\mu_0 H_{\mathrm{eff}}$，面内 $\omega=\gamma\mu_0\sqrt{H(H+M_s)}$、垂直 $\omega=\gamma\mu_0(H-M_s)$） | 转角测共振场 $H_{\mathrm{res}}(\phi)$，易轴处 $H_K$ 同向叠加故所需外加共振场**最小**；灵敏度极高，极适合超薄膜 |
+| **3. 转矩法** | 设 $\theta,\phi$ 分别为 $\mathbf M,\mathbf H$ 与易轴夹角，磁矩平衡给出晶体回复转矩 $L(\theta) = -\frac{\partial F_K}{\partial\theta} = -M_s H\sin(\phi - \theta)$（即外场转矩 $M_s H\sin(\phi-\theta) = \frac{\partial F_K}{\partial\theta}$；**【高斯 CGS】**P.47；**【SI】**乘 $\mu_0$，P.46）；立方 $(001)$ 面 $F_K = K_0+K_1\sin^2\theta\cos^2\theta \implies L_{001} = -\frac{K_1}{2}\sin 4\theta$，$(110)$ 面 $L_{110} = -K_1\frac{2\sin 2\theta+3\sin 4\theta}{8} - K_2\frac{\sin 2\theta + 4\sin 4\theta - 3\sin 6\theta}{64}$ | 精度高、可直接傅里叶拟合分离 $K_1, K_2$（可用转矩磁强计，或结合 SQUID/VSM/MOKE/AMR 测磁矩偏角） |
+| **4. 铁磁共振（FMR）** | **【高斯 CGS】**$\frac{1}{\gamma}\frac{\partial\mathbf M}{\partial t} = -(\mathbf M\times\mathbf H_{\mathrm{eff}}) + \frac{G}{\gamma^2 M_s^2}(\mathbf M\times\frac{\partial\mathbf M}{\partial t})$（对应 6.10 节无量纲 Gilbert 阻尼 $\alpha = G/(\gamma M_s)$）；共振条件 $\hbar\omega = g\mu_B H_{\mathrm{eff}}$。薄膜 Kittel 公式计入退磁场：面内进动受动态法向退磁场 $-4\pi M_z$ 刚化得 $\omega=\gamma\sqrt{H(H+4\pi M_s)}$、垂直磁化受静态退磁场 $-4\pi M_s$ 削弱得 $\omega=\gamma(H-4\pi M_s)$（SI 制将 $4\pi M_s \to M_s$ 且 $\gamma\to\gamma\mu_0$） | 转角测共振场 $H_{\mathrm{res}}(\phi)$，易轴处 $H_K$ 同向叠加故所需外加共振场**最小**；灵敏度极高，极适合超薄膜 |
 
 ## 7.10 磁畴起源、典型构型与畴壁计算
 
@@ -97,7 +97,7 @@ $$
 
 - **形成磁畴的驱动力**：若整块磁体保持单畴，表面产生大量自由磁荷与巨大外部杂散场（退磁能极高）；分裂为多个反平行磁畴或形成**闭合畴（closure domains）**、**磁涡旋（magnetic vortex）**可极大降低退磁能。
 - **限制无限细分的阻力**：相邻磁畴之间的过渡区称为**畴壁（Domain Wall）**，畴壁内自旋偏离平行（增加交换能）且偏离易轴（增加各向异性能），因此磁畴尺寸停留在“退磁能减小量 = 畴壁能增加量”的平衡点。
-- **典型构型与退磁能排序**：垂直各向异性体系中，细化表面磁荷分布可依次降低退磁能（**片状畴 > 棋盘畴 > 圆柱畴 > 波纹畴**），厚单晶表面还常出现分形细化的**树枝状磁畴**；外加垂直磁场可稳定孤立的**磁泡畴（bubble domain）**。面内四度磁晶各向异性体系常见 **Landau 闭合畴**（$90^\circ/180^\circ$ 畴壁闭合结构），图案化微盘中常见涡旋态，过渡膜厚处出现横结畴壁（cross-tie wall）。此外，在超薄膜中随膜厚或温度变化，单位面积有效各向异性能按课件 S24 第 18 页**【高斯 CGS 制】**写作 $E = -K_{\mathrm{eff}}\cos^2\theta = -(K_{\mathrm{cry}} - 2\pi M^2 d)\cos^2\theta$（其中 $K_{\mathrm{cry}}$ 为表面/界面垂直各向异性能密度，SI 制退磁项对应 $-\frac{1}{2}\mu_0 M^2 d$）；当垂直项与形状退磁项抵消时发生**自旋重取向相变（SRT, Spin Reorientation Transition）**，垂直单畴与面内态之间常出现规则的**条纹畴（stripe domain）**过渡区（S24 第 8、18、22 页）。
+- **典型构型与退磁能排序**：垂直各向异性体系中，细化表面磁荷分布可依次降低退磁能（**片状畴 > 棋盘畴 > 圆柱畴 > 波纹畴**），厚单晶表面还常出现分形细化的**树枝状磁畴**；外加垂直磁场可稳定孤立的**磁泡畴（bubble domain）**。面内四度磁晶各向异性体系常见 **Landau 闭合畴**（$90^\circ/180^\circ$ 畴壁闭合结构），图案化微盘中常见涡旋态，过渡膜厚处出现横结畴壁（cross-tie wall）。此外，在超薄膜中随膜厚或温度变化，单位面积有效各向异性能按课件 S24 第 18 页**【高斯 CGS 制】**写作 $E^{\mathrm{area}} = -K_{\mathrm{eff}}^{\mathrm{area}}\cos^2\theta = -(K_{\mathrm{cry}} - 2\pi M^2 d)\cos^2\theta$（其中 $K_{\mathrm{cry}}$ 为表面/界面垂直各向异性能面积密度，两边除以膜厚 $d$ 即还原为 7.9 节的体积有效各向异性常数 $K_{\mathrm{eff}}$，SI 制退磁项对应 $-\frac{1}{2}\mu_0 M^2 d$）；当垂直项与形状退磁项抵消时发生**自旋重取向相变（SRT, Spin Reorientation Transition）**，垂直单畴与面内态之间常出现规则的**条纹畴（stripe domain）**过渡区（S24 第 8、18、22 页）。
 
 ### Bloch 畴壁宽度与畴壁能推导
 
@@ -131,25 +131,25 @@ $$
 
 #### 方法二：连续介质严格变分推导（Landau–Lifshitz 解）
 
-引入**交换劲度常数（exchange stiffness）** $A = c\frac{JS^2}{a}$（SC 取 $c=1$，BCC 取 $c=2$，FCC 取 $c=4$）。连续单位面积畴壁总能泛函为（取壁中心 $\varphi(0)=0$ 对应难轴，两端 $\varphi(\pm\infty)=\pm\pi/2$ 对应易轴，故 $g(\varphi) = K_u\cos^2\varphi$）：
+引入**交换劲度常数（exchange stiffness）** $A = c\frac{JS^2}{a}$（其中 $c = 1, 2, 4$ 分别对应 SC、BCC、FCC 常规晶胞中的原子数）。连续单位面积畴壁总能泛函为（取壁中心 $\varphi(0)=0$ 对应难轴，两端 $\varphi(\pm\infty)=\pm\pi/2$ 对应易轴，故 $g(\varphi) = K_u\cos^2\varphi$）：
 
 $$
 \gamma[\varphi(z)] = \int_{-\infty}^\infty \left[A\left(\frac{d\varphi}{dz}\right)^2 + g(\varphi)\right]dz.
 $$
 
-由 Euler–Lagrange 变分方程 $\frac{dg}{d\varphi} - 2A\frac{d^2\varphi}{dz^2} = 0$，乘以 $d\varphi/dz$ 积分一次（利用边界 $z\to\pm\infty$ 时 $g\to 0,\; d\varphi/dz\to 0$），得**交换能密度与各向异性能密度处处相等**：
+由 Euler–Lagrange 变分方程 $2A\varphi'' - \frac{dg}{d\varphi} = 0$，利用首次积分恒等式 $\frac{d}{dz}[A(\varphi')^2 - g(\varphi)] = \varphi'(2A\varphi'' - \frac{dg}{d\varphi}) = 0$ 及边界条件 $z\to\pm\infty$ 时 $g\to 0,\; \varphi'\to 0$，得到**交换能密度与各向异性能密度处处相等**：
 
 $$
 A\left(\frac{d\varphi}{dz}\right)^2 = g(\varphi) = K_u\cos^2\varphi \implies
 \frac{dz}{d\varphi} = \sqrt{\frac{A}{K_u}}\frac{1}{\cos\varphi} \implies
-z = \sqrt{\frac{A}{K_u}}\ln\tan\!\left(\frac{\varphi}{2} + \frac{\pi}{4}\right).
+z = \Delta_0\ln\tan\!\left(\frac{\varphi}{2} + \frac{\pi}{4}\right),
 $$
 
-据此直接得到精确的 **Bloch 畴壁宽度（按中心最大斜率外推定义）与畴壁能**：
+其中特征壁厚参数 $\Delta_0 = \sqrt{A/K_u}$，反解即得经典的 Landau–Lifshitz 畴壁轮廓 $\sin\varphi(z) = \tanh(z/\Delta_0)$。据此直接算出精确的 **Bloch 畴壁宽度（Lilley 切线定义）与畴壁能**：
 
 $$
-\boxed{\delta_B = \pi\left.\frac{dz}{d\varphi}\right|_{z=0} = \pi\sqrt{\frac{A}{K_u}},\qquad
-\gamma_B = 2\sqrt{A K_u}\int_{-\pi/2}^{\pi/2}\cos\varphi\,d\varphi = 4\sqrt{A K_u}}.
+\boxed{\delta_B = \pi\left.\frac{dz}{d\varphi}\right|_{z=0} = \pi\Delta_0 = \pi\sqrt{\frac{A}{K_u}},\qquad
+\gamma_B = \int_{-\infty}^\infty 2\sqrt{A g(\varphi)}\frac{d\varphi}{dz}\,dz = 2\sqrt{A K_u}\int_{-\pi/2}^{\pi/2}\cos\varphi\,d\varphi = 4\sqrt{A K_u}}.
 $$
 
 严格变分结果 $4\sqrt{AK_u}$ 低于均匀转角近似的 $\pi\sqrt{2AK_u} \approx 4.44\sqrt{AK_u}$（简单立方情形 $A = JS^2/a$），符合变分原理。
@@ -212,7 +212,7 @@ $$
 $$
 
 - **立方晶系多晶**：三轴易磁化（$K_1 > 0$，6 个 $\langle 100\rangle$ 等价方向）给出 $M_r = 0.8312\,M_s$；四轴易磁化（$K_1 < 0$，8 个 $\langle 111\rangle$ 等价方向）给出 $M_r = 0.866\,M_s$。
-- **一次反向直流退磁的微观非等价性**（S25 第 13–16 页）：若从饱和态施加反向直流场再撤去至宏观 $H=0, M=0$ 态，对畴壁位移主导的多晶，小角晶粒率先反向翻转，单轴情形临界翻转角为 $\theta_0 = 45^\circ$（立方三轴约 $31.75^\circ$、四轴约 $27.73^\circ$）；而对不可逆一致转动主导的单畴体系，最易翻转的是 $30^\circ\text{–}60^\circ$ 圆锥壳晶粒。这说明**同样宏观 $M=0$ 的退磁态，其微观磁畴分布高度依赖退磁历史**。
+- **一次反向直流退磁的微观非等价性**（S25 第 13–16 页）：若从饱和态施加反向直流场再撤去至宏观 $H=0, M=0$ 态，对畴壁位移主导的多晶，小角晶粒率先反向翻转，单轴情形由各向同性积分 $M = M_s\left(\int_{\theta_0}^{\pi/2}\cos\theta\sin\theta\,d\theta - \int_0^{\theta_0}\cos\theta\sin\theta\,d\theta\right) = M_s\left(\frac{1}{2} - \sin^2\theta_0\right) = 0$ 立得临界翻转角 $\theta_0 = 45^\circ$（立方三轴约 $31.75^\circ$、四轴约 $27.73^\circ$）；而对不可逆一致转动主导的单畴体系，最易翻转的是 $30^\circ\text{–}60^\circ$ 圆锥壳晶粒。这说明**同样宏观 $M=0$ 的退磁态，其微观磁畴分布高度依赖退磁历史**。
 
 ### 反磁化机制：一致转动、成核与畴壁钉扎
 
@@ -228,9 +228,26 @@ $$
 \boxed{\frac{\partial E}{\partial\theta} = 0 \iff \sin[2(\theta - \theta_0)] + 2h\sin\theta = 0,\qquad \frac{\partial^2 E}{\partial\theta^2} \ge 0}.
 $$
 
-当 $\theta_0 = 0$（沿易轴加场）时磁滞回线呈完美矩形，不可逆翻转场与矫顽场均达最大 $H_{\mathrm{sw}} = H_c = H_K$；随着 $\theta_0$ 增大，不可逆翻转场 $H_{\mathrm{sw}}(\theta_0) = H_K(\sin^{2/3}\theta_0 + \cos^{2/3}\theta_0)^{-3/2}$ 在 $\theta_0 = 45^\circ$ 处取最小值 $H_K/2$（注意：当 $45^\circ < \theta_0 < 90^\circ$ 时，磁化分量在发生不可逆跳变前已可逆过零，故实际矫顽场 $H_c = H_K\sin\theta_0\cos\theta_0 < H_{\mathrm{sw}}$）；当 $\theta_0 = 90^\circ$（沿难轴）时无磁滞、线性可逆饱和。
+为求不可逆跳变边界（**Stoner–Wohlfarth 星形线**），令 $\psi = \theta_0 - \theta$（磁矩自易轴向磁场一侧偏转的夹角，故 $\theta = \theta_0 - \psi$），将折合磁场分解为平行与垂直易轴分量 $(h_\parallel, h_\perp) = (h\cos\theta_0, h\sin\theta_0)$，则无量纲自由能 $e = E/(2K_u) = -\frac{1}{2}\cos^2\psi - h_\parallel\cos\psi - h_\perp\sin\psi$。联立临界条件 $\partial e/\partial\psi = 0$ 与失稳拐点条件 $\partial^2 e/\partial\psi^2 = 0$：
+
+$$
+\sin\psi\cos\psi + h_\parallel\sin\psi - h_\perp\cos\psi = 0,\qquad
+\cos 2\psi + h_\parallel\cos\psi + h_\perp\sin\psi = 0,
+$$
+
+解该线性方程组得参数方程 $h_\parallel = -\cos^3\psi,\; h_\perp = \sin^3\psi$，消参即得星形线方程与不可逆翻转场：
+
+$$
+\boxed{h_\parallel^{2/3} + h_\perp^{2/3} = 1 \implies H_{\mathrm{sw}}(\theta_0) = H_K(\sin^{2/3}\theta_0 + \cos^{2/3}\theta_0)^{-3/2}}.
+$$
+
+当 $\theta_0 = 0$（沿易轴加场）时磁滞回线呈完美矩形，$H_{\mathrm{sw}} = H_c = H_K$；随着 $\theta_0$ 增大，$H_{\mathrm{sw}}(\theta_0)$ 在 $\theta_0 = 45^\circ$ 处取极小值 $H_K/2$；而当 $45^\circ < \theta_0 \le 90^\circ$ 时，磁化投影在到达星形线发生不可逆跳变前已可逆通过 $M = 0$（即 $\theta = \pi/2$），将 $\theta = \pi/2,\; h = -H_c/H_K$ 代入平衡方程 $\sin[2(\pi/2-\theta_0)] + 2h = 0$ 即得实际矫顽场 $H_c = H_K\sin\theta_0\cos\theta_0 < H_{\mathrm{sw}}$（$\theta_0 = 90^\circ$ 沿难轴时无磁滞、线性可逆饱和）。
 
 ![铁磁体初始磁化四阶段、磁滞回线与 Stoner-Wohlfarth 一致转动](../../assets/solid-state/hysteresis-sw.png)
+
+![单轴磁晶各向异性相图与 Stoner–Wohlfarth 星形线及翻转场演化](../../assets/solid-state/anisotropy-sw-astroid.png)
+
+*图：单轴 $(K_1, K_2)$ 磁晶各向异性易轴/易面/易锥相图（左，对应 7.9 节判据），以及 Stoner–Wohlfarth 星形线与不可逆翻转场 $H_{\mathrm{sw}}(\theta_0)$、可逆矫顽场 $H_c(\theta_0)$ 随加场角度的演化（右，对应 7.12 节推导）。*
 
 2. **反磁畴成核与畴壁钉扎**：绝大多数宏观磁体的实际矫顽力远低于理论一致转动极限 $H_K$（**Brown 佯谬**），因为实际反磁化通过局部缺陷处**反磁畴形核（nucleation）**及随后**畴壁推移（propagation）**完成。晶体内的位错、晶界、第二相夹杂使畴壁能量随空间位置起伏，形成势垒将畴壁**钉扎（pinning）**：低场下畴壁在势阱内可逆弹性弯曲，当外场超过临界脱钉场时，畴壁突然跃过势垒触发不可逆的**巴克豪森跳跃**，导致能量耗散（磁滞损耗）与矫顽力增大。
 
@@ -243,7 +260,8 @@ $$
 \boxed{\tau = \tau_0\exp\!\left(\frac{\Delta}{k_BT}\right),\qquad \tau_0 \sim 10^{-9}\ \mathrm{s}},
 $$
 
-宏观响应呈指数弛豫 $I_n(t) = I_{n0}(1 - e^{-t/\tau})$，温度越高弛豫越快。对纳米单畴粒子，当观测时间 $t_{\mathrm{meas}} > \tau$（温度高于阻塞温度 $T_B$）时即呈现超顺磁性（例如半径 $3.5\ \mathrm{nm}$ 的 Co 颗粒，在 $260\ \mathrm{K}$ 弛豫时间为 $332\ \mathrm{s}$，升温至 $340\ \mathrm{K}$ 骤降至 $0.6\ \mathrm{s}$，而半径增至 $5.0\ \mathrm{nm}$ 时在 $300\ \mathrm{K}$ 可稳定超过 $10^{12}$ 年）。
+宏观磁极化响应（肯奈利 SI 记法，对应标准 SI 的 $M(t)$）呈指数弛豫 $I_n(t) = I_{n0}(1 - e^{-t/\tau})$，温度越高弛豫越快。对纳米单畴粒子，当观测时间 $t_{\mathrm{meas}} > \tau$（温度高于阻塞温度 $T_B$）时即呈现超顺磁性（例如半径 $3.5\ \mathrm{nm}$ 的 Co 颗粒，在 $260\ \mathrm{K}$ 弛豫时间为 $332\ \mathrm{s}$，升温至 $340\ \mathrm{K}$ 骤降至 $0.6\ \mathrm{s}$，而半径增至 $5.0\ \mathrm{nm}$ 时在 $300\ \mathrm{K}$ 可稳定超过 $10^{12}$ 年）。
+
 - **超快磁动力学与全光翻转**：利用飞秒激光**泵浦–探测（Pump–Probe）**技术，在皮秒乃至亚皮秒时间尺度可直接触发超快退磁甚至无外磁场的**全光磁翻转（All-Optical Switching）**，开启了太赫兹超快自旋电子学前沿。
 
 <!-- /course:body -->

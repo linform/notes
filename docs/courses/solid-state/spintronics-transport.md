@@ -37,7 +37,7 @@ $$
 \mathrm{MR} = \frac{R(H) - R(0)}{R(0)}\quad\text{或}\quad \frac{R_{\mathrm{AP}} - R_{\mathrm{P}}}{R_{\mathrm{P}}}.
 $$
 
-自旋电子学中的磁阻家族涵盖多种迥异的微观机制：
+其中以低阻态 $R_{\mathrm{P}}$ 为分母的称为“乐观定义（optimistic MR）”，原则上可超过 $100\%$（如现代 MTJ 达数百百分比）；而以高阻态 $R_{\mathrm{AP}}$ 为分母的“悲观定义” $(R_{\mathrm{AP}}-R_{\mathrm{P}})/R_{\mathrm{AP}}$ 则恒不超过 $100\%$。自旋电子学中的磁阻家族涵盖 OMR、AMR、GMR、TMR、利用铁磁金属/顺磁绝缘体双交换或临界涨落实现的**庞磁阻（CMR，见 7.7 节）**，以及重金属/磁性绝缘体界面特有的**自旋霍尔磁阻（SMR，见 [6.9 节](#69)）**等六类机制：
 
 ![磁阻效应家族（OMR–SMR）物理机制与量级总览](../../assets/solid-state/mr-family-overview.png)
 
@@ -62,7 +62,7 @@ $$
 
 ### Mott 双电流通道模型与巨磁阻（GMR）
 
-传统电子学把电流视为无自旋区分的单通道；1936 年 Mott 指出，在低于居里温度的铁磁过渡金属中，自旋向上（$\uparrow$）与自旋向下（$\downarrow$）的 $3d$ 能带因交换劈裂在费米面处具有**截然不同的态密度** $D_\uparrow(E_F) \ne D_\downarrow(E_F)$。只要自旋翻转散射长度远大于电子平均自由程，两个自旋通道便近似独立并联导电，且多数自旋与少数自旋承受不同的散射电阻（记作 $R_\uparrow$ 与 $R_\downarrow$，通常少数自旋 $d$ 态密度更高，散射更强）。
+传统电子学把电流视为无自旋区分的单通道；1936 年 Mott 指出，在低于居里温度的铁磁过渡金属中，自旋向上（$\uparrow$）与自旋向下（$\downarrow$）的 $3d$ 能带因交换劈裂在费米面处具有**截然不同的态密度** $\mathcal D_\uparrow(E_F) \ne \mathcal D_\downarrow(E_F)$。只要自旋翻转散射长度远大于电子平均自由程，两个自旋通道便近似独立并联导电，且多数自旋与少数自旋承受不同的散射电阻（记作 $R_\uparrow$ 与 $R_\downarrow$，通常少数自旋 $d$ 态密度更高，散射更强）。
 
 1986 年 Peter Grünberg 发现 $\mathrm{Fe/Cr/Fe}$ 三层膜中，通过非磁金属 Cr 的层间 RKKY 振荡耦合（见 7.7 节），适当厚度下两层 Fe 的零场磁化呈**反平行（AP）排列**。1988 年 Albert Fert 团队（$(\mathrm{Fe/Cr})_{60}$ 超晶格）与 Grünberg 团队分别独立发现外磁场将磁化拉至**平行（P）排列**时电阻剧降，即**巨磁阻效应（GMR，2007 年诺贝尔物理学奖）**。
 
@@ -80,26 +80,33 @@ $$
 R_{\mathrm{AP}} = \frac{1}{2}(R_\uparrow + R_\downarrow).
 $$
 
-二者之差恒非负，给出巨磁阻比值：
+通分作差 $R_{\mathrm{AP}} - R_{\mathrm{P}} = \frac{1}{2}(R_\uparrow+R_\downarrow) - \frac{2R_\uparrow R_\downarrow}{R_\uparrow+R_\downarrow} = \frac{(R_\uparrow - R_\downarrow)^2}{2(R_\uparrow + R_\downarrow)} \ge 0$，再除以 $R_{\mathrm{P}}$ 即得巨磁阻比值：
 
 $$
 \boxed{\mathrm{GMR} \equiv \frac{R_{\mathrm{AP}} - R_{\mathrm{P}}}{R_{\mathrm{P}}} = \frac{(R_\uparrow - R_\downarrow)^2}{4 R_\uparrow R_\downarrow} \ge 0}.
 $$
 
-为在极小磁场下获得灵敏开关响应，S. S. P. Parkin 等发展了**自旋阀（Spin Valve）**结构（如 $\mathrm{IrMn/Co/Cu/Co}$）：利用反铁磁层（IrMn）的交换偏置将一层铁磁体钉扎为**参考层（pinned layer）**，另一层为易翻转的**自由层（free layer）**，成功推动了硬盘读出磁头记录密度提升三个量级。
+实验测量分为**面内电流（CIP）**与**垂直电流（CPP）**两种几何：CIP 要求各膜层厚度 $t < l_{\mathrm{mfp}}$（电子平均自由程），否则自旋在到达另一铁磁层前即发生动量散射；CPP 仅要求 $t < L_{sf}$（自旋扩散长度，常远大于 $l_{\mathrm{mfp}}$），可避免非磁间隔层分流效应，因而通常测得更大的 GMR 比值。为在极小磁场下获得灵敏开关响应，S. S. P. Parkin 等发展了**自旋阀（Spin Valve）**结构（如 $\mathrm{IrMn/Co/Cu/Co}$）：利用反铁磁层（IrMn）的交换偏置将一层铁磁体钉扎为**参考层（pinned layer）**，另一层为易翻转的**自由层（free layer）**，成功推动了硬盘读出磁头记录密度提升三个量级。
 
 ### 隧道磁阻（TMR）与磁隧道结（MTJ）
 
 若把 GMR 结构中的非磁金属隔离层换成厚度仅 $1\text{–}2\ \mathrm{nm}$ 的超薄绝缘势垒层（如非晶 $\mathrm{Al_2O_3}$ 或单晶 $\mathrm{MgO}$），构成**铁磁/绝缘体/铁磁磁隧道结（MTJ）**，电子通过量子隧穿跨越势垒。
 
-假设隧穿过程自旋守恒，每个自旋通道的电导正比于两侧铁磁电极费米面处同自旋态密度之积（**Jullière 模型**，1975）：
+按费米黄金定则并假设隧穿过程自旋守恒，每个自旋通道的隧穿电导正比于两侧铁磁电极费米面处同自旋态密度之积（**Jullière 模型**，1975；以下比值中体系体积相消）：
 
 $$
-G_{\mathrm{P}} \propto D_1^\uparrow D_2^\uparrow + D_1^\downarrow D_2^\downarrow, \qquad
-G_{\mathrm{AP}} \propto D_1^\uparrow D_2^\downarrow + D_1^\downarrow D_2^\uparrow.
+G_{\mathrm{P}} \propto \mathcal D_{1,\uparrow} \mathcal D_{2,\uparrow} + \mathcal D_{1,\downarrow} \mathcal D_{2,\downarrow}, \qquad
+G_{\mathrm{AP}} \propto \mathcal D_{1,\uparrow} \mathcal D_{2,\downarrow} + \mathcal D_{1,\downarrow} \mathcal D_{2,\uparrow}.
 $$
 
-定义第 $i$ 个铁磁电极的自旋极化率 $P_i = \frac{D_i^\uparrow - D_i^\downarrow}{D_i^\uparrow + D_i^\downarrow}$，利用 $G = 1/R$，得到：
+定义第 $i$ 个铁磁电极的自旋极化率 $P_i = \frac{\mathcal D_{i,\uparrow} - \mathcal D_{i,\downarrow}}{\mathcal D_{i,\uparrow} + \mathcal D_{i,\downarrow}}$，引入归一化子带权重 $n_i^{\uparrow,\downarrow} = \frac{\mathcal D_{i,\uparrow/\downarrow}}{\mathcal D_{i,\uparrow}+\mathcal D_{i,\downarrow}} = \frac{1 \pm P_i}{2}$，立即写出
+
+$$
+G_{\mathrm{P}} \propto n_1^\uparrow n_2^\uparrow + n_1^\downarrow n_2^\downarrow = \frac{1 + P_1 P_2}{2}, \qquad
+G_{\mathrm{AP}} \propto n_1^\uparrow n_2^\downarrow + n_1^\downarrow n_2^\uparrow = \frac{1 - P_1 P_2}{2},
+$$
+
+利用 $G = 1/R$，得到 **Jullière TMR 公式**（若采用半金属电极 $P_1 = P_2 = 1$，则理论 $\mathrm{TMR} \to \infty$）：
 
 $$
 \boxed{\mathrm{TMR} \equiv \frac{R_{\mathrm{AP}} - R_{\mathrm{P}}}{R_{\mathrm{P}}} = \frac{G_{\mathrm{P}} - G_{\mathrm{AP}}}{G_{\mathrm{AP}}} = \frac{2 P_1 P_2}{1 - P_1 P_2}}.
@@ -138,7 +145,7 @@ $$
 \boxed{\rho_{xy} = R_0 B + R_S \mu_0 M},
 $$
 
-其中反常霍尔项在低场下常远大于常霍尔项，且直接复刻磁化强度 $M(H)$ 的磁滞回线。
+其中常霍尔系数 $R_0 = R_H = \frac{1}{nq}$ 与 6.1 节经典霍尔系数完全一致（注：自旋电子学文献惯常将横向霍尔电阻率记作 $\rho_{xy}$，对应 6.1 节矩阵约定下的 $\rho_H \equiv \rho_{yx} = -\rho_{xy}$），而反常霍尔项在低场下常远大于常霍尔项，且直接复刻磁化强度 $M(H)$ 的磁滞回线。拓扑量子霍尔亚家族则按对称性破缺与边缘态手性一脉相承：强外磁场破缺时间反演对称性（TRS）产生**量子霍尔效应（QHE）**的单向手性边缘态；零外场下强 SOC 诱导能带反转且保持 TRS，产生**量子自旋霍尔效应（QSHE）**中受 TRS 保护的自旋–动量锁定螺旋边缘态；若进一步引入铁磁交换劈裂在零磁场下主动破缺 TRS，则压制其中一条螺旋分支，留下单一无耗散手性边缘导电通道，即**量子反常霍尔效应（QAHE）**。
 
 ![巨磁阻 Mott 双自旋通道模型与霍尔效应家族几何对比](../../assets/solid-state/gmr-hall-mechanisms.png)
 
@@ -163,15 +170,17 @@ $$
 \mathbf j_c = \theta_{\mathrm{SH}}\,\frac{2e}{\hbar}\,(\mathbf j_s \times \hat{\boldsymbol\sigma})},
 $$
 
-其中 $\hat{\boldsymbol\sigma}$ 为自旋极化方向单位矢量，无量纲系数 $\theta_{\mathrm{SH}} = \sigma_{\mathrm{SH}}/\sigma$ 称为**自旋霍尔角**，度量电荷流与自旋流之间的转换效率（对重金属 Pt、$\beta$-Ta、$\beta$-W，$|\theta_{\mathrm{SH}}|$ 可达 $0.05\text{–}0.4$）。上式按**角动量流密度**单位（$\mathrm{J\cdot m^{-2}}$）书写 $\mathbf j_s$，故出现转换因子 $\frac{\hbar}{2e}$；若改用“等效电荷流密度”单位（$\mathrm{A\cdot m^{-2}}$）定义 $\mathbf j_s$，则可省去 $\frac{\hbar}{2e}$ 因子（如课件 S18 第 46、68 页写法；叉乘次序与 $\theta_{\mathrm{SH}}$ 正负号约定相互配套，实验上常取 Pt 的 $\theta_{\mathrm{SH}}>0$ 为正基准）。
+其中 $\hat{\boldsymbol\sigma}$ 为自旋极化方向单位矢量，无量纲系数 $\theta_{\mathrm{SH}} = \sigma_{\mathrm{SH}}/\sigma$ 称为**自旋霍尔角**，度量电荷流与自旋流之间的转换效率（对重金属 Pt、$\beta$-Ta、$\beta$-W，$|\theta_{\mathrm{SH}}|$ 可达 $0.05\text{–}0.4$）。从微观图像看，为何 DSHE 与 ISHE 二者采用同一形式 $\times\hat{\boldsymbol\sigma}$？在纯自旋流 $\mathbf j_s$ 中，$\uparrow$ 与 $\downarrow$ 电子既沿**相反方向**运动，又因 SOC 承受**相反手性**的横向偏转，负负得正之下两种自旋电子反而共同偏往**同一侧**样品边缘，从而净电荷在横向积累形成可测电压！上式按**角动量流密度**单位（$\mathrm{J\cdot m^{-2}}$）书写 $\mathbf j_s$，故出现转换因子 $\frac{\hbar}{2e}$；若改用“等效电荷流密度”单位（$\mathrm{A\cdot m^{-2}}$）定义 $\mathbf j_s$，则可省去 $\frac{\hbar}{2e}$ 因子（如课件 S18 第 46、68 页写法；叉乘次序与 $\theta_{\mathrm{SH}}$ 正负号约定相互配套，实验上常取 Pt 的 $\theta_{\mathrm{SH}}>0$ 为正基准）。
 
-### 微观物理机制（与反常霍尔效应同源）
+### 微观物理机制（与反常霍尔效应同源）与自旋霍尔磁阻（SMR）
 
-AHE 与 SHE 共享三类 SOC 微观机制，实验中可通过反常霍尔电阻率 $\rho_{ah}$ 与纵向电阻率 $\rho_{xx}$ 的标度关系加以区分：
+AHE 与 SHE 共享三类 SOC 微观机制，由 6.1 节电阻率张量求逆公式 $\rho_{yx} = \frac{\sigma_{xy}}{\sigma_{xx}^2 + \sigma_{xy}^2}$ 在弱霍尔角极限（$|\sigma_{xy}| \ll \sigma_{xx}$）立得 $\rho_{ah} \approx \frac{\sigma_{xy}}{\sigma_{xx}^2} = \sigma_{xy}\rho_{xx}^2$，从而直接导出实验中区分三类机制的标度律：
 
-1. **内禀机制（Intrinsic）**：源于完整晶体能带在 SOC 下产生的非零**贝里曲率（Berry curvature）**，给波包速度增加反常速度项 $\mathbf v_a \propto -\dot{\mathbf k}\times\boldsymbol\Omega(\mathbf k)$，对应 $\sigma_{ah}^{\mathrm{int}} = \text{const} \implies \rho_{ah} \propto \rho_{xx}^2$。
-2. **外禀斜散射（Skew Scattering，Smit 1958）**：电子在杂质势场的相对论等效磁场 $\mathbf B_{\mathrm{eff}} \propto \mathbf v\times\nabla V$ 下发生自旋相关的不对称偏转，特征标度 $\rho_{ah} \propto \rho_{xx}$，在高纯低阻导体中常占主导。
-3. **外禀侧跳（Side Jump，Berger 1970）**：波包经杂质散射后中心发生与自旋相关的横向位移 $\Delta y$，标度为 $\rho_{ah} \propto \rho_{xx}^2$，几乎不依赖散射势半径与符号。
+1. **内禀机制（Intrinsic）**：源于完整晶体能带在 SOC 下产生的非零**贝里曲率（Berry curvature）**，给波包速度增加反常速度项 $\mathbf v_a \propto -\dot{\mathbf k}\times\boldsymbol\Omega(\mathbf k)$，对应 $\sigma_{xy}^{\mathrm{int}} \propto \tau^0 = \text{const} \implies \rho_{ah} \propto \rho_{xx}^2$。
+2. **外禀斜散射（Skew Scattering，Smit 1958）**：电子在杂质势场的相对论等效磁场 $\mathbf B_{\mathrm{eff}} \propto \mathbf v\times\nabla V$ 下发生自旋相关的不对称偏转，其电导率 $\sigma_{xy}^{\mathrm{skew}} \propto \tau \propto \sigma_{xx} = 1/\rho_{xx}$，代入即得特征标度 $\rho_{ah} \propto \rho_{xx}$，在高纯低阻导体中常占主导。
+3. **外禀侧跳（Side Jump，Berger 1970）**：波包经杂质散射后中心发生与自旋相关的横向位移 $\Delta y$，对应 $\sigma_{xy}^{\mathrm{sj}} \propto \tau^0$，标度同样为 $\rho_{ah} \propto \rho_{xx}^2$，几乎不依赖散射势半径与符号。
+
+此外，将强 SOC 重金属与磁性绝缘体组成双层膜（如 Pt/YIG）时，会产生特有的**自旋霍尔磁阻（SMR, Spin Hall Magnetoresistance）**：通入 Pt 的电流经 DSHE 产生垂直流向界面的纯自旋流；当界面自旋极化 $\hat{\boldsymbol\sigma} \parallel \mathbf M$ 时，自旋流被绝缘体界面反射回 Pt 并经 ISHE 转化为与原电流同向的附加电流（呈**低阻态**），而当 $\hat{\boldsymbol\sigma} \perp \mathbf M$ 时，自旋角动量作为自旋转移矩被界面吸收，削弱了反射 ISHE 电流（呈**高阻态**），据此可通过全电学电阻测量间接读取磁性绝缘体的表面磁化取向。
 
 ### 早期光学探测（半导体体系）
 
@@ -188,7 +197,7 @@ AHE 与 SHE 共享三类 SOC 微观机制，实验中可通过反常霍尔电阻
 
 ### 1. 非局域自旋阀（NLSV, Non-Local Spin Valve）
 
-在铁磁电极（FM）与非磁通道（NM，如 Cu、Al）之间通入电流，将自旋极化注入 NM；远离电流回路的一侧不存在电荷流，仅存在由化学势劈裂（$\mu_\uparrow \ne \mu_\downarrow$）驱动的纯自旋扩散流，其幅度随距离按**自旋扩散长度（Spin Diffusion Length）$L_{sf}$** 指数衰减：
+在铁磁电极（FM）与非磁通道（NM，如 Cu、Al）之间通入电流，将自旋极化注入 NM；远离电流回路的一侧不存在电荷流，仅存在由化学势劈裂（$\mu_\uparrow \ne \mu_\downarrow$）驱动的纯自旋扩散流。一维稳态自旋扩散方程 $\frac{d^2\Delta\mu_s}{dx^2} = \frac{\Delta\mu_s}{L_{sf}^2}$（其中 $L_{sf} = \sqrt{D\tau_{sf}}$ 为**自旋扩散长度**，$D$ 为扩散常数、$\tau_{sf}$ 为自旋弛豫时间）直接给出随距离的指数衰减规律（强 SOC 重金属如 Pt 因自旋翻转散射剧烈、$\tau_{sf}$ 极短，导致 $L_{sf}$ 仅数纳米）：
 
 $$
 \Delta\mu_s(x) \propto e^{-x/L_{sf}}.
@@ -211,13 +220,19 @@ $$
 \boxed{\frac{d\mathbf M}{dt} = -\gamma\mu_0\mathbf M\times\mathbf H_{\mathrm{eff}} + \frac{\alpha}{M}\left(\mathbf M\times\frac{d\mathbf M}{dt}\right)},
 $$
 
-其中 $\gamma$ 为旋磁比，$\alpha$ 为 Gilbert 阻尼系数（上式采用**【标准 SI 制】**，高斯 CGS 制等价写法见 7.9 节 FMR 条目）。进动的铁磁磁矩跨过 FM/NM 界面向邻接非磁金属持续“泵出”纯自旋流（Tserkovnyak et al. 2002；Saitoh et al. 2006）：
+其中 $\gamma$ 为旋磁比，$\alpha$ 为无量纲 Gilbert 阻尼系数（与 7.9 节 FMR 阻尼参数 $G$ 对应：高斯 CGS 制下 $\alpha = G/(\gamma M_s)$，标准 SI 制下对应 $\alpha = G/(\gamma\mu_0 M_s)$；上式第一项描述磁矩绕有效场 $\mathbf H_{\mathrm{eff}}$ 的保守拉莫尔进动，第二项描述使其驰豫回 $\mathbf H_{\mathrm{eff}}$ 方向的阻尼力矩，采用**【标准 SI 制】**，高斯 CGS 制等价写法见 7.9 节）。进动的铁磁磁矩跨过 FM/NM 界面垂直向上泵出纯自旋流（Tserkovnyak et al. 2002；Saitoh et al. 2006；注意此处 $\mathbf J_s$ 矢量的方向表示注入自旋的**极化方向**，而空间传输方向垂直于界面，与 6.9 节沿空间流向定义的 $\mathbf j_s$ 区分）：
 
 $$
 \boxed{\mathbf J_s = \frac{\hbar g_r^{\uparrow\downarrow}}{4\pi M^2}\left(\mathbf M\times\frac{\partial\mathbf M}{\partial t}\right)},
 $$
 
-其中 $g_r^{\uparrow\downarrow}$ 为界面自旋混合电导。该自旋流既包含沿静磁化方向的**直流分量（DC）**（正比于进动锥角平方 $\propto P_{\mathrm{MW}}$），也包含比 DC 分量大 1–2 个量级的**高频交流分量（AC）**（正比于微波场幅度 $\propto \sqrt{P_{\mathrm{MW}}}$，Dahai Wei et al., *Nature Commun.* 2014 首次直接探测到 AC-ISHE）。进入 Pt 层后经 ISHE 转化为可测横向电压，在共振场 $H_{\mathrm{FMR}}$ 处呈现对称洛伦兹峰，且磁化反向时电压反号。
+其中 $g_r^{\uparrow\downarrow}$ 为界面自旋混合电导。在小进动锥角 $\theta \ll 1$ 下令 $\mathbf M(t) \approx M_s[\hat{\mathbf z} + \theta(\hat{\mathbf x}\cos\omega t + \hat{\mathbf y}\sin\omega t)]$，直接展开外积：
+
+$$
+\mathbf M\times\frac{\partial\mathbf M}{\partial t} \approx M_s^2\omega\Big[\theta^2\hat{\mathbf z} - \theta(\hat{\mathbf x}\cos\omega t + \hat{\mathbf y}\sin\omega t)\Big],
+$$
+
+立见该自旋流既包含沿静磁化方向的**直流分量（DC）**（正比于进动锥角平方 $\theta^2 \propto P_{\mathrm{MW}}$），也包含比 DC 分量大 1–2 个量级的**高频交流分量（AC）**（正比于锥角与微波场幅度 $\theta \propto \sqrt{P_{\mathrm{MW}}}$，Dahai Wei et al., *Nature Commun.* 2014 首次直接探测到 AC-ISHE）。进入 Pt 层后经 ISHE 转化为可测横向电压，在共振场 $H_{\mathrm{FMR}}$ 处呈现对称洛伦兹峰，且磁化反向时电压反号。
 
 ### 自旋霍尔器件应用：SOT-MRAM
 

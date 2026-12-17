@@ -56,20 +56,21 @@ $$
 
 ### 经典欧姆定律与 Wiedemann–Franz 定律
 
-在碰撞机制上，Drude 设想电子两次碰撞间作直线匀加速运动，碰撞后动量完全无规化。若平均自由程为 $\bar l$、平均热运动速率为 $\bar v$，早期的平均加速估算取漂移速度 $\mathbf v_d \approx \frac{1}{2}\mathbf a\tau = -\frac{e\bar l}{2m_e\bar v}\mathbf E$（严格弛豫时间推导无因子 $1/2$，见 [5.3 节](#53)），给出电导率
+在碰撞机制上，Drude 设想电子两次碰撞间作直线匀加速运动，碰撞后动量完全无规化。若平均自由程为 $\bar l$、平均热运动速率为 $\bar v$，早期的等碰撞间隔模型取自由加速平均时间 $\tau/2$，给出漂移速度 $\mathbf v_d \approx \frac{1}{2}\mathbf a\tau = -\frac{e\bar l}{2m_e\bar v}\mathbf E$；而在严格无记忆泊松散射图像中，距上次碰撞已历经时间 $t$ 的概率分布为 $P(t) = \frac{1}{\tau}e^{-t/\tau}$，平均时间间隔为 $\int_0^\infty t P(t)\,dt = \tau$，从而无因子 $1/2$（见 [5.3 节](#53)）。按早期 Drude 估算给出电导率
 
 $$
-\sigma_{\mathrm{Drude,0}} = \frac{ne^2\bar l}{2m_e\bar v}.
+\sigma_{\mathrm{Drude,0}} = \frac{ne^2\bar l}{2m_e\bar v} = \frac{ne^2\tau}{2m_e}.
 $$
 
-结合气体分子运动论热导率 $\kappa = \frac{1}{3}c_V \bar v \bar l$、经典单原子气体比热 $c_V = \frac{3}{2}nk_B$ 及均方速率 $\overline{v^2} = \frac{3k_BT}{m_e}$，得到热导与电导之比：
+结合气体分子运动论热导率 $\kappa = \frac{1}{3}c_V \bar v \bar l \approx \frac{1}{3}c_V \overline{v^2}\tau$、经典单原子气体比热 $c_V = \frac{3}{2}nk_B$ 及均方速率 $\overline{v^2} = \frac{3k_BT}{m_e}$：
 
 $$
-\frac{\kappa}{\sigma T} = L_{\mathrm{classic}} = 3\left(\frac{k_B}{e}\right)^2 \approx 2.23\times 10^{-8}\ \mathrm{W\cdot\Omega\cdot K^{-2}}
-\quad\text{（若用 }\sigma=\frac{ne^2\tau}{m_e}\text{ 则为 }\frac{3}{2}\left(\frac{k_B}{e}\right)^2\text{）}.
+\frac{\kappa}{\sigma_{\mathrm{Drude,0}} T}
+= \frac{\frac{1}{3}\left(\frac{3}{2}nk_B\right)\left(\frac{3k_BT}{m_e}\right)\tau}{\frac{ne^2\tau}{2m_e}\,T}
+= 3\left(\frac{k_B}{e}\right)^2 \approx 2.23\times 10^{-8}\ \mathrm{W\cdot\Omega\cdot K^{-2}}
 $$
 
-这一常比值定性解释了 1853 年的经验 **Wiedemann–Franz 定律**，但纯属**双重误差抵消**的巧合：经典热容高估了约两个量级，而经典均方速率 $\overline{v^2}$ 相比真实费米速率 $v_F^2$ 又低估了约两个量级，二者在乘积 $c_V v^2$ 中恰好互相补偿。
+（若采用严格弛豫时间电导率 $\sigma = \frac{ne^2\tau}{m_e}$，则上式变为 $L_{\mathrm{classic}} = \frac{3}{2}\left(\frac{k_B}{e}\right)^2 \approx 1.11\times 10^{-8}\ \mathrm{W\cdot\Omega\cdot K^{-2}}$）。这一常比值定性解释了 1853 年的经验 **Wiedemann–Franz 定律**，但纯属**双重误差抵消**的巧合：对比 [5.2 节](#52-sommerfeld) 的量子结果，经典热容高估了约两个量级（$c_{V,\mathrm{cl}}/c_{V,q} = \frac{3}{\pi^2}\frac{T_F}{T} \sim 10^2$），而经典均方速率相比真实费米速率又低估了约两个量级（$\overline{v^2}/v_F^2 = \frac{3}{2}\frac{T}{T_F} \sim 10^{-2}$），二者在乘积 $c_V v^2$ 中恰好互相补偿（仅相差常数因子 $\frac{9}{2\pi^2}$）。
 
 ### 经典理论的三大困难
 
@@ -100,7 +101,7 @@ N = 2\cdot\frac{\mathcal V}{8\pi^3}\cdot\frac{4}{3}\pi k_F^3 = \frac{\mathcal V 
 \implies \boxed{k_F = (3\pi^2 n)^{1/3},\quad E_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3},\quad T_F = \frac{E_F}{k_B}}.
 $$
 
-普通金属 $E_F \approx 2\text{–}10\ \mathrm{eV}$，$T_F \approx 10^4\text{–}10^5\ \mathrm{K}$，$v_F = \hbar k_F/m_e \sim 10^6\ \mathrm{m/s}$。即使在 $T = 0\ \mathrm{K}$，电子仍具有极高的零点动能：
+普通金属 $E_F \approx 2\text{–}10\ \mathrm{eV}$，$T_F \approx 10^4\text{–}10^5\ \mathrm{K}$，$v_F = \hbar k_F/m_e \sim 10^6\ \mathrm{m/s}$。由三维态密度定义 $\mathcal D(\varepsilon) = \frac{1}{\mathcal V}\frac{dN}{d\varepsilon}$，即使在 $T = 0\ \mathrm{K}$，电子仍具有极高的零点动能：
 
 $$
 \mathcal D(\varepsilon) = \frac{1}{2\pi^2}\left(\frac{2m_e}{\hbar^2}\right)^{3/2}\varepsilon^{1/2}
@@ -116,27 +117,34 @@ $$
 I = \int_0^\infty Q(\varepsilon)\left(-\frac{\partial f}{\partial\varepsilon}\right)d\varepsilon.
 $$
 
-将 $Q(\varepsilon)$ 在 $\mu$ 处泰勒展开，并把下限近似延拓至 $-\infty$（因 $\mu/(k_BT) \gg 1$，误差指数小），由对称性与标准积分 $\int_{-\infty}^\infty \xi^2 \frac{e^\xi}{(e^\xi+1)^2}\,d\xi = \frac{\pi^2}{3}$ 得：
+将 $Q(\varepsilon)$ 在 $\mu$ 处泰勒展开，并把下限近似延拓至 $-\infty$（因 $\mu/(k_BT) \gg 1$，误差指数小）；由于核函数 $-\partial f/\partial\varepsilon$ 关于 $\varepsilon=\mu$ 为偶函数，展开中的奇次幂项（包括一阶导数 $Q'(\mu)$ 项）积分严格为零，结合 $Q''(\mu) = H'(\mu) \approx H'(E_F)$ 与标准积分 $\int_{-\infty}^\infty \xi^2 \frac{e^\xi}{(e^\xi+1)^2}\,d\xi = \frac{\pi^2}{3}$，得：
 
 $$
 \boxed{I = Q(\mu) + \frac{\pi^2}{6}(k_BT)^2 Q''(\mu) + O(T^4)
 \approx Q(E_F) + (\mu-E_F)H(E_F) + \frac{\pi^2}{6}(k_BT)^2 H'(E_F)}.
 $$
 
-分别取 $H(\varepsilon) = \mathcal D(\varepsilon)$（粒子数守恒）和 $H(\varepsilon) = \varepsilon\mathcal D(\varepsilon)$（单位体积内能 $u$），结合三维自由电子 $\mathcal D'(\varepsilon) = \frac{1}{2}\mathcal D(\varepsilon)/\varepsilon$，立得：
+分别取 $H(\varepsilon) = \mathcal D(\varepsilon)$（粒子数守恒 $n = \text{const}$）和 $H(\varepsilon) = \varepsilon\mathcal D(\varepsilon)$（单位体积内能 $u$）。前者给出一般化学势修正 $(\mu-E_F)\mathcal D(E_F) = -\frac{\pi^2}{6}(k_BT)^2\mathcal D'(E_F)$；代入后者 $H'(E_F) = \mathcal D(E_F) + E_F\mathcal D'(E_F)$ 时，$(\mu-E_F)E_F\mathcal D(E_F)$ 与 $\frac{\pi^2}{6}(k_BT)^2 E_F\mathcal D'(E_F)$ **对任意能带结构与空间维度均严格抵消**，从而普遍得到：
 
 $$
-\boxed{\mu(T) = E_F\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2 + O\!\left(\frac{T^4}{T_F^4}\right)\right]},
-$$
-
-$$
-u(T) = u_0 + \frac{\pi^2}{6}\mathcal D(E_F)(k_BT)^2
-= u_0\left[1 + \frac{5\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right],
+u(T) = u_0 + \frac{\pi^2}{6}\mathcal D(E_F)(k_BT)^2,
 \qquad
-\boxed{c_{V,e} = \left(\frac{\partial u}{\partial T}\right)_V = \frac{\pi^2}{3}k_B^2\mathcal D(E_F)T = \frac{\pi^2}{2}nk_B\frac{T}{T_F} \equiv \gamma T}.
+\boxed{c_{V,e} = \left(\frac{\partial u}{\partial T}\right)_V = \frac{\pi^2}{3}k_B^2\mathcal D(E_F)T \equiv \gamma T}.
 $$
 
-室温下 $T/T_F \sim 10^{-2}$，故电子热容仅约经典值的百分之一量级，圆满解决了经典比热难题；极低温时晶格热容 $c_{V,\mathrm{ph}} \propto T^3$ 衰减更快，电子线性热容 $\gamma T$ 成为主导（实验上以 $C_V/T$ 对 $T^2$ 作图提取截距 $\gamma$ 与斜率 $A$）。
+进一步代入三维自由电子的具体关系 $\mathcal D'(\varepsilon) = \frac{1}{2}\mathcal D(\varepsilon)/\varepsilon$、$\mathcal D(E_F) = \frac{3n}{2E_F}$ 与 $u_0 = \frac{3}{5}nE_F$，立得三维自由电子气的化学势、内能与热容：
+
+$$
+\boxed{\mu(T) = E_F\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2 + O\!\left(\frac{T^4}{T_F^4}\right)\right]},\qquad
+u(T) = u_0\left[1 + \frac{5\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right],\qquad
+c_{V,e} = \frac{\pi^2}{2}nk_B\frac{T}{T_F}.
+$$
+
+物理上只需做量纲估算即可理解这一线性热容：费米面附近仅约 $\sim T/T_F$ 比例的电子被热激发，每个电子平均获得 $\sim k_BT$ 的热能，故 $\Delta u \sim n\frac{T}{T_F}\cdot k_BT \implies c_{V,e} \sim nk_B\frac{T}{T_F}$。室温下 $T/T_F \sim 10^{-2}$，电子热容仅约经典值的百分之一量级，圆满解决了经典比热难题；极低温时晶格热容 $c_{V,\mathrm{ph}} \propto T^3$ 衰减更快，电子线性热容 $\gamma T$ 成为主导（实验上以 $C_V/T$ 对 $T^2$ 作图提取截距 $\gamma$ 与斜率 $A$）。
+
+![金属 Sommerfeld 展开核函数与低温热容线性诊断](../../assets/solid-state/sommerfeld-heat-capacity.png)
+
+*图：Fermi–Dirac 分布导数核函数 $-\partial f/\partial\varepsilon$ 在 $\mu$ 处的偶对称尖峰特性（左），以及极低温金属热容 $C_V/T\text{–}T^2$ 线性外推分离电子比热系数 $\gamma$ 与声子 $T^3$ 项（右）。*
 
 ## 5.3 弛豫时间动力学、电导率与量子热导率
 
@@ -169,7 +177,7 @@ $$
 
 ### 金属热导率与量子 Wiedemann–Franz 定律
 
-金属中的热传导主要由传导电子承担。由 $\mathbf J_Q = -\kappa\nabla T$，结合动理学热导率 $\kappa = \frac{1}{3}c_{V,e} v_F^2 \tau$，将量子电子比热 $c_{V,e} = \frac{\pi^2}{2}nk_B^2 T/E_F$ 与 $E_F = \frac{1}{2}m_e v_F^2$ 代入：
+金属中的热传导主要由传导电子承担。由于热流仅由费米面附近宽约 $k_BT$ 窗口内、以费米速率 $v_F$ 运动的电子携带（平均自由程 $l_F = v_F\tau$，各向同性下 $\langle v_x^2\rangle = \frac{1}{3}v_F^2$），故量子热导率公式中的特征速率是 $v_F$ 而非经典热运动速率 $\bar v$。由 $\mathbf J_Q = -\kappa\nabla T$，结合动理学热导率 $\kappa = \frac{1}{3}c_{V,e} v_F^2 \tau$，将量子电子比热 $c_{V,e} = \frac{\pi^2}{2}nk_B^2 T/E_F$ 与 $E_F = \frac{1}{2}m_e v_F^2$ 代入：
 
 $$
 \kappa = \frac{1}{3}v_F^2\tau \cdot \frac{\pi^2}{2}\frac{nk_B^2 T}{\frac{1}{2}m_e v_F^2}
@@ -202,7 +210,7 @@ $$
 
 ### 经典统计推导
 
-按 Maxwell–Boltzmann 速度分布，$d^3v$ 内单位体积电子数为 $dn = n_0\left(\frac{m_e}{2\pi k_BT}\right)^{3/2}e^{-m_ev^2/(2k_BT)}\,dv_x dv_y dv_z$。发射电流密度大小为：
+按 Maxwell–Boltzmann 速度分布，$d^3v$ 内单位体积电子数为 $dn = n_0\left(\frac{m_e}{2\pi k_BT}\right)^{3/2}e^{-m_ev^2/(2k_BT)}\,dv_x dv_y dv_z$。单位时间内穿过单位面积发射表面的电子来自表面内侧高为 $v_x\cdot 1$ 的通量柱体积（故被积函数多出一个 $v_x$ 因子），且平坦表面保持平行方向动量 $p_y, p_z$ 守恒，因此只有法向动能 $\frac{1}{2}m_e v_x^2 > \chi$ 的电子才能逸出：
 
 $$
 j_{\mathrm{cl}} = e\,n_0\left(\frac{m_e}{2\pi k_BT}\right)^{3/2}
@@ -227,19 +235,19 @@ $$
 2\frac{d^3k}{(2\pi)^3} = 2\left(\frac{m_e}{2\pi\hbar}\right)^3 d^3v = \frac{2m_e^3}{h^3}\,d^3v.
 $$
 
-对于能够逸出的高能电子，$\varepsilon = \frac{1}{2}m_e v^2 > \chi$，而在所有金属中 $\chi - E_F = W \sim 2\text{–}5\ \mathrm{eV} \gg k_BT$（即使在 $2000\ \mathrm{K}$，$k_BT \approx 0.17\ \mathrm{eV}$），因此 Fermi–Dirac 分布在高能尾部可精确近似为 Boltzmann 尾部：
+对于能够逸出的高能电子，$\varepsilon = \frac{1}{2}m_e v^2 > \chi$，而在所有金属中 $\chi - E_F = W \sim 2\text{–}5\ \mathrm{eV} \gg k_BT$（即使在 $2000\ \mathrm{K}$，$k_BT \approx 0.17\ \mathrm{eV}$），同时 $T \ll T_F \implies \mu(T) \approx E_F$，因此 Fermi–Dirac 分布在高能尾部可精确近似为 Boltzmann 尾部：
 
 $$
 f(\varepsilon) = \frac{1}{e^{(\varepsilon - E_F)/(k_BT)} + 1} \approx e^{E_F/(k_BT)} e^{-m_ev^2/(2k_BT)}.
 $$
 
-于是量子速度分布 $dn = \frac{2m_e^3}{h^3} e^{E_F/(k_BT)} e^{-m_ev^2/(2k_BT)}\,d^3v$ 与经典分布相比，仅需将前置系数作代换
+于是量子速度分布 $dn = \frac{2m_e^3}{h^3} e^{E_F/(k_BT)} e^{-m_ev^2/(2k_BT)}\,d^3v$ 与经典分布相比，相空间前置系数 $\frac{2m_e^3}{h^3}$ **不含经典归一化因子中的 $T^{-3/2}$**：
 
 $$
-n_0\left(\frac{m_e}{2\pi k_BT}\right)^{3/2} \;\longrightarrow\; 2\left(\frac{m_e}{2\pi\hbar}\right)^3 e^{E_F/(k_BT)}.
+j = e\frac{2m_e^3}{h^3} e^{E_F/(k_BT)} \underbrace{\left(\int_{-\infty}^\infty e^{-\frac{m_ev_y^2}{2k_BT}}dv_y \int_{-\infty}^\infty e^{-\frac{m_ev_z^2}{2k_BT}}dv_z\right)}_{2\pi k_BT/m_e} \underbrace{\left(\int_{\sqrt{2\chi/m_e}}^\infty v_x e^{-\frac{m_ev_x^2}{2k_BT}}dv_x\right)}_{(k_BT/m_e)e^{-\chi/(k_BT)}}.
 $$
 
-直接代入经典积分结果，即得 **Richardson–Dushman 热电子发射公式**：
+三项积分相乘直接给出净 $T^2$ 温变，即 **Richardson–Dushman 热电子发射公式**：
 
 $$
 \boxed{j = A_0 T^2 e^{-W/(k_BT)}, \qquad
@@ -270,13 +278,19 @@ $$
 
 1. **接触前**：真空能级（静止自由电子能量）对齐时，金属 A 的费米能级高于金属 B（$E_{FA}^{\mathrm{abs}} = E_{\mathrm{vac}} - W_A > E_{FB}^{\mathrm{abs}} = E_{\mathrm{vac}} - W_B$）。
 2. **电荷转移**：电子自发由高化学势（A）流向低化学势（B），使 A 带正电（电势升高至 $V_A$）、B 带负电（电势降低至 $V_B$）。
-3. **热力学平衡**：当两金属的电化学势（统一费米能级 $E_F$）完全拉齐时，净电子流为零。两金属外表面附近的真空能级错开量等于 $-e(V_A - V_B)$，由能量闭环立得**接触电势差（Volta 电势差）**：
+3. **热力学平衡**：当两金属的电化学势（统一费米能级 $E_F = E_{\mathrm{vac},A} - W_A = E_{\mathrm{vac},B} - W_B$）完全拉齐时，净电子流为零。由于电子带负电（$-e$），两金属外表面附近的局部真空能级满足：
+
+$$
+E_{\mathrm{vac},B} - E_{\mathrm{vac},A} = (-e V_B) - (-e V_A) = e(V_A - V_B) = W_B - W_A,
+$$
+
+从而立得**接触电势差（Volta 电势差）**：
 
 $$
 \boxed{V_A - V_B = \frac{1}{e}(W_B - W_A)}.
 $$
 
-由于 $W_A < W_B$，平衡后金属 A 电势更高（$V_A > V_B$），两金属外表面之间存在指向 B 的静电场。注意：这一静电场是平衡态的内建接触电势，不能构成闭合回路持续输出电能。
+由于 $W_A < W_B$，平衡后金属 A 电势更高（$V_A > V_B$），两金属外表面之间存在指向 B 的静电场。注意：在等温闭合回路中，两处异质结产生的接触电势差方向相反、大小严格抵消，因此总电动势为零，不能凭此持续输出电能；唯有当两结处于不同温度时才会出现净塞贝克（Seebeck）温差电动势。
 
 ![金属功函数、热电子发射势阱与双金属接触电势差示意](../../assets/solid-state/workfunction-contact.png)
 

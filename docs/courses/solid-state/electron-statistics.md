@@ -30,7 +30,7 @@ tags:
 
 来源：S12，第 2–7 页。
 
-定义样品总态密度 $D(\varepsilon)$，使 $D(\varepsilon)d\varepsilon$ 为能量区间内的单电子态数；若单位体积态密度为 $\mathcal D$，则 $D=\mathcal V\mathcal D$（注意课件 S12 第 4 页定义的 $D(\varepsilon)=\frac{1}{2\pi^2}(\frac{2m}{\hbar^2})^{3/2}\sqrt\varepsilon$ 不含体积因子，对应本文的单位体积态密度 $\mathcal D(\varepsilon)$；配图中将能量自变量简记为 $E$，即本节的 $\varepsilon$）。自旋简并且能带未单独计入自旋时，
+定义样品总态密度 $D(\varepsilon)$，使 $D(\varepsilon)d\varepsilon$ 为能量区间内的单电子态数；若单位体积态密度为 $\mathcal D$，则 $D=\mathcal V\mathcal D$（注意课件 S12 第 4 页定义的 $D(\varepsilon)=\frac{1}{2\pi^2}(\frac{2m}{\hbar^2})^{3/2}\sqrt\varepsilon$ 不含体积因子，对应本文的单位体积态密度 $\mathcal D(\varepsilon)$；配图中将能量自变量简记为 $E$，即本节的 $\varepsilon$）。在三维 BvK 周期边界条件下，每个分立 $\mathbf k$ 态占据的倒空间小胞体积为 $(2\pi)^3/\mathcal V$（故倒空间态密度为 $\mathcal V/(2\pi)^3$）。自旋简并且能带未单独计入自旋时，
 
 $$
 D(\varepsilon)=\frac{2\mathcal V}{(2\pi)^3}
@@ -38,7 +38,7 @@ D(\varepsilon)=\frac{2\mathcal V}{(2\pi)^3}
 \delta(\varepsilon-\varepsilon_n(\mathbf k)).
 $$
 
-在非临界等能面上也可写作 $D=2\mathcal V(2\pi)^{-3}\sum_n\int dS/|\nabla_{\mathbf k}\varepsilon_n|$，因此色散平坦处可积聚较多态。驻点处需另行分析奇性。**沿一条高对称线均匀取点，不能代替整个布里渊区的 DOS 积分。**
+在非临界等能面上，利用等能面 $\varepsilon$ 与 $\varepsilon+d\varepsilon$ 间的法向薄壳厚度 $dk_\perp=d\varepsilon/|\nabla_{\mathbf k}\varepsilon_n(\mathbf k)|$（即 $d^3k=dS\,dk_\perp$），可改写为 $D=2\mathcal V(2\pi)^{-3}\sum_n\int dS/|\nabla_{\mathbf k}\varepsilon_n|$，因此色散平坦处可积聚较多态。驻点处需另行分析奇性。**沿一条高对称线均匀取点，不能代替整个布里渊区的 DOS 积分。**
 
 以三维自由电子带底为零，能量低于 $\varepsilon$ 的态数为
 
@@ -54,14 +54,21 @@ $$
 \left(\frac{2m_e}{\hbar^2}\right)^{3/2}\sqrt\varepsilon},\qquad\varepsilon>0.
 $$
 
-二维面积 $A$、一维长度 $L$ 的抛物线色散给出（均含自旋 2）
+同理对二维面积 $A$、一维长度 $L$ 的抛物线色散先计能量低于 $\varepsilon$ 的态数（注意一维包含 $\pm k$ 区间总长 $2k$，均含自旋 2）：
+
+$$
+\mathcal N_{\mathrm{2D}}(\varepsilon)=\frac{2A}{(2\pi)^2}\pi k^2=\frac{Am_e\varepsilon}{\pi\hbar^2},\qquad
+\mathcal N_{\mathrm{1D}}(\varepsilon)=\frac{2L}{2\pi}(2k)=\frac{2L}{\pi\hbar}\sqrt{2m_e\varepsilon},
+$$
+
+对 $\varepsilon$ 求导即得
 
 $$
 D_{\mathrm{2D}}=\frac{Am_e}{\pi\hbar^2},\qquad
 D_{\mathrm{1D}}=\frac L{\pi\hbar}\sqrt{\frac{2m_e}{\varepsilon}}.
 $$
 
-一般各向同性单调色散 $\varepsilon=\alpha k^P$（$\alpha,P>0$）在 $d$ 维满足 $D\propto\varepsilon^{d/P-1}$。因此二维 Dirac 锥的 DOS 正比于相对 Dirac 点能量的绝对值。这个幂律不适用于二维鞍点，石墨烯 $M$ 点的 van Hove 奇性需要从鞍点色散单独求得。
+一般各向同性单调色散 $\varepsilon=\alpha k^P$（$\alpha,P>0$）在 $d$ 维满足 $\mathcal N\propto k^d\propto\varepsilon^{d/P}$，求导即得 $D=d\mathcal N/d\varepsilon\propto\varepsilon^{d/P-1}$。因此二维 Dirac 锥（$d=2,P=1$）的 DOS 正比于相对 Dirac 点能量的绝对值。这个幂律不适用于二维鞍点，石墨烯 $M$ 点的 van Hove 奇性需要从鞍点色散单独求得。
 
 ## 4.13 费米面、化学势与有限温度占据
 
@@ -79,7 +86,7 @@ $$
 
 零温金属由低到高填充至 $E_F=\mu(0)$。费米面由 $\varepsilon_n(\mathbf k)=E_F$ 定义，一维通常是点、二维是线、三维是面。对于带隙绝缘体，零温化学势可位于禁带内，不能把它简单等同于「最高已占据能级」，也没有穿过禁带的费米面。
 
-三维自由电子令 $n_e=N_e/\mathcal V$，由球内态数得到
+三维自由电子令 $n_e=N_e/\mathcal V$，由费米球内总态数 $N_e=\frac{2\mathcal V}{(2\pi)^3}\frac{4}{3}\pi k_F^3=\frac{\mathcal V k_F^3}{3\pi^2}$ 得到
 
 $$
 \boxed{k_F=(3\pi^2n_e)^{1/3}},\qquad
@@ -87,13 +94,13 @@ E_F=\frac{\hbar^2k_F^2}{2m_e},\quad
 T_F=\frac{E_F}{k_B},\quad v_F=\frac{\hbar k_F}{m_e}.
 $$
 
-当 $T\ll T_F$ 时，热激发主要发生在 $\mu$ 附近宽约 $k_BT$ 的窗口。经典 Boltzmann 极限要求有关能量满足 $\varepsilon-\mu\gg k_BT$，此时 $f\approx e^{-(\varepsilon-\mu)/(k_BT)}$；仅写 $\varepsilon\gg\mu$ 不足以判断。
+典型金属的费米能与费米温度分别在 $E_F\sim 2\text{–}10\ \mathrm{eV}$、$T_F\sim 10^4\text{–}10^5\ \mathrm K$ 量级；因此即便在室温（$300\ \mathrm K\ll T_F$，$k_BT\approx 0.026\ \mathrm{eV}\ll E_F$），金属电子气仍处于深度量子简并状态。当 $T\ll T_F$ 时，热激发主要发生在 $\mu$ 附近宽约 $k_BT$ 的窗口。经典 Boltzmann 极限要求有关能量满足 $\varepsilon-\mu\gg k_BT$，此时 $f\approx e^{-(\varepsilon-\mu)/(k_BT)}$；仅写 $\varepsilon\gg\mu$ 不足以判断。
 
 ![各维度自由电子态密度对比与费米分布热激发窗口](../../assets/solid-state/dos-fermi-window.png)
 
 ## 4.14 Sommerfeld 展开与电子热容
 
-来源：S12，第 13–19 页。以下固定 $N_e$ 和体积，并要求 DOS 在 $E_F$ 附近足够平滑，温度远低于相关能量尺度。
+来源：S12，第 13–19 页。以下固定 $N_e$ 和体积，并要求 DOS 在 $E_F$ 附近足够平滑，温度远低于相关能量尺度。由于 $T\ll T_F$ 时费米分布 $f(\varepsilon)$ 仅在 $\mu$ 附近宽约几个 $k_BT$ 的窗口内从 $1$ 陡降至 $0$，其导数 $-\partial f/\partial\varepsilon$ 是集中在 $\varepsilon=\mu$ 处的尖峰函数（完整分部积分推导见 5.2 节）。
 
 Sommerfeld 展开把费米分布积分转化为
 
@@ -113,16 +120,30 @@ $$
 \boxed{\mu(T)=E_F-\frac{\pi^2}{6}(k_BT)^2\frac{D'(E_F)}{D(E_F)}+O(T^4)}.
 $$
 
-三维抛物线带给出 $\mu=E_F[1-\pi^2(T/T_F)^2/12+\cdots]$；一维因 $D'<0$ 而低温先升高。二维常 DOS 的 $T^2$ 修正为零，但考虑带底后精确结果为
+物理上看，三维抛物线带满足 $D'(E_F)>0$，费米能上方可用态比下方多；升温激发电子时，为保持总电子数 $N_e$ 不变，化学势必须向下移动，给出 $\mu=E_F[1-\pi^2(T/T_F)^2/12+\cdots]$；相反，一维抛物线带因 $D'<0$ 而低温先升高。二维常 DOS 的 $T^2$ 修正为零，但从带底 $\varepsilon=0$ 直接精确积分：
+
+$$
+N_e=D_{\mathrm{2D}}\int_0^\infty\frac{d\varepsilon}{e^{(\varepsilon-\mu)/(k_BT)}+1}
+=D_{\mathrm{2D}}k_BT\ln\left(1+e^{\mu/(k_BT)}\right)=D_{\mathrm{2D}}E_F,
+$$
+
+解得精确结果为
 
 $$
 \mu(T)=k_BT\ln\left(e^{E_F/(k_BT)}-1\right)
 =E_F+k_BT\ln\left(1-e^{-E_F/(k_BT)}\right),
 $$
 
-低温有指数小的下降，不能说所有维度的化学势都随温度按同一个公式降低。
+可见低温存在指数级微小的下降 $O(k_BTe^{-E_F/(k_BT)})$——渐近级数形式下的 Sommerfeld 展开把积分下限延拓到 $-\infty$，因而漏掉了这一来自带底的指数小项；故不能说所有维度的化学势都随温度按同一个公式降低。
 
-总电子能量 $U=\int\varepsilon D(\varepsilon)f\,d\varepsilon$。用 $\Phi=\varepsilon D$ 展开，并代入刚求出的 $\delta\mu$，其中 $E_FD'(E_F)$ 项抵消：
+总电子能量 $U=\int\varepsilon D(\varepsilon)f\,d\varepsilon$。用 $\Phi=\varepsilon D$ 展开，代入 $\Phi'(\mu)=D(\mu)+\mu D'(\mu)$ 并保留至 $T^2$ 阶：
+
+$$
+U(T)-U(0)
+\approx E_FD(E_F)\delta\mu+\frac{\pi^2}{6}(k_BT)^2\big[D(E_F)+E_FD'(E_F)\big],
+$$
+
+代入刚求出的 $D(E_F)\delta\mu=-\frac{\pi^2}{6}(k_BT)^2D'(E_F)$，其中 $E_FD'(E_F)$ 项恰好精确抵消，留下
 
 $$
 U(T)-U(0)=\frac{\pi^2}{6}D(E_F)(k_BT)^2+O(T^4),
@@ -133,7 +154,7 @@ $$
 \gamma=\frac{\pi^2}{3}k_B^2D(E_F)}.
 $$
 
-三维自由电子有 $U(0)=3N_eE_F/5$、$D(E_F)=3N_e/(2E_F)$，故 $C_{V,e}=(\pi^2/2)N_ek_B T/T_F$。只有费米面附近少量电子参与热激发，是热容远小于经典估计的原因；不能给所有电子套用经典能量均分。
+（注意此处 $\gamma$ 采用样品总态密度 $D(E_F)$，对应总热容 $C_{V,e}$；5.2 节中讨论单位体积热容 $c_{V,e}$ 时使用单位体积态密度 $\mathcal D(E_F)$。）直观量级上，仅有费米面附近 $\sim D(E_F)k_BT$ 个电子各自吸收 $\sim k_BT$ 的热激发能量，故 $\Delta U\sim [D(E_F)k_BT](k_BT)=D(E_F)(k_BT)^2$，求导即得 $C_{V,e}\sim k_B^2D(E_F)T$。三维自由电子有 $U(0)=3N_eE_F/5$、$D(E_F)=3N_e/(2E_F)$，故 $C_{V,e}=(\pi^2/2)N_ek_B T/T_F$，热容远小于经典估计；不能给所有电子套用经典能量均分。
 
 普通三维金属的足够低温区常拟合 $C_V=\gamma T+AT^3$，分别来自电子和声学声子。画 $C_V/T$ 对 $T^2$，截距为 $\gamma$、斜率为 $A$；交叉温度约为 $\sqrt{\gamma/A}$，由材料决定。
 
@@ -141,7 +162,7 @@ $$
 
 来源：S12，第 20–23 页；S11，第 24–26 页。
 
-在普通独立电子能带图像中，金属的化学势切过可导电的部分填充能带；若零温价带全满、导带全空，且二者间有正的全局带隙，则是带绝缘体。半导体与绝缘体没有统一的严格带隙数值分界，还需结合温度、掺杂和应用情境。
+在普通独立电子能带图像中，由于每个能带（计及自旋 2）在第一布里渊区内共容纳 $2N_c$ 个态、即**每个原胞 2 个电子**，由此得到基本的电子计数判据：若每个原胞的价电子数为**奇数**（如 Na 每原胞 1 个价电子），则必有能带处于半满状态，在独立电子能带论框架内必然为金属；若每原胞价电子数为**偶数**，则既可能填满整数条能带并存在全局带隙而成为带绝缘体／半导体（如 Si 每双原子原胞含 8 个价电子），也可能因不同能带在能量上交叠而同时出现部分填充带，成为金属（如 Mg 每原子 2 个价电子）。此外，金属的化学势切过可导电的部分填充能带；若零温价带全满、导带全空，且二者间有正的全局带隙，则是带绝缘体。半导体与绝缘体没有统一的严格带隙数值分界，还需结合温度、掺杂和应用情境。
 
 「导带」通常指半导体／绝缘体价带上方的能带，零温时可以完全空着，并非「部分填充能带」的同义词。金属在某些能量或某些 $\mathbf k$ 处仍可有带隙；关键是费米能附近的填充结构。石墨烯的理想 Dirac 点又是能带相接的特殊情形，不能用普通有限 DOS 金属图像直接替代。
 
@@ -153,7 +174,7 @@ $$
 \mathbf j=-\frac{2e}{\mathcal V}\sum_{n\mathbf k}f_{n\mathbf k}\mathbf v_n(\mathbf k).
 $$
 
-满带对整个 BZ 求和，周期能量在相对边界的贡献相消，因此 $\int_{\mathrm{BZ}}\nabla_{\mathbf k}\varepsilon_n\,d^3k=0$。部分填充带在电场下可改变分布并产生电流。这里讨论通常的带内纵向输运；Berry 曲率的横向响应和带间激发需另行处理。获得稳态 Ohm 电流还需要散射／弛豫机制，不能从无散射的静态能带独自推出电阻率。
+其中 $e>0$ 为基本电荷大小（电子电荷为 $-e$），前因子 $2$ 来自自旋简并。对任意时间反演对称能带（$\varepsilon_n(-\mathbf k)=\varepsilon_n(\mathbf k)$），$\mathbf v_n(-\mathbf k)=-\mathbf v_n(\mathbf k)$，于是满带中 $+\mathbf k$ 与 $-\mathbf k$ 态的电流贡献两两相消；更一般地，满带对整个 BZ 积分时周期能量在相对边界的贡献相消，因此 $\int_{\mathrm{BZ}}\nabla_{\mathbf k}\varepsilon_n\,d^3k=0$。部分填充带在电场下可改变分布并产生电流。这里讨论通常的带内纵向输运；Berry 曲率的横向响应和带间激发需另行处理。获得稳态 Ohm 电流还需要散射／弛豫机制，不能从无散射的静态能带独自推出电阻率。
 
 直接／间接带隙也有光学意义：光子动量通常很小，直接带间跃迁近似保持 $\mathbf k$；间接带边跃迁往往需要声子等协助动量守恒。实际吸收还取决于跃迁矩阵元与选择定则，能量允许并不保证强吸收。
 
@@ -169,7 +190,14 @@ $$
 \quad e>0.
 $$
 
-对速度求时间导数，定义逆有效质量张量
+由能量守恒校验可见其自洽性：外力做功 $d\varepsilon_n=\mathbf F_{\mathrm{ext}}\cdot\mathbf v\,dt$，而按色散微分为 $d\varepsilon_n=\nabla_{\mathbf k}\varepsilon_n\cdot\dot{\mathbf k}\,dt=\hbar\mathbf v\cdot\dot{\mathbf k}\,dt$，两者对比即对应 $\hbar\dot{\mathbf k}=\mathbf F_{\mathrm{ext}}$。对速度求时间导数并用链式法则，
+
+$$
+\dot v_i=\frac{d}{dt}\left(\frac1\hbar\frac{\partial\varepsilon_n}{\partial k_i}\right)
+=\sum_j\frac1{\hbar^2}\frac{\partial^2\varepsilon_n}{\partial k_i\partial k_j}(\hbar\dot k_j),
+$$
+
+由此定义逆有效质量张量
 
 $$
 \boxed{(m^{*-1})_{ij}=\frac1{\hbar^2}
@@ -179,11 +207,20 @@ $$
 
 这里 $m^{*-1}$ 是矩阵；求 $m^*$ 需要矩阵求逆，不能对每个非对角元素分别取倒数。主轴坐标下二次带底可写为 $\varepsilon_c+\sum_i\hbar^2q_i^2/(2m_i^*)$。
 
-一维 $m^*=\hbar^2/(d^2\varepsilon/dk^2)$：带底正曲率对应正质量，带顶负曲率对应负电子有效质量。接近满带时，用缺失电子形成的正电荷空穴描述，空穴在价带顶附近有正质量。有效质量描述晶格势已包含在色散中的响应，不应再另加一份相同的周期势力而重复计数。
+一维 $m^*=\hbar^2/(d^2\varepsilon/dk^2)$：带底正曲率对应正质量，带顶负曲率对应负电子有效质量。接近满带时，用缺失电子形成的正电荷空穴描述，电子与空穴的符号对应关系如下：
+
+| 物理量 | 空穴与缺失电子的对应关系 | 物理含义 |
+| --- | --- | --- |
+| 波矢与能量 | $\mathbf k_h=-\mathbf k_e,\;\varepsilon_h=\varepsilon_{\max}-\varepsilon_e$ | 缺失 $\mathbf k_e$ 态使总准动量少 $\hbar\mathbf k_e$，激发能向上计 |
+| 群速度 | $\mathbf v_h=\frac1\hbar\nabla_{\mathbf k_h}\varepsilon_h=\mathbf v_e$ | 空穴随未被填满空位的波包速度一起运动 |
+| 等效电荷 | $q_h=+e$ | 满带中性背景下移走 $-e$ 电子净余正电荷 |
+| 有效质量 | $m_h^*=-m_e^*>0$ | 价带顶附近负电子质量翻转为正空穴质量 |
+
+结合 $\hbar\dot{\mathbf k}_h=-\hbar\dot{\mathbf k}_e=+e(\mathbf E+\mathbf v_h\times\mathbf B)$，立即可验证空穴运动方程 $m_h^*\dot{\mathbf v}_h=+e(\mathbf E+\mathbf v_h\times\mathbf B)$。有效质量描述晶格势已包含在色散中的响应，不应再另加一份相同的周期势力而重复计数。
 
 ![一维周期能带、群速度与有效质量对应关系](../../assets/solid-state/band-velocity-mass.png)
 
-**实验联系**：各向同性抛物线带的回旋频率 $\omega_c=eB/|m^*|$；椭球色散中若 $\mathbf B\parallel z$，回旋质量为 $\sqrt{m_x^*m_y^*}$（正质量载流子）。DOS 质量、输运质量和回旋质量由不同方向／平均方式决定，一般不能直接混同。回旋共振需散射足够弱，通常要求 $\omega_c\tau\gtrsim1$。
+**实验联系**：各向同性抛物线带的回旋频率 $\omega_c=eB/|m^*|$；椭球色散中若 $\mathbf B=B\hat{\mathbf z}$（$\mathbf E=\mathbf 0$），联立方程 $m_x^*\dot v_x=-eBv_y$ 与 $m_y^*\dot v_y=eBv_x$（以电子为例）消去 $v_y$ 得 $\ddot v_x=-\frac{e^2B^2}{m_x^*m_y^*}v_x$，即回旋频率 $\omega_c=eB/\sqrt{m_x^*m_y^*}$，故回旋质量为 $\sqrt{m_x^*m_y^*}$（正质量载流子）。DOS 质量、输运质量和回旋质量由不同方向／平均方式决定，一般不能直接混同。回旋共振需散射足够弱，通常要求 $\omega_c\tau\gtrsim1$。
 
 ## 4.17 Bloch 振荡：恒力不一定使速度一直增大
 
@@ -196,18 +233,27 @@ $$
 \omega_B=\frac{e|E|a}{\hbar}.
 $$
 
-用最近邻色散 $\varepsilon(k)=\varepsilon_c-2J\cos(ka)$、$J>0$，得
+采用 4.19 节紧束缚最近邻色散 $\varepsilon(k)=\varepsilon_c-2J\cos(ka)$（为与 `band-velocity-mass.png` 及 4.19 节记号统一，取 $J=-t_1=|t_1|>0$，带宽 $W=4J=4|t_1|$），在恒定电场下得
 
 $$
 k(t)=k_0-\frac{eEt}{\hbar},\qquad
-v(t)=\frac{2Ja}{\hbar}\sin[k(t)a],
+v(t)=\frac1\hbar\frac{d\varepsilon}{dk}=\frac{2Ja}{\hbar}\sin[k(t)a],
 $$
 
+利用 $dt=-\frac{\hbar}{eE}dk$ 对时间积分，给出实空间往复振荡轨迹：
+
 $$
-x(t)-x(0)=\frac{2J}{eE}\{\cos[k(t)a]-\cos(k_0a)\}.
+x(t)-x(0)=\int_0^t v(t')\,dt'=-\frac{2Ja}{eE}\int_{k_0}^{k(t)}\sin(ka)\,dk
+=\frac{2J}{eE}\{\cos[k(t)a]-\cos(k_0a)\}.
 $$
 
-这里 $J$ 为固定的正跃迁能量（对照 4.19 节紧束缚记号，$J=-t_1=|t_1|$），$t$ 为时间。观察条件是 $T_B$ 小于散射时间的量级，同时电场不能强到导致显著带间 Zener 跃迁；仅增大电场并不保证观察成功。
+这一空间局域化（Wannier–Stark 局域化）也可从**实空间倾斜能带与能量守恒**直观看出：外电场使电势能线性倾斜，总能量守恒 $\varepsilon(k(t))+eEx(t)=\text{常数}$ 把电子限定在带宽 $W$ 对应的空间窗口内，因而峰—峰振幅恒为 $\Delta x_{\mathrm{pp}}=W/(e|E|)=4|t_1|/(e|E|)$。
+
+![恒定外电场下的 Bloch 振荡与实空间倾斜能带](../../assets/solid-state/bloch-oscillation-tilted.png)
+
+左图（a）展示无散射晶体中 $k(t)$ 线性扫过布里渊区并经布拉格反射折叠，引发速度 $v_g(t)$ 与实空间位置 $x(t)$ 的周期振荡；右图（b）用倾斜能带说明能量守恒如何直接给出受限振幅 $\Delta x=W/(e|E|)$ 及强场下的带间 Zener 隧穿。
+
+这里 $J$ 为固定的正跃迁能量，$t$ 为时间。观察条件是 $T_B$ 小于散射时间的量级，同时电场不能强到导致显著带间 **Zener 隧穿**（强场下能带剧烈倾斜，使电子直接水平穿过禁带 $\Delta$ 跃迁至更高能带，从而破坏单带布拉格反射）；仅增大电场并不保证观察成功。
 
 按 $T_B=\tau$ 估计：$a=3\,\text{Å}$、$\tau=10^{-14}\,\mathrm s$ 给出约 $1.38\times10^7\,\mathrm{V/cm}$；超晶格 $a=10\,\mathrm{nm}$、$\tau=10^{-13}\,\mathrm s$ 时约为 $4.14\times10^4\,\mathrm{V/cm}$。较大的周期有利于降低所需电场，数值需保留 $2\pi$ 因子。
 

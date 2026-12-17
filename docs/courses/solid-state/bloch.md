@@ -31,52 +31,59 @@ tags:
 
 来源：S10，第 5–17 页。
 
-**问题**：晶格势破坏了连续平移对称性，为什么仍可以用波矢标记电子态？因为离散晶格平移仍与哈密顿量对易。约定平移算符作用为 $T_{\mathbf R}\psi(\mathbf r)=\psi(\mathbf r+\mathbf R)$，它们可与 $H$ 同时对角化。平移的乘法关系要求本征值满足
+**问题**：晶格势破坏了连续平移对称性，为什么仍可以用波矢标记电子态？因为理想周期势 $V(\mathbf r+\mathbf R)=V(\mathbf r)$ 仍保持离散晶格平移不变性。约定平移算符作用为 $T_{\mathbf R}\psi(\mathbf r)=\psi(\mathbf r+\mathbf R)$，则 $[H,T_{\mathbf R}]=0$，且所有 $T_{\mathbf R}$ 相互对易，它们可与 $H$ 同时对角化。平移的乘法关系 $T_{\mathbf R}T_{\mathbf R'}=T_{\mathbf R+\mathbf R'}$ 要求本征值满足 $\lambda(\mathbf R+\mathbf R')=\lambda(\mathbf R)\lambda(\mathbf R')$；沿原胞基矢递推有 $\lambda(m\mathbf a_j)=\lambda(\mathbf a_j)^m$。若 $|\lambda(\mathbf a_j)|\ne 1$，波函数将在 $m\to+\infty$ 或 $m\to-\infty$ 时指数发散，且无法满足宏观晶体的 Born–von Kármán 周期边界条件 $\lambda(\mathbf a_j)^{N_j}=1$。因此必有 $|\lambda(\mathbf R)|=1$，即
 
 $$
-\lambda(\mathbf R+\mathbf R')=\lambda(\mathbf R)\lambda(\mathbf R'),
-\qquad \lambda(\mathbf R)=e^{i\mathbf k\cdot\mathbf R}.
+\lambda(\mathbf R)=e^{i\mathbf k\cdot\mathbf R}\quad(\mathbf k\in\mathbb R^3).
 $$
 
-于是可以选取如下形式的一组能量本征态：
+定义 $u_{n\mathbf k}(\mathbf r)\equiv e^{-i\mathbf k\cdot\mathbf r}\psi_{n\mathbf k}(\mathbf r)$，直接验证 $u_{n\mathbf k}(\mathbf r+\mathbf R)=e^{-i\mathbf k\cdot(\mathbf r+\mathbf R)}e^{i\mathbf k\cdot\mathbf R}\psi_{n\mathbf k}(\mathbf r)=u_{n\mathbf k}(\mathbf r)$，于是可以选取如下形式的一组能量本征态：
 
 $$
 \boxed{\psi_{n\mathbf k}(\mathbf r)=e^{i\mathbf k\cdot\mathbf r}u_{n\mathbf k}(\mathbf r)},
 \qquad u_{n\mathbf k}(\mathbf r+\mathbf R)=u_{n\mathbf k}(\mathbf r).
 $$
 
-因此 $\psi(\mathbf r+\mathbf R)=e^{i\mathbf k\cdot\mathbf R}\psi(\mathbf r)$，而 $|\psi|^2$ 具有晶格周期。**周期的是 $u$ 和概率密度，波函数一般只相差相位。** 简并空间内任意线性组合未必已对角化平移算符，定理保证可以选出 Bloch 基底。
+物理图像十分直观：Bloch 波函数由长波长的平面波包络 $e^{i\mathbf k\cdot\mathbf r}$ 乘以具有晶格周期的原子尺度调制函数 $u_{n\mathbf k}(\mathbf r)$ 构成；平移 $\mathbf R$ 时波函数 $\psi_{n\mathbf k}(\mathbf r+\mathbf R)=e^{i\mathbf k\cdot\mathbf R}\psi_{n\mathbf k}(\mathbf r)$ 仅拾取一个纯相位因子，而概率密度 $|\psi_{n\mathbf k}(\mathbf r)|^2=|u_{n\mathbf k}(\mathbf r)|^2$ 在每个原胞内严格重复。**周期的是 $u$ 和概率密度，波函数一般只相差相位。** 简并空间内任意线性组合未必已对角化平移算符，定理保证可以选出 Bloch 基底。
 
-一维 Born–von Kármán 边界条件为 $\psi(x+N_ca)=\psi(x)$，结合 Bloch 相位得
+一维 Born–von Kármán（BvK）周期边界条件为 $\psi(x+N_ca)=\psi(x)$，结合 Bloch 相位 $e^{ikN_ca}=1$ 得
 
 $$
 k=\frac{2\pi j}{N_ca},\qquad
+\Delta k=\frac{2\pi}{N_ca},\qquad
 -\frac\pi a\le k<\frac\pi a.
 $$
 
-第一布里渊区内每条能带有 $N_c$ 个独立 $k$ 态；若自旋简并，则可容纳 $2N_c$ 个电子。有限样品的能级分立是边界量子化的结果，不能据此判断电导为零；是否有费米能附近的可用态、散射和测量尺度都很重要。
+第一布里渊区宽度 $2\pi/a$ 内每条能带有 $(2\pi/a)/\Delta k=N_c$ 个独立 $k$ 态；三维推广到 $N_c=N_1N_2N_3$ 个原胞（总体积 $\mathcal V=N_c\Omega$）时，倒空间态密度为 $\mathcal V/(2\pi)^3$，第一布里渊区体积 $(2\pi)^3/\Omega$ 内同样恰含 $N_c$ 个独立 $\mathbf k$ 态，计及自旋简并每条带可容纳 $2N_c$ 个电子。有限样品的能级分立是边界量子化的结果，不能据此判断电导为零；是否有费米能附近的可用态、散射和测量尺度都很重要。
 
-$\mathbf k$ 与 $\mathbf k+\mathbf G$ 给出相同的平移本征值，可以只选第一布里渊区中的代表。对应态的规范可选为 $u_{n,\mathbf k+\mathbf G}=e^{-i\mathbf G\cdot\mathbf r}u_{n\mathbf k}$，从而表示同一物理态；相位和简并带的标号需要一致选择。$\hbar\mathbf k$ 称为**晶体动量／准动量**，通常不等于真实动量的确定值：Bloch 波含有多个 $\hbar(\mathbf k+\mathbf G)$ 平面波分量。
+对任意倒格矢 $\mathbf G$ 有 $e^{i\mathbf G\cdot\mathbf R}=1$，故 $\mathbf k$ 与 $\mathbf k+\mathbf G$ 给出完全相同的平移本征值 $e^{i(\mathbf k+\mathbf G)\cdot\mathbf R}=e^{i\mathbf k\cdot\mathbf R}$，可以只选第一布里渊区中的代表；规范可选为 $u_{n,\mathbf k+\mathbf G}=e^{-i\mathbf G\cdot\mathbf r}u_{n\mathbf k}$ 以表示同一物理态。$\hbar\mathbf k$ 称为**晶体动量／准动量**，它一般不等于真实动量的本征值：
+
+$$
+\hat{\mathbf p}\psi_{n\mathbf k}=-i\hbar\nabla\big(e^{i\mathbf k\cdot\mathbf r}u_{n\mathbf k}\big)
+=\hbar\mathbf k\,\psi_{n\mathbf k}+e^{i\mathbf k\cdot\mathbf r}(-i\hbar\nabla u_{n\mathbf k}),
+$$
+
+除非 $u_{n\mathbf k}$ 为常数（自由电子极限），否则 Bloch 态由多个 $\hbar(\mathbf k+\mathbf G)$ 平面波分量叠加而成，并非 $\hat{\mathbf p}$ 的本征态。
 
 ## 4.7 将全晶体问题化为原胞问题
 
 来源：S10，第 12–14 页。
 
-将 Bloch 形式代入单电子方程，并使用
+将 Bloch 形式代入单电子方程，利用动量算符的乘法法则
 
 $$
-\nabla(e^{i\mathbf k\cdot\mathbf r}u)
-=e^{i\mathbf k\cdot\mathbf r}(\nabla+i\mathbf k)u,
+-i\hbar\nabla\big(e^{i\mathbf k\cdot\mathbf r}u\big)
+=e^{i\mathbf k\cdot\mathbf r}(-i\hbar\nabla+\hbar\mathbf k)u,
 $$
 
-得到作用在周期函数上的算符
+消去公因子 $e^{i\mathbf k\cdot\mathbf r}$ 后，得到作用在晶格周期函数 $u_{n\mathbf k}$ 上的有效哈密顿量
 
 $$
 \boxed{H(\mathbf k)=\frac{(-i\hbar\nabla+\hbar\mathbf k)^2}{2m_e}+V(\mathbf r)},
 \qquad H(\mathbf k)u_{n\mathbf k}=\varepsilon_n(\mathbf k)u_{n\mathbf k}.
 $$
 
-对每个 $\mathbf k$，在一个原胞中求不同本征值，便得到不同能带 $n$。不同 $\mathbf k$ 对应不同算符 $H(\mathbf k)$，不能把不同 $k$ 的周期部分直接当成同一算符的正交本征函数。
+由于 $u_{n\mathbf k}$ 在**有限体积的原胞 $\Omega$** 内满足周期边界条件，固定 $\mathbf k$ 时该本征问题如同“有限盒中粒子”一样只产生一族**分立本征值** $n=1,2,\dots$；当参数 $\mathbf k$ 在第一布里渊区内连续变化时，这些分立能级便连续扫出各条能带 $\varepsilon_n(\mathbf k)$。不同 $\mathbf k$ 对应不同算符 $H(\mathbf k)$，不能把不同 $k$ 的周期部分直接当成同一算符的正交本征函数。
 
 本文采用全晶体体积 $\mathcal V=N_c\Omega$，并约定 $\int_{\mathcal V}|\psi|^2d\mathbf r=1$，则 $\int_\Omega|u|^2d\mathbf r=1/N_c$。若改用原胞归一化 $\int_\Omega|\tilde u|^2=1$，Bloch 波应写成 $e^{i\mathbf k\cdot\mathbf r}\tilde u/\sqrt{N_c}$。两种约定等价，不能混用其前因子。
 
@@ -96,11 +103,21 @@ $$
 
 $$
 \psi_{n\mathbf k}=\frac1{\sqrt{\mathcal V}}
-\sum_{\mathbf G}C_{n\mathbf k}(\mathbf G)e^{i(\mathbf k+\mathbf G)\cdot\mathbf r},
-\qquad \sum_{\mathbf G}|C_{n\mathbf k}(\mathbf G)|^2=1.
+\sum_{\mathbf G'}C_{n\mathbf k}(\mathbf G')e^{i(\mathbf k+\mathbf G')\cdot\mathbf r},
+\qquad \sum_{\mathbf G'}|C_{n\mathbf k}(\mathbf G')|^2=1.
 $$
 
-逐个比较傅里叶分量，得到中心方程
+将展开式代入单电子薛定谔方程，势能项中的乘积通过重新指标化 $\mathbf G=\mathbf G'+\mathbf Q$ 整理为同相位求和：
+
+$$
+\begin{aligned}
+V(\mathbf r)\psi_{n\mathbf k}(\mathbf r)
+&=\frac1{\sqrt{\mathcal V}}\sum_{\mathbf Q,\mathbf G'}V_{\mathbf Q}C_{n\mathbf k}(\mathbf G')e^{i(\mathbf k+\mathbf G'+\mathbf Q)\cdot\mathbf r}\\
+&=\frac1{\sqrt{\mathcal V}}\sum_{\mathbf G}\left[\sum_{\mathbf G'}V_{\mathbf G-\mathbf G'}C_{n\mathbf k}(\mathbf G')\right]e^{i(\mathbf k+\mathbf G)\cdot\mathbf r}.
+\end{aligned}
+$$
+
+逐个比较 $e^{i(\mathbf k+\mathbf G)\cdot\mathbf r}$ 的傅里叶分量，即得中心方程：
 
 $$
 \boxed{\sum_{\mathbf G'}\left[
@@ -118,7 +135,19 @@ $$
 \qquad V_Q=0\ \text{（其余 }Q\text{）}.
 $$
 
-在 $G_m=mg$ 基底下，只有相邻索引耦合，矩阵为三对角。可以将所有能量整体加 $U_0$ 而去掉平均势，但必须声明能量零点改变，不能把 $\bar V$ 当作不存在。
+在 $G_m=mg$ 基底下，只有相邻索引耦合，矩阵呈三对角形式。例如仅截断保留 $m=-1,0,1$ 三个平面波分支时，中心方程矩阵块显式写作（记 $\varepsilon_m^{(0)}(k)=\frac{\hbar^2(k+mg)^2}{2m_e}-U_0$）：
+
+$$
+\begin{pmatrix}
+\varepsilon_{-1}^{(0)}(k) & U_0/2 & 0\\
+U_0/2 & \varepsilon_0^{(0)}(k) & U_0/2\\
+0 & U_0/2 & \varepsilon_{+1}^{(0)}(k)
+\end{pmatrix}
+\begin{pmatrix}C(-g)\\C(0)\\C(+g)\end{pmatrix}
+=\varepsilon(k)\begin{pmatrix}C(-g)\\C(0)\\C(+g)\end{pmatrix}.
+$$
+
+可以将所有能量整体加 $U_0$ 而去掉平均势，但必须声明能量零点改变，不能把 $\bar V$ 当作不存在。
 
 **单位对照（S10–S11 与 A1）**：S10 第 20 页与正文 4.1–4.21 节显式保留 $\frac{\hbar^2}{2m_e}$；而课件 S10 第 21–28 页、S11 第 3–20 页及官方作业答案 A1 第 21–23 页采用 **Rydberg 型原子单位**（令 $\frac{\hbar^2}{2m_e}=1$），此时中心方程简记为 $\sum_{\mathbf G'}\big[|\mathbf k+\mathbf G|^2\delta_{\mathbf G\mathbf G'}+U_{\mathbf G-\mathbf G'}\big]C_{n\mathbf k}(\mathbf G')=\varepsilon_n(\mathbf k)C_{n\mathbf k}(\mathbf G)$，二阶简并行列式对角元直接写 $|\mathbf k+\mathbf G_n|^2-\varepsilon$。注意与 4.22 节 Hartree 原子单位（$\hbar=m_e=e=4\pi\varepsilon_0=1$，动能 $-\frac12\nabla^2$）严格区分，不可混用。
 
@@ -133,13 +162,17 @@ $$
 \frac{\hbar^2|\mathbf k+\mathbf G|^2}{2m_e}+\bar V.
 $$
 
-一维是不同 $G_m=2\pi m/a$ 对应的抛物线。$m$ 是平面波分支标签，不能始终等同于按能量从低到高排序的能带编号 $n$。它们交叉时排序会交换。
+一维是不同 $G_m=2\pi m/a$ 对应的抛物线。$m$ 是平面波分支标签，不能始终等同于按能量从低到高排序的能带编号 $n$。它们交叉时排序会交换。具体地，自由电子抛物线在第一布里渊区 $[-\pi/a,\pi/a]$ 内的部分即为 $m=0$ 分支；原本位于高阶区 $[\pi/a,2\pi/a]$ 的自由电子段向左平移 $-g=-2\pi/a$ 后折回 $[-\pi/a,0]$，形成 $m=+1$ 分支 $\varepsilon_{+1}^{(0)}(k)=\frac{\hbar^2(k+g)^2}{2m_e}$；对称地，位于 $[-2\pi/a,-\pi/a]$ 的左翼向右平移 $+g$ 折回 $[0,\pi/a]$，形成 $m=-1$ 分支 $\varepsilon_{-1}^{(0)}(k)=\frac{\hbar^2(k-g)^2}{2m_e}$，更高分支依此类推。这三种表示方式物理上完全等价：
 
 | 表示方式 | 横轴如何选取 | 应如何理解 |
 | --- | --- | --- |
 | 扩展区 | 把分支安排到连续的多个布里渊区 | 便于联系自由电子抛物线 |
 | 简约区 | 全部折回第一布里渊区，用多个带号区分 | 便于逐 $k$ 对角化和计数 |
 | 重复区 | 将简约区的能带周期重复 | 显示 $\varepsilon_n(\mathbf k+\mathbf G)=\varepsilon_n(\mathbf k)$ |
+
+![Bloch 波函数调制图像与能带三种布里渊区图示](../../assets/solid-state/bloch-zone-folding.png)
+
+左图展示 Bloch 波函数 $\psi_{n\mathbf k}(x)=e^{ikx}u_{n\mathbf k}(x)$ 的平面波包络与晶格周期调制结构；右图对比空晶格抛物线折叠后的扩展区、简约区与重复区三种等价表示。
 
 **折叠本身不会开带隙。** 只有引入能够耦合交叉态的周期势分量后，才可能出现反交叉。三维高对称路径上的一条曲线只取样整个布里渊区的很小部分，不能仅凭路径上看见间隔就断言存在全局禁带。
 
@@ -149,7 +182,15 @@ $$
 
 来源：S11，第 5–11 页。
 
-近自由电子近似把势的周期起伏看作较弱微扰，平均势先并入零级能量。对一条与其他分支充分分离的平面波分支 $\mathbf G$：
+近自由电子近似把势的周期起伏看作较弱微扰，先计算平面波基底间的散射矩阵元
+
+$$
+\langle\mathbf k+\mathbf G'|V|\mathbf k+\mathbf G\rangle
+=\frac1{\mathcal V}\int_{\mathcal V}e^{-i(\mathbf k+\mathbf G')\cdot\mathbf r}V(\mathbf r)e^{i(\mathbf k+\mathbf G)\cdot\mathbf r}\,d\mathbf r
+=V_{\mathbf G'-\mathbf G}.
+$$
+
+由于对角元 $V_{\mathbf 0}=\bar V$ 已并入零级能量 $\varepsilon_{\mathbf G}^{(0)}(\mathbf k)$，一阶能量修正 $\langle\mathbf k+\mathbf G|V-\bar V|\mathbf k+\mathbf G\rangle=0$。因此对一条与其他分支充分分离的平面波分支 $\mathbf G$，主要能量修正从二阶微扰开始：
 
 $$
 \varepsilon_{\mathbf G}(\mathbf k)\approx\varepsilon_{\mathbf G}^{(0)}(\mathbf k)
@@ -192,13 +233,30 @@ $$
 |\mathbf k+\mathbf G_1|^2=|\mathbf k+\mathbf G_2|^2.
 $$
 
-一维给出 $k=-(G_1+G_2)/2$，再筛选第一布里渊区内的解。$G_1=0,G_2=-g$ 对应 $k=g/2$；$G_1=g,G_2=-g$ 对应 $k=0$ 的**高能分支**交叉，并不是说最低自由电子分支在 $\Gamma$ 点必然简并。
+这正是第一章 1.10 节中的 **Bragg / Laue 衍射条件**：令入射波矢 $\mathbf k'=\mathbf k+\mathbf G_1$、散射倒格矢 $\mathbf G=\mathbf G_2-\mathbf G_1$，上式即化为 $|\mathbf k'|^2=|\mathbf k'+\mathbf G|^2\iff 2\mathbf k'\cdot\mathbf G+G^2=0$，说明能量简并面与布里渊区边界的 Bragg 反射面完全重合。一维给出 $k=-(G_1+G_2)/2$，再筛选第一布里渊区内的解：$G_1=0,G_2=-g$ 对应布里渊区边界 $k=g/2=\pi/a$（恰好满足一维 Bragg 条件 $\lambda=2\pi/|k|=2a$）；$G_1=g,G_2=-g$ 对应 $k=0$ 的**高能分支**交叉，并不是说最低自由电子分支在 $\Gamma$ 点必然简并。
 
-在一维区边界，互为反向的平面波叠加为驻波，两种驻波的密度峰位不同，在离子势中获得不同势能。势越能区分这两种密度分布，分裂越大。对 $V(x)=2v\cos(gx)$、实数 $v$，$\cos(gx/2)$ 与 $\sin(gx/2)$ 的能量相差 $2|v|$；哪一个较低由 $v$ 的符号决定。
+在一维区边界 $k=g/2=\pi/a$ 处，$\varepsilon_1^{(0)}=\varepsilon_2^{(0)}=\varepsilon_0=\frac{\hbar^2(\pi/a)^2}{2m_e}$；对实势分量 $V_g$ 直接对角化 $H_2=\begin{pmatrix}\varepsilon_0&V_g\\V_g&\varepsilon_0\end{pmatrix}$，得本征矢 $\frac1{\sqrt 2}(1,\pm 1)^T$，对应两个正交驻波：
 
-![空晶格折叠与周期势引起的反交叉](../../assets/solid-state/nfe-gap.png){ width="800" }
+$$
+\psi_+(x)=\sqrt{\frac2{\mathcal V}}\cos\left(\frac{\pi x}{a}\right),\qquad
+\psi_-(x)=\sqrt{\frac2{\mathcal V}}\sin\left(\frac{\pi x}{a}\right).
+$$
 
-图按中心方程数值绘制：能量单位 $E_R=\hbar^2g^2/(2m_e)$，$\bar V=0$、$V_{\pm g}=0.06E_R$，保留 $m=-6,\ldots,6$。虚线为空晶格，实线为前三条能带；区边界最低两带的分裂接近 $0.12E_R$。高阶虚过程也可引起更小的分裂。
+若取离子实位于 $x=na$ 处的吸引势 $V(x)=-2|V_g|\cos(gx)$（即 $V_g=-|V_g|<0$），则 $|\psi_+(x)|^2\propto\cos^2(\pi x/a)$ 将电子概率密度聚集在正离子核上，获得较低势能期望值 $\langle\psi_+|V|\psi_+\rangle=-|V_g|$；而 $|\psi_-(x)|^2\propto\sin^2(\pi x/a)$ 把电子推向离子间隙，势能期望值升高为 $\langle\psi_-|V|\psi_-\rangle=+|V_g|$，从而打开一级带隙 $\Delta_1=2|V_g|$（若 $V_g>0$ 则二者能量上下互换，分裂大小仍为 $2|V_g|$）。
+
+在区边界附近取 $k=g/2+\delta k$，有 $\frac{\varepsilon_1^{(0)}+\varepsilon_2^{(0)}}{2}=\varepsilon_0+\frac{\hbar^2\delta k^2}{2m_e}$、$\frac{\varepsilon_1^{(0)}-\varepsilon_2^{(0)}}{2}=\frac{\hbar^2g}{2m_e}\delta k$，在 $\left|\frac{\hbar^2g}{2m_e}\delta k\right|\ll|V_g|$ 时对上式作小量展开：
+
+$$
+\varepsilon_\pm\left(\frac{g}{2}+\delta k\right)
+\approx\varepsilon_0\pm|V_g|
++\frac{\hbar^2\delta k^2}{2m_e}\left(1\pm\frac{2\varepsilon_0}{|V_g|}\right).
+$$
+
+展开式中不含 $\delta k$ 一次项，表明区边界处 $\left.\frac{d\varepsilon_\pm}{dk}\right|_{k=g/2}=0$——驻波群速度为零；且上下带边呈抛物线型，弱势下（$|V_g|<2\varepsilon_0$）下带顶曲率为负（负电子有效质量）、上带底曲率为正。
+
+![近自由电子模型的空晶格折叠、简并微扰开隙与布拉格驻波物理起源](../../assets/solid-state/nfe-gap.png){ width="800" }
+
+图按中心方程数值绘制（$V(x)=-2|V_g|\cos(2\pi x/a)$，$|V_g|=0.06E_R$，$E_R=\hbar^2g^2/(2m_e)$，保留 $m=-6,\ldots,6$）：左图（a）给出简约区前三条能带，$k=\pm\pi/a$ 处一级带隙 $\Delta_1=2|V_g|=0.12E_R$，而 $k=0$ 处 $m=\pm 1$ 简并因 $V_{2g}=0$ 仅通过经由 $m=0$ 的二阶虚跃迁打开极小带隙 $\sim 0.007E_R$；右图（b）对比区边界两条布拉格驻波 $|\psi_\pm|^2$ 相对离子吸引势的空间电荷分布与势能劈裂。
 
 **局部分裂不等于全局绝缘带隙**：多重简并时必须对整个简并子空间对角化；其他 $\mathbf k$ 处的带可能重叠。全局带隙需比较 $\min_{\mathbf k}\varepsilon_c(\mathbf k)-\max_{\mathbf k}\varepsilon_v(\mathbf k)$。直接带隙的两极值在同一 $\mathbf k$，间接带隙则不在同一 $\mathbf k$。三维 Bragg 面上的法向群速度可为零，切向速度不必为零。
 

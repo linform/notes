@@ -76,26 +76,32 @@ $$
 \tau(\varepsilon) \approx \tau_0\left(\frac{\varepsilon}{k_BT}\right)^r,
 $$
 
-其中**电离杂质散射**对应 $r = +3/2$（高速电子偏转角小、不易被库仑势散射），**声学声子散射**对应 $r = -1/2$（高能态密度大、散射相空间更宽）。
+其中**电离杂质散射**对应 $r = +3/2$（卢瑟福库仑散射截面 $\sigma_{\mathrm{sc}} \propto v^{-4} \propto \varepsilon^{-2}$，故散射率 $1/\tau \propto v\sigma_{\mathrm{sc}} \propto \varepsilon^{-3/2}$），**声学声子散射**对应 $r = -1/2$（费米黄金定则下散射率正比于末态态密度 $1/\tau \propto \mathcal D(\varepsilon) \propto \varepsilon^{1/2}$）。
 
 ### 磁场下的电导率张量与经典霍尔效应
 
-设匀强磁场沿 $z$ 轴 $\mathbf B = (0,0,B)$，稳态下 $\mathbf v = \frac{q\tau}{m^*}(\mathbf E + \mathbf v\times\mathbf B)$。引入带符号回旋频率 $\omega = -qB/m^*$（对电子 $q=-e$ 时 $\omega = +eB/m^* > 0$），展开 $x,y,z$ 分量：
+设匀强磁场沿 $z$ 轴 $\mathbf B = (0,0,B)$，稳态下 $\mathbf v = \frac{q\tau}{m^*}(\mathbf E + \mathbf v\times\mathbf B)$。引入带符号回旋频率 $\omega_c = -qB/m^*$（对电子 $q=-e$ 时 $\omega_c = +eB/m^* > 0$），展开 $x,y,z$ 分量：
 
 $$
-v_x = \frac{q\tau}{m^*}E_x - \omega\tau v_y,\qquad
-v_y = \frac{q\tau}{m^*}E_y + \omega\tau v_x,\qquad
+v_x = \frac{q\tau}{m^*}E_x - \omega_c\tau v_y,\qquad
+v_y = \frac{q\tau}{m^*}E_y + \omega_c\tau v_x,\qquad
 v_z = \frac{q\tau}{m^*}E_z.
 $$
 
-联立解得 $v_x, v_y$ 并代入 $\mathbf J = nq\mathbf v$（记 $\sigma_0 = nq^2\tau/m^*$），得到**磁电导率张量**关系：
+消元解得耦合分量 $v_x = \frac{q\tau/m^*}{1+(\omega_c\tau)^2}(E_x - \omega_c\tau E_y)$、$v_y = \frac{q\tau/m^*}{1+(\omega_c\tau)^2}(E_y + \omega_c\tau E_x)$，代入 $\mathbf J = nq\mathbf v$（记 $\sigma_0 = nq^2\tau/m^*$），得到**磁电导率张量**各分量：
 
 $$
-\boxed{\begin{aligned}
-j_x &= \frac{\sigma_0}{1+(\omega\tau)^2}\,(E_x - \omega\tau E_y),\\
-j_y &= \frac{\sigma_0}{1+(\omega\tau)^2}\,(E_y + \omega\tau E_x),\\
+\boxed{\sigma_{xx} = \sigma_{yy} = \frac{\sigma_0}{1+(\omega_c\tau)^2},\qquad
+\sigma_{xy} = -\sigma_{yx} = -\frac{\sigma_0\omega_c\tau}{1+(\omega_c\tau)^2},\qquad
+\sigma_{zz} = \sigma_0},
+$$
+
+$$
+\begin{aligned}
+j_x &= \sigma_{xx}E_x + \sigma_{xy}E_y = \frac{\sigma_0}{1+(\omega_c\tau)^2}\,(E_x - \omega_c\tau E_y),\\
+j_y &= -\sigma_{xy}E_x + \sigma_{xx}E_y = \frac{\sigma_0}{1+(\omega_c\tau)^2}\,(E_y + \omega_c\tau E_x),\\
 j_z &= \sigma_0 E_z,
-\end{aligned}}
+\end{aligned}
 \qquad
 \boldsymbol\sigma(B) = \begin{pmatrix}
 \sigma_{xx} & \sigma_{xy} & 0 \\
@@ -104,11 +110,19 @@ j_z &= \sigma_0 E_z,
 \end{pmatrix}.
 $$
 
-在标准霍尔条几何中，横向开路边界条件为 $j_y = 0$，立即给出横向**霍尔电场** $E_H = E_y$ 与**霍尔系数** $R_H$：
+对 $x\text{-}y$ 平面 $2\times 2$ 子块显式求逆，即得**电阻率张量** $\boldsymbol\rho = \boldsymbol\sigma^{-1}$：
 
 $$
-E_y = -\omega\tau E_x = \frac{qB\tau}{m^*}E_x,\qquad
-j_x = \frac{\sigma_0}{1+(\omega\tau)^2}\big[E_x - \omega\tau(-\omega\tau E_x)\big] = \sigma_0 E_x,
+\boldsymbol\rho = \boldsymbol\sigma^{-1}
+= \frac{1}{\sigma_{xx}^2 + \sigma_{xy}^2}\begin{pmatrix}\sigma_{xx} & -\sigma_{xy} \\ \sigma_{xy} & \sigma_{xx}\end{pmatrix}
+= \begin{pmatrix}1/\sigma_0 & -B/(nq) \\ B/(nq) & 1/\sigma_0\end{pmatrix},
+$$
+
+立见纵向电阻率 $\rho_{xx} = 1/\sigma_0$（严格无磁阻）而横向电阻率 $\rho_{yx} = B/(nq) = R_H B$。在标准霍尔条几何中，横向开路边界条件为 $j_y = 0$，亦可直接由 $j_y=0$ 验证横向**霍尔电场** $E_H = E_y$ 与**霍尔系数** $R_H$：
+
+$$
+E_y = -\omega_c\tau E_x = \frac{qB\tau}{m^*}E_x,\qquad
+j_x = \frac{\sigma_0}{1+(\omega_c\tau)^2}\big[E_x - \omega_c\tau(-\omega_c\tau E_x)\big] = \sigma_0 E_x,
 $$
 
 $$
@@ -117,8 +131,8 @@ $$
 
 霍尔系数反比于载流子浓度且符号直接区分 n 型（$q=-e, R_H<0$）与 p 型（$q=+e, R_H>0$）载流子，广泛用于磁场传感器与半导体表征。
 
-!!! warning "辨析：$\sigma_{xx}(B)$ 衰减 $\neq$ 单带自由电子存在纵磁阻"
-    虽然电导率张量对角元 $\sigma_{xx}(B) = \frac{\sigma_0}{1+(\omega\tau)^2}$ 随磁场增大而减小，但电阻率张量是电导率张量的**矩阵逆** $\boldsymbol\rho = \boldsymbol\sigma^{-1}$。对各向同性单带、常弛豫时间模型，在 $j_y=0$ 条件下霍尔电场恰好完全抵消洛伦兹力对漂移方向的偏转，导致纵向电阻率 $\rho_{xx} = \frac{\sigma_{xx}}{\sigma_{xx}^2+\sigma_{xy}^2} = \frac{1}{\sigma_0}$ **与磁场无关**。实验中观测到的普通磁阻（OMR）需要多带/双载流子导电（如电子与空穴共存）、各向异性费米面或依赖能量的 $\tau(\varepsilon)$ 才能产生（见 6.6 节）。
+!!! warning "辨析：$\sigma_{xx}(B)$ 衰减 $\neq$ 单带自由电子存在纵磁阻；双带为何产生正 $\mathrm{OMR}\propto B^2$"
+    虽然电导率张量对角元 $\sigma_{xx}(B) = \frac{\sigma_0}{1+(\omega_c\tau)^2}$ 随磁场增大而减小，但电阻率张量是电导率张量的**矩阵逆** $\boldsymbol\rho = \boldsymbol\sigma^{-1}$。对各向同性单带、常弛豫时间模型，在 $j_y=0$ 条件下霍尔电场恰好完全抵消洛伦兹力对漂移方向的偏转，导致纵向电阻率 $\rho_{xx} = \frac{\sigma_{xx}}{\sigma_{xx}^2+\sigma_{xy}^2} = \frac{1}{\sigma_0}$ **与磁场无关**。而在电子与空穴共存的双带体系中，单一横向霍尔电场 $E_y$ 只能满足总横向电流为零（$j_{1y}+j_{2y}=0$），无法同时抵消两种不同迁移率载流子所受的洛伦兹力，于是体内残留反向横向支流 $j_{1y} = -j_{2y} \ne 0$；磁场再将这两股横向支流沿 $-x$ 方向向后偏转，从而在弱场下产生正的普通磁阻 $\mathrm{OMR} \propto B^2$（见 6.6 节与 [6.4 节附图](#64)）。
 
 ## 6.2 马西森定则与剩余电阻比
 
@@ -132,9 +146,9 @@ $$
 \boxed{\rho(T) = \rho_0 + \rho_l(T)}.
 $$
 
-这就是经验性的**马西森定则（Matthiessen's rule）**：
+这就是经验性的**马西森定则（Matthiessen's rule）**。严格而言，当不同散射机制的弛豫时间 $\tau_1(\mathbf k),\,\tau_2(\mathbf k)$ 具有不同的 $\mathbf k$ 空间或能量依赖性时，由费米面平均不等式 $\langle(\tau_1^{-1}+\tau_2^{-1})^{-1}\rangle^{-1} \ge \langle\tau_1\rangle^{-1} + \langle\tau_2\rangle^{-1}$ 可知实际总电阻率往往略高于简单叠加值（马西森定则正偏离）：
 
-- **剩余电阻率 $\rho_0$**：源于杂质、空位、位错等静态周期破缺，不随温度变化，在液氦温区（$\sim 4\ \mathrm{K}$）占主导。对二元无序固溶体合金 $\mathrm{A}_{1-x}\mathrm{B}_x$，无序散射强度满足 Nordheim 经验规律 $\rho_0 \propto x(1-x)$，在 $x=0.5$ 处达到极大。
+- **剩余电阻率 $\rho_0$**：源于杂质、空位、位错等静态周期破缺，不随温度变化，在液氦温区（$\sim 4\ \mathrm{K}$）占主导。对二元无序固溶体合金 $\mathrm{A}_{1-x}\mathrm{B}_x$，无序散射强度源于随机占位相对平均虚拟晶势的涨落方差，故散射几率正比于 $x(1-x)$，即 Nordheim 经验规律 $\rho_0 \propto x(1-x)$，在 $x=0.5$ 处达到极大。
 - **本征电阻率 $\rho_l(T)$**：源于声子散射，随温度降低趋于零，在室温下对高纯金属占主导。
 
 1911 年 Kamerlingh Onnes 试图检验极纯金属低温下 $\rho$ 是趋于有限剩余值还是零，选用多次蒸馏提纯的液态汞降温至 $4.2\ \mathrm{K}$，意外发现了电阻率突变为零的**超导现象**。
@@ -181,7 +195,7 @@ $$
 = \frac{k_BT}{\hbar v_s} \frac{\int_0^{\Theta_D/T} \frac{x^3\,dx}{e^x-1}}{\int_0^{\Theta_D/T} \frac{x^2\,dx}{e^x-1}}
 $$
 
-估算，代回 $\rho_l \propto \frac{1}{\tau_F} \propto \bar n_p (\hbar\bar q)^2$，即可直接看出两个经典温度标度区：
+估算，对两个渐近温区作直接检验：高温区（$T \gg \Theta_D$，$x \le \Theta_D/T \ll 1$）展开 $e^x-1 \approx x$，积分给出 $\bar n_p \propto T^3 (\Theta_D/T)^2 \propto T$ 且 $\bar q \propto T\cdot(\Theta_D/T) \sim q_D$；低温区（$T \ll \Theta_D$，上限 $\Theta_D/T \to \infty$）各无量纲积分均收敛为常数，故 $\bar n_p \propto T^3$、$\bar q \propto T$。代回 $\rho_l \propto \frac{1}{\tau_F} \propto \bar n_p (\hbar\bar q)^2$，即可直接看出两个经典温度标度区：
 
 | 温度区间 | 声子密度 $\bar n_p$ | 有效散射权重 $(1-\cos\bar\theta)\propto \bar q^2$ | 本征电阻率标度 |
 | --- | --- | --- | --- |
@@ -194,7 +208,7 @@ $$
 \rho_l(T) = C\left(\frac{T}{\Theta_D}\right)^5 \int_0^{\Theta_D/T} \frac{x^5\,dx}{(e^x-1)(1-e^{-x})},
 $$
 
-它在高温下给出 $\rho_l \propto T$，在低温下严格给出 **Bloch $T^5$ 律**（课件 S16 第 59 页用 $\bar n_p \bar q^2$ 形式的半定量公式同样复现了高温 $\propto T$ 与低温 $\propto T^5$ 的渐近规律）。
+在高温极限（$e^x-1 \approx x$）被积函数退化为 $x^3$，积分 $\propto (\Theta_D/T)^4$ 从而给出 $\rho_l \propto T$；在低温极限上限延拓至 $\infty$ 后积分收敛为常数 $\int_0^\infty \frac{x^5 dx}{(e^x-1)(1-e^{-x})} \approx 124.4$，严格给出 **Bloch $T^5$ 律**（课件 S16 第 59 页用 $\bar n_p \bar q^2$ 形式的半定量公式同样复现了高温 $\propto T$ 与低温 $\propto T^5$ 的渐近规律）。需要补充一个精微物理细节：严格电声散射矩阵元 $|M_q|^2 \propto q$（源于晶格位移微扰梯度 $\propto q$ 与声子零点振幅 $q^{-1/2}$ 的平方），而电子在球形费米面上的能量守恒 $\delta(\varepsilon_{\mathbf k+\mathbf q}-\varepsilon_{\mathbf k})$ 将三维声子相空间积分 $q^2\,dq$ 压低为 $q\,dq$，二者相乘恰仍为 $q^2\,dq$，与 $(1-\cos\theta)\propto q^2$ 及热玻色因子结合后依旧给出 $\int_0^{q_T}(q\,dq)\cdot q\cdot q^2 \propto T^5$。
 
 ### 量子微扰描述与 N 过程 / U 过程
 
@@ -206,12 +220,12 @@ $$
 \approx -\sum_{\mathbf R} \nabla V(\mathbf r-\mathbf R)\cdot\mathbf u(\mathbf R).
 $$
 
-将晶格位移按平面波声子模展开 $\mathbf u(\mathbf R) \propto \hat{\mathbf n}_{\mathbf q} (e^{i\mathbf q\cdot\mathbf R} + e^{-i\mathbf q\cdot\mathbf R})$，并利用 Bloch 定理 $\psi_{\mathbf k}(\mathbf r+\mathbf R) = e^{i\mathbf k\cdot\mathbf R}\psi_{\mathbf k}(\mathbf r)$ 将对晶格格点 $\mathbf R$ 的求和分离出来：
+将晶格位移按平面波声子模展开 $\mathbf u(\mathbf R) \propto \hat{\mathbf n}_{\mathbf q} (e^{i\mathbf q\cdot\mathbf R} + e^{-i\mathbf q\cdot\mathbf R})$，并在第 $\mathbf R$ 个原胞的积分中作变量平移 $\mathbf r' = \mathbf r - \mathbf R$，利用 Bloch 定理 $\psi_{\mathbf k}(\mathbf r'+\mathbf R) = e^{i\mathbf k\cdot\mathbf R}\psi_{\mathbf k}(\mathbf r')$ 将对晶格格点 $\mathbf R$ 的求和分离出来：
 
 $$
 \langle \psi_{\mathbf k'} | \hat H'_{\pm\mathbf q} | \psi_{\mathbf k} \rangle
 \propto \left(\sum_{\mathbf R} e^{i(\mathbf k - \mathbf k' \pm \mathbf q)\cdot\mathbf R}\right)
-\int \psi_{\mathbf k'}^*(\mathbf r)\big[\hat{\mathbf n}_{\mathbf q}\cdot\nabla V(\mathbf r)\big]\psi_{\mathbf k}(\mathbf r)\,d^3r.
+\int \psi_{\mathbf k'}^*(\mathbf r')\big[\hat{\mathbf n}_{\mathbf q}\cdot\nabla V(\mathbf r')\big]\psi_{\mathbf k}(\mathbf r')\,d^3r'.
 $$
 
 由晶格求和恒等式 $\sum_{\mathbf R} e^{i\Delta\mathbf k\cdot\mathbf R} = N_c \sum_{\mathbf G}\delta_{\Delta\mathbf k,\mathbf G}$，得到电子–声子散射的**准动量守恒**与**能量守恒**选择定则（正负号分别对应吸收或发射一个声子）：
@@ -220,8 +234,8 @@ $$
 \boxed{\mathbf k' - \mathbf k = \pm\mathbf q + \mathbf G, \qquad \varepsilon(\mathbf k') - \varepsilon(\mathbf k) = \pm\hbar\omega(\mathbf q)}.
 $$
 
-- **正常过程（N 过程，Normal process）**：$\mathbf G = \mathbf 0$，电子与声子系统的总准动量守恒。
-- **倒逆过程（U 过程，Umklapp process）**：$\mathbf G \ne \mathbf 0$，晶格整体吸收动量 $-\hbar\mathbf G$，可直接引起大角度背散射，是产生净动量耗散与电阻（尤其在多价金属或声子拖曳显著时）的关键机制。
+- **正常过程（N 过程，Normal process）**：$\mathbf G = \mathbf 0$，电子与声子系统的总准动量守恒。若假定声子始终锚定在热平衡态（即声子动量通过声子–声子或边界散射迅速耗散），N 过程也可弛豫电子电流；但在孤立的电子–声子耦合体系（出现显著声子拖曳效应）中，N 过程无法减少电子与声子系统的总准动量，不能单独产生稳态电阻。
+- **倒逆过程（U 过程，Umklapp process）**：$\mathbf G \ne \mathbf 0$，晶格整体吸收动量 $-\hbar\mathbf G$，可直接引起大角度背散射，是将电子–声子系统总动量传递给整个晶格、产生稳态净电阻的关键机制。
 - **延伸概念——极化子（Polaron）**：在离子晶体或强电声耦合材料中，运动电子通过库仑作用极化并拖曳周围晶格畸变（“虚声子云”），二者耦合形成的准粒子称为**极化子**，其有效质量显著大于裸带电子有效质量，是强电声相互作用体系的重要图像（S16 第 51 页）。
 
 ![外电场下费米球平移与电子声子散射的 N/U 过程](../../assets/solid-state/fermi-shift-umklapp.png)
@@ -249,7 +263,7 @@ f(\mathbf r,\mathbf k,t) = f(\mathbf r-\dot{\mathbf r}\,dt,\;\mathbf k-\dot{\mat
 + \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} dt.
 $$
 
-对右侧作一阶泰勒展开并消去 $f(\mathbf r,\mathbf k,t)$，即得**玻尔兹曼输运方程（Boltzmann Transport Equation）**：
+对右侧作一阶泰勒展开 $f(\mathbf r-\dot{\mathbf r}\,dt,\;\mathbf k-\dot{\mathbf k}\,dt,\;t-dt) = f(\mathbf r,\mathbf k,t) - \left(\frac{\partial f}{\partial t} + \dot{\mathbf r}\cdot\nabla_{\mathbf r} f + \dot{\mathbf k}\cdot\nabla_{\mathbf k} f\right)dt + O(dt^2)$ 并消去 $f(\mathbf r,\mathbf k,t)$，即得**玻尔兹曼输运方程（Boltzmann Transport Equation）**：
 
 $$
 \boxed{\frac{\partial f}{\partial t} + \dot{\mathbf r}\cdot\nabla_{\mathbf r} f + \dot{\mathbf k}\cdot\nabla_{\mathbf k} f = \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}}},
@@ -270,7 +284,7 @@ $$
 = \sum_{\mathbf k'}\Big\{\Theta_{\mathbf k',\mathbf k}\,f(\mathbf k')[1-f(\mathbf k)] - \Theta_{\mathbf k,\mathbf k'}\,f(\mathbf k)[1-f(\mathbf k')]\Big\}.
 $$
 
-对弹性散射（$\varepsilon(\mathbf k') = \varepsilon(\mathbf k)$），热平衡细致平衡条件要求 $\Theta_{\mathbf k',\mathbf k} = \Theta_{\mathbf k,\mathbf k'}$，二次交叉项 $f(\mathbf k)f(\mathbf k')$ 恰好消去！令线性偏离 $f(\mathbf k) = f_0(\mathbf k) + f_1(\mathbf k)$，由于 $f_0(\mathbf k') = f_0(\mathbf k)$：
+热平衡细致平衡条件要求碰撞项为零，即 $\Theta_{\mathbf k',\mathbf k}\,f_0(\mathbf k')[1-f_0(\mathbf k)] = \Theta_{\mathbf k,\mathbf k'}\,f_0(\mathbf k)[1-f_0(\mathbf k')]$；对**弹性散射**（$\varepsilon(\mathbf k') = \varepsilon(\mathbf k) \implies f_0(\mathbf k') = f_0(\mathbf k)$），立即得到跃迁几率对称性 $\Theta_{\mathbf k',\mathbf k} = \Theta_{\mathbf k,\mathbf k'}$，二次交叉项 $f(\mathbf k)f(\mathbf k')$ 恰好消去！令线性偏离 $f(\mathbf k) = f_0(\mathbf k) + f_1(\mathbf k)$，由于 $f_0(\mathbf k') = f_0(\mathbf k)$：
 
 $$
 \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}}
@@ -278,7 +292,13 @@ $$
 = -f_1(\mathbf k)\sum_{\mathbf k'} \Theta_{\mathbf k',\mathbf k}\left[1 - \frac{f_1(\mathbf k')}{f_1(\mathbf k)}\right].
 $$
 
-对照**弛豫时间近似（RTA）** $\left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} = -\frac{f - f_0}{\tau(\mathbf k)} = -\frac{f_1(\mathbf k)}{\tau(\mathbf k)}$（撤去外场后偏离以 $f_1(t)=f_1(0)e^{-t/\tau}$ 指数衰减恢复平衡），对球形费米面、各向同性弹性散射且取电场沿 $z$ 轴时 $f_1(\mathbf k) = \varphi(\varepsilon)k_z$，由球面角积分对称性（方位角平均后 $\langle k_z'/k_z\rangle = \cos\theta$），立得著名的**输运弛豫时间公式**：
+对照**弛豫时间近似（RTA）** $\left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll}} = -\frac{f - f_0}{\tau(\mathbf k)} = -\frac{f_1(\mathbf k)}{\tau(\mathbf k)}$（撤去外场后偏离以 $f_1(t)=f_1(0)e^{-t/\tau}$ 指数衰减恢复平衡），考察球形费米面上的各向同性弹性散射（$\Theta_{\mathbf k',\mathbf k}$ 仅依赖于散射角 $\theta$），并取电场沿 $z$ 轴使 $f_1(\mathbf k) = \varphi(\varepsilon)k_z = \varphi(\varepsilon)k\cos\alpha$。设 $\mathbf k'$ 与 $z$ 轴夹角为 $\alpha'$、绕 $\mathbf k$ 轴的方位角为 $\phi$，由球面三角余弦公式
+
+$$
+\cos\alpha' = \cos\alpha\cos\theta + \sin\alpha\sin\theta\cos\phi,
+$$
+
+对各向同性方位角 $\phi\in[0,2\pi)$ 平均后 $\cos\phi$ 项严格消去，即得 $\left\langle\frac{f_1(\mathbf k')}{f_1(\mathbf k)}\right\rangle_\phi = \left\langle\frac{\cos\alpha'}{\cos\alpha}\right\rangle_\phi = \cos\theta$，从而导出著名的**输运弛豫时间公式**：
 
 $$
 \boxed{\frac{1}{\tau(\mathbf k)} = \sum_{\mathbf k'} \Theta_{\mathbf k',\mathbf k}(1 - \cos\theta)
@@ -287,11 +307,15 @@ $$
 
 这一公式从微观散射矩阵严格证明了 [6.3 节](#63) 引入的几何权重因子 $(1-\cos\theta)$，说明大角度散射对电阻起主导作用。
 
+![单带零磁阻 vs 双带正磁阻物理图像与费米球散射几何](../../assets/solid-state/transport-scattering-geometry.png)
+
+*图：单带与双带体系在霍尔开路下的横向电流抵消/残留与正磁阻机制（左），以及球形费米面弹性散射的球面三角投影几何与 $(1-\cos\theta)$ 动量弛豫权重来源（右）。*
+
 ## 6.5 由玻尔兹曼方程导出电导率张量
 
 来源：S17，第 33–41 页。
 
-考虑空间均匀（$\nabla_{\mathbf r} f = 0$）、恒温、仅有恒定弱外电场 $\mathbf E$ 的稳态金属。将 $\nabla_{\mathbf k} f \approx \nabla_{\mathbf k} f_0 = \frac{\partial f_0}{\partial\varepsilon}\nabla_{\mathbf k}\varepsilon = \hbar\mathbf v(\mathbf k)\frac{\partial f_0}{\partial\varepsilon}$ 代入弛豫时间近似下的稳态玻尔兹曼方程：
+考虑空间均匀（$\nabla_{\mathbf r} f = 0$）、恒温、仅有恒定弱外电场 $\mathbf E$ 的稳态金属。在弱场线性响应区，忽略 $O(E^2)$ 高阶项而作近似 $\nabla_{\mathbf k} f \approx \nabla_{\mathbf k} f_0 = \frac{\partial f_0}{\partial\varepsilon}\nabla_{\mathbf k}\varepsilon = \hbar\mathbf v(\mathbf k)\frac{\partial f_0}{\partial\varepsilon}$（顺便指出，即使存在静磁场 $\mathbf B$，因 $\nabla_{\mathbf k}f_0 \parallel \mathbf v$ 导致洛伦兹力项 $(\mathbf v\times\mathbf B)\cdot\nabla_{\mathbf k} f_0 \equiv 0$，磁场仅通过偏离项 $f_1$ 进入霍尔与磁阻响应），代入弛豫时间近似下的稳态玻尔兹曼方程：
 
 $$
 -\frac{e}{\hbar}\mathbf E\cdot\nabla_{\mathbf k} f_0 = -\frac{f - f_0}{\tau(\mathbf k)}
